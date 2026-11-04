@@ -59,3 +59,15 @@ La base KiCad provient du commit 16d3d1a. Le dépôt a ensuite été synchronis�
 ## Modèles 3D
 
 [Carte assemblée STEP](3D/SmartPot_V4_RF_provisoire.step) · [Modèle coloré GLB](3D/SmartPot_V4_RF_provisoire.glb). Exports natifs KiCad, composants DNP exclus ; conserver les fichiers KiCad comme source éditable. Ces exports mécaniques ne constituent pas un modèle électromagnétique avec ports/matériaux validés.
+
+
+### Repérage des composants — 4 novembre 2026
+
+Les 50 références du schéma sont visibles sur la sérigraphie : 14 au recto, 36 au verso. Les textes mesurent 0,8 mm de haut avec un trait de 0,13 mm. Le verso est imprimé en miroir dans le fichier PCB pour être lisible en regardant la carte par dessous. Les repères au verso correspondent aux composants situés sur l'autre face.
+
+- [Vue recto](docs/Reperes_F.svg)
+- [Vue verso, vue de dessous](docs/Reperes_B.svg)
+- [Table des repères et coordonnées](docs/Reperes_composants.csv)
+- [Contrôle DRC après ajout](docs/DRC_reperes.json) : 0 violation, 0 connexion manquante, 0 écart schéma/PCB.
+
+Seuls les champs de référence des empreintes ont changé. Cuivre, antenne, pistes, pastilles, perçages, valeurs et empreintes 0603 sont identiques à la version précédente. Les anciens exports 3D/CST restent des représentations antérieures à cet ajout de sérigraphie.

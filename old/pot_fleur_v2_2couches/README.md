@@ -41,3 +41,15 @@ Les bibliothèques et modèles locaux sont inclus et utilisent `${KIPRJMOD}`. Le
 [Masque de vernis dessus](docs/Masque_V2_dessus.svg) · [Masque de vernis dessous](docs/Masque_V2_dessous.svg) · [Gerbers, perçages et archive](fabrication/README.md)
 
 Les masques F.Mask/B.Mask représentent les **ouvertures du vernis**, et non les pistes de cuivre. Les Gerbers incluent également F.Paste/B.Paste pour un éventuel pochoir de pâte à braser. Ces exports sont issus de cette V2 ; les validations RF et du procédé de vias dans les pastilles restent nécessaires avant commande.
+
+
+### Repérage des composants — 4 novembre 2026
+
+Les 50 références du schéma sont visibles sur la sérigraphie : 13 au recto, 37 au verso. Les textes mesurent 0,8 mm de haut avec un trait de 0,13 mm. Le verso est imprimé en miroir dans le fichier PCB pour être lisible en regardant la carte par dessous. Les repères au verso correspondent aux composants situés sur l'autre face.
+
+- [Vue recto](docs/Reperes_F.svg)
+- [Vue verso, vue de dessous](docs/Reperes_B.svg)
+- [Table des repères et coordonnées](docs/Reperes_composants.csv)
+- [Contrôle DRC après ajout](docs/DRC_reperes.json) : 0 violation, 0 connexion manquante, 0 écart schéma/PCB.
+
+Seuls les champs de référence des empreintes ont changé. Cuivre, antenne, pistes, pastilles, perçages, valeurs et empreintes 0603 sont identiques à la version précédente. Les anciens exports 3D/CST restent des représentations antérieures à cet ajout de sérigraphie.

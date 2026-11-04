@@ -73,3 +73,15 @@ Le 26 octobre, les cinq segments de masse conservés à l’ancien emplacement d
 Les 442 segments présents ont été examinés par leurs deux extrémités sur les quatre couches. Trois segments GND en impasse ont été supprimés, dont celui au-dessus de R3 visible sur la capture, ainsi que 24 fragments entièrement contenus dans le cuivre de vias. Le contrôle a été répété après suppression : **415 segments, aucune extrémité libre hors pastille, via ou piste du même net**. Les zones seules ne sont pas comptées comme une terminaison dans ce contrôle. Aucun doublon exact détecté. Les pistes RF sont identiques à celles de la sauvegarde avant cette intervention.
 
 Le [relevé piste par piste](docs/Audit_pistes_20261026.csv) donne les coordonnées et contacts de chaque segment restant. DRC KiCad avec parité : 0 violation, 0 connexion manquante, 0 défaut de parité. Ce contrôle du routage ne remplace pas la validation RF de l’empilage provisoire.
+
+
+### Repérage des composants — 4 novembre 2026
+
+Les 50 références du schéma sont visibles sur la sérigraphie : 14 au recto, 36 au verso. Les textes mesurent 0,8 mm de haut avec un trait de 0,13 mm. Le verso est imprimé en miroir dans le fichier PCB pour être lisible en regardant la carte par dessous. Les repères au verso correspondent aux composants situés sur l'autre face.
+
+- [Vue recto](docs/Reperes_F.svg)
+- [Vue verso, vue de dessous](docs/Reperes_B.svg)
+- [Table des repères et coordonnées](docs/Reperes_composants.csv)
+- [Contrôle DRC après ajout](docs/DRC_reperes.json) : 0 violation, 0 connexion manquante, 0 écart schéma/PCB.
+
+Seuls les champs de référence des empreintes ont changé. Cuivre, antenne, pistes, pastilles, perçages, valeurs et empreintes 0603 sont identiques à la version précédente. Les anciens exports 3D/CST restent des représentations antérieures à cet ajout de sérigraphie.
