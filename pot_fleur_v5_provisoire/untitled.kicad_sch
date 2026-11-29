@@ -2482,7 +2482,7 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 91.44) (xy 184.15 91.44)
+			(xy 157.48 91.44) (xy 168.91 91.44)
 		)
 		(stroke
 			(width 0)
@@ -2562,7 +2562,7 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 88.9) (xy 184.15 88.9)
+			(xy 157.48 88.9) (xy 168.91 88.9)
 		)
 		(stroke
 			(width 0)
@@ -3320,30 +3320,6 @@
 			)
 		)
 	)
-	(global_label "SOIL_SDA"
-		(shape bidirectional)
-		(at 184.15 88.9 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "83f18a38-abe6-4891-9bf1-ff1ab0cf1c61")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 196.9551 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
 	(global_label "PA8"
 		(shape bidirectional)
 		(at 261.62 143.51 0)
@@ -3501,30 +3477,6 @@
 		(uuid "bd8a46b1-ab1b-4712-aa07-13a0ce23e7f7")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 267.3266 31.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "SOIL_SCL"
-		(shape bidirectional)
-		(at 184.15 91.44 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "c87a29e3-44a9-47ae-bb99-bae4d60d0578")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 196.8946 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4306,7 +4258,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SmartPot_RF:CST_IFA_868MHz_3QUARTS_V4"
+		(property "Footprint" "SmartPot_RF:CST_IFA_868MHz_3QUARTS_V5"
 			(at 207.01 71.12 0)
 			(hide yes)
 			(show_name no)

@@ -1,7 +1,7 @@
 {
     "$schema": "https://schemas.kicad.org/erc.v1.json",
     "coordinate_units": "mm",
-    "date": "2026-11-29T13:00:48",
+    "date": "2026-11-29T13:13:04",
     "ignored_checks": [
         {
             "description": "Global label only appears once in the schematic",
@@ -29,90 +29,12 @@
         {
             "path": "/",
             "uuid_path": "/523f6adf-746e-4f97-9f6d-33bb6d5a221f",
-            "violations": [
-                {
-                    "description": "Label connected to only one pin",
-                    "items": [
-                        {
-                            "description": "Label Global 'VBAT_OK'",
-                            "pos": {
-                                "x": 1.4605,
-                                "y": 0.8128
-                            },
-                            "uuid": "d027ec66-7c1b-4188-8fcd-ee6879368c11"
-                        }
-                    ],
-                    "severity": "warning",
-                    "type": "isolated_pin_label"
-                },
-                {
-                    "description": "Le symbole 'BQ25570' ne correspond pas à la copie en librairie 'Battery_Management'",
-                    "items": [
-                        {
-                            "description": "Symbole U3 [BQ25570]",
-                            "pos": {
-                                "x": 1.6383,
-                                "y": 0.762
-                            },
-                            "uuid": "74a948bb-ad95-4274-9adc-e5e2d6470c31"
-                        }
-                    ],
-                    "severity": "warning",
-                    "type": "lib_symbol_mismatch"
-                }
-            ]
+            "violations": []
         },
         {
             "path": "/Microcontroleur/",
             "uuid_path": "/523f6adf-746e-4f97-9f6d-33bb6d5a221f/b9354401-9acc-46da-89c3-050c4bff531e",
-            "violations": [
-                {
-                    "description": "SDA et SOIL_SDA sont attachés aux mêmes éléments.  SDA a été choisi comme label  en netliste",
-                    "items": [
-                        {
-                            "description": "Label Global 'SDA'",
-                            "pos": {
-                                "x": 1.6891,
-                                "y": 0.889
-                            },
-                            "uuid": "70a7ad38-e1cf-405d-bd1f-27657c71238d"
-                        },
-                        {
-                            "description": "Label Global 'SOIL_SDA'",
-                            "pos": {
-                                "x": 1.8415,
-                                "y": 0.889
-                            },
-                            "uuid": "83f18a38-abe6-4891-9bf1-ff1ab0cf1c61"
-                        }
-                    ],
-                    "severity": "warning",
-                    "type": "multiple_net_names"
-                },
-                {
-                    "description": "SCL et SOIL_SCL sont attachés aux mêmes éléments.  SCL a été choisi comme label  en netliste",
-                    "items": [
-                        {
-                            "description": "Label Global 'SCL'",
-                            "pos": {
-                                "x": 1.6891,
-                                "y": 0.9144
-                            },
-                            "uuid": "5bfd8551-a702-4102-86a6-ca6ec96ad103"
-                        },
-                        {
-                            "description": "Label Global 'SOIL_SCL'",
-                            "pos": {
-                                "x": 1.8415,
-                                "y": 0.9144
-                            },
-                            "uuid": "c87a29e3-44a9-47ae-bb99-bae4d60d0578"
-                        }
-                    ],
-                    "severity": "warning",
-                    "type": "multiple_net_names"
-                }
-            ]
+            "violations": []
         },
         {
             "path": "/capteur/",
@@ -122,23 +44,7 @@
         {
             "path": "/BQ25570/",
             "uuid_path": "/523f6adf-746e-4f97-9f6d-33bb6d5a221f/68e45797-6bb2-4b82-b7b7-beb32a08a539",
-            "violations": [
-                {
-                    "description": "Unconnected \"no connection\" flag",
-                    "items": [
-                        {
-                            "description": "Non Connexion",
-                            "pos": {
-                                "x": 1.4732,
-                                "y": 0.8128
-                            },
-                            "uuid": "627f7ad8-668a-4875-b3fd-af945577680a"
-                        }
-                    ],
-                    "severity": "warning",
-                    "type": "no_connect_dangling"
-                }
-            ]
+            "violations": []
         }
     ],
     "source": "pot_fleur.kicad_sch"

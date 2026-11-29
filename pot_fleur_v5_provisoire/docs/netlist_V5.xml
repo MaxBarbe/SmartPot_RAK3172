@@ -2,7 +2,7 @@
 <export version="E">
   <design>
     <source>/Users/maxime/Documents/Master_M2/Projet/EDU_RAK_2026/pot_fleur_v5_provisoire/pot_fleur.kicad_sch</source>
-    <date>2026-11-29T12:58:26</date>
+    <date>2026-11-29T13:13:02</date>
     <tool>Eeschema 10.0.6</tool>
     <sheet number="1" name="/" tstamps="/">
       <title_block>
@@ -80,11 +80,11 @@
   <components>
     <comp ref="A1">
       <value>IFA_868_3QUARTS_A_VALIDER</value>
-      <footprint>SmartPot_RF:CST_IFA_868MHz_3QUARTS_V4</footprint>
+      <footprint>SmartPot_RF:CST_IFA_868MHz_3QUARTS_V5</footprint>
       <datasheet>https://github.com/MaxBarbe/SmartPot_RAK3172/blob/main/CST/TP1_M2_Smart_2-3.cst</datasheet>
       <description>CST IFA radiator; intentional short to GND through net tie; physical feed added, resimulation required</description>
       <fields>
-        <field name="Footprint">SmartPot_RF:CST_IFA_868MHz_3QUARTS_V4</field>
+        <field name="Footprint">SmartPot_RF:CST_IFA_868MHz_3QUARTS_V5</field>
         <field name="Datasheet">https://github.com/MaxBarbe/SmartPot_RAK3172/blob/main/CST/TP1_M2_Smart_2-3.cst</field>
         <field name="Description">CST IFA radiator; intentional short to GND through net tie; physical feed added, resimulation required</field>
       </fields>
@@ -1373,7 +1373,7 @@
         <field name="Datasheet">http://www.ti.com/lit/ds/symlink/bq25570.pdf</field>
         <field name="Description">Nano Power Boost Charger and Buck Converter for Energy Harvester Powered Applications, QFN-20</field>
       </fields>
-      <libsource lib="Battery_Management" part="BQ25570" description="Nano Power Boost Charger and Buck Converter for Energy Harvester Powered Applications, QFN-20"/>
+      <libsource lib="SmartPot_Power" part="BQ25570" description="Nano Power Boost Charger and Buck Converter for Energy Harvester Powered Applications, QFN-20"/>
       <property name="LCSC" value="C506250"/>
       <property name="Sheetname" value="BQ25570"/>
       <property name="Sheetfile" value="BQ25570.kicad_sch"/>
@@ -1411,44 +1411,6 @@
     </comp>
   </components>
   <libparts>
-    <libpart lib="Battery_Management" part="BQ25570">
-      <description>Nano Power Boost Charger and Buck Converter for Energy Harvester Powered Applications, QFN-20</description>
-      <docs>http://www.ti.com/lit/ds/symlink/bq25570.pdf</docs>
-      <footprints>
-        <fp>QFN*1EP*3.5x3.5mm*P0.5mm*</fp>
-      </footprints>
-      <fields>
-        <field name="Reference">U2</field>
-        <field name="Value">BQ25570</field>
-        <field name="Footprint">Package_DFN_QFN:QFN-20-1EP_3.5x3.5mm_P0.5mm_EP2x2mm</field>
-        <field name="Datasheet">http://www.ti.com/lit/ds/symlink/bq25570.pdf</field>
-        <field name="Description">Nano Power Boost Charger and Buck Converter for Energy Harvester Powered Applications, QFN-20</field>
-        <field name="LCSC"/>
-      </fields>
-      <pins>
-        <pin num="1" name="VSS" type="power_in"/>
-        <pin num="2" name="VIN_DC" type="power_in"/>
-        <pin num="3" name="VOC_SAMP" type="input"/>
-        <pin num="4" name="VREF_SAMP" type="passive"/>
-        <pin num="5" name="~{EN}" type="input"/>
-        <pin num="6" name="VSTOR" type="input"/>
-        <pin num="7" name="VBAT_OV" type="input"/>
-        <pin num="8" name="VRDIV" type="output"/>
-        <pin num="9" name="VSS" type="passive"/>
-        <pin num="10" name="OK_HYST" type="input"/>
-        <pin num="11" name="OK_PROG" type="input"/>
-        <pin num="12" name="VOUT_SET" type="input"/>
-        <pin num="13" name="VBAT_OK" type="output"/>
-        <pin num="14" name="VOUT" type="power_out"/>
-        <pin num="15" name="VSS" type="passive"/>
-        <pin num="16" name="LBUCK" type="passive"/>
-        <pin num="17" name="VSS" type="passive"/>
-        <pin num="18" name="VBAT" type="power_in"/>
-        <pin num="19" name="VSTOR" type="power_out"/>
-        <pin num="20" name="LBOOST" type="passive"/>
-        <pin num="21" name="VSS" type="passive"/>
-      </pins>
-    </libpart>
     <libpart lib="Connector" part="Conn_01x02_Pin">
       <description>Generic connector, single row, 01x02, script generated</description>
       <footprints>
@@ -1670,6 +1632,44 @@
         <pin num="4" name="VSS" type="power_in"/>
       </pins>
     </libpart>
+    <libpart lib="SmartPot_Power" part="BQ25570">
+      <description>Nano Power Boost Charger and Buck Converter for Energy Harvester Powered Applications, QFN-20</description>
+      <docs>http://www.ti.com/lit/ds/symlink/bq25570.pdf</docs>
+      <footprints>
+        <fp>QFN*1EP*3.5x3.5mm*P0.5mm*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U2</field>
+        <field name="Value">BQ25570</field>
+        <field name="Footprint">Package_DFN_QFN:QFN-20-1EP_3.5x3.5mm_P0.5mm_EP2x2mm</field>
+        <field name="Datasheet">http://www.ti.com/lit/ds/symlink/bq25570.pdf</field>
+        <field name="Description">Nano Power Boost Charger and Buck Converter for Energy Harvester Powered Applications, QFN-20</field>
+        <field name="LCSC"/>
+      </fields>
+      <pins>
+        <pin num="1" name="VSS" type="power_in"/>
+        <pin num="2" name="VIN_DC" type="power_in"/>
+        <pin num="3" name="VOC_SAMP" type="input"/>
+        <pin num="4" name="VREF_SAMP" type="passive"/>
+        <pin num="5" name="~{EN}" type="input"/>
+        <pin num="6" name="VSTOR" type="input"/>
+        <pin num="7" name="VBAT_OV" type="input"/>
+        <pin num="8" name="VRDIV" type="output"/>
+        <pin num="9" name="VSS" type="passive"/>
+        <pin num="10" name="OK_HYST" type="input"/>
+        <pin num="11" name="OK_PROG" type="input"/>
+        <pin num="12" name="VOUT_SET" type="input"/>
+        <pin num="13" name="VBAT_OK" type="output"/>
+        <pin num="14" name="VOUT" type="power_out"/>
+        <pin num="15" name="VSS" type="passive"/>
+        <pin num="16" name="LBUCK" type="passive"/>
+        <pin num="17" name="VSS" type="passive"/>
+        <pin num="18" name="VBAT" type="power_in"/>
+        <pin num="19" name="VSTOR" type="power_out"/>
+        <pin num="20" name="LBOOST" type="passive"/>
+        <pin num="21" name="VSS" type="passive"/>
+      </pins>
+    </libpart>
     <libpart lib="Switch" part="SW_SPST">
       <description>Single Pole Single Throw (SPST) switch</description>
       <fields>
@@ -1699,9 +1699,6 @@
     </libpart>
   </libparts>
   <libraries>
-    <library logical="Battery_Management">
-      <uri>${KICAD10_SYMBOL_DIR}/Battery_Management.kicad_sym</uri>
-    </library>
     <library logical="Connector">
       <uri>${KICAD10_SYMBOL_DIR}/Connector.kicad_sym</uri>
     </library>
@@ -1713,6 +1710,9 @@
     </library>
     <library logical="SHT40-AD1B-R2">
       <uri>${KIPRJMOD}/symbols/SHT40-AD1B-R2.kicad_sym</uri>
+    </library>
+    <library logical="SmartPot_Power">
+      <uri>${KIPRJMOD}/symbols/SmartPot_Power.kicad_sym</uri>
     </library>
     <library logical="Switch">
       <uri>${KICAD10_SYMBOL_DIR}/Switch.kicad_sym</uri>
@@ -1922,48 +1922,48 @@
       <node ref="J1" pin="3" pinfunction="Pin_3_3" pintype="passive"/>
       <node ref="U1" pin="2" pinfunction="UART2_TX/PA2_2" pintype="bidirectional"/>
     </net>
-    <net code="32" name="VBAT_OK" class="Default">
-      <node ref="U3" pin="13" pinfunction="VBAT_OK_13" pintype="output"/>
-    </net>
-    <net code="33" name="VSTOR" class="Default">
+    <net code="32" name="VSTOR" class="Default">
       <node ref="CBYP1" pin="1" pintype="passive"/>
       <node ref="CSTOR1" pin="1" pintype="passive"/>
       <node ref="U3" pin="19" pinfunction="VSTOR_19" pintype="power_out"/>
       <node ref="U3" pin="3" pinfunction="VOC_SAMP_3" pintype="input"/>
       <node ref="U3" pin="6" pinfunction="VSTOR_6" pintype="input"/>
     </net>
-    <net code="34" name="unconnected-(U1-PA4/~{SPI1_SS}-Pad16)" class="Default">
+    <net code="33" name="unconnected-(U1-PA4/~{SPI1_SS}-Pad16)" class="Default">
       <node ref="U1" pin="16" pinfunction="PA4/~{SPI1_SS}_16" pintype="bidirectional+no_connect"/>
     </net>
-    <net code="35" name="unconnected-(U1-PA5/SPI1_CLK-Pad15)" class="Default">
+    <net code="34" name="unconnected-(U1-PA5/SPI1_CLK-Pad15)" class="Default">
       <node ref="U1" pin="15" pinfunction="PA5/SPI1_CLK_15" pintype="bidirectional+no_connect"/>
     </net>
-    <net code="36" name="unconnected-(U1-PA6/SPI1_MISO-Pad14)" class="Default">
+    <net code="35" name="unconnected-(U1-PA6/SPI1_MISO-Pad14)" class="Default">
       <node ref="U1" pin="14" pinfunction="PA6/SPI1_MISO_14" pintype="bidirectional+no_connect"/>
     </net>
-    <net code="37" name="unconnected-(U1-PA7/SPI1_MOSI-Pad13)" class="Default">
+    <net code="36" name="unconnected-(U1-PA7/SPI1_MOSI-Pad13)" class="Default">
       <node ref="U1" pin="13" pinfunction="PA7/SPI1_MOSI_13" pintype="bidirectional+no_connect"/>
     </net>
-    <net code="38" name="unconnected-(U1-PA10/PIN_A3-Pad25)" class="Default">
+    <net code="37" name="unconnected-(U1-PA10/PIN_A3-Pad25)" class="Default">
       <node ref="U1" pin="25" pinfunction="PA10/PIN_A3_25" pintype="bidirectional+no_connect"/>
     </net>
-    <net code="39" name="unconnected-(U1-PA13/SWDIO-Pad7)" class="Default">
+    <net code="38" name="unconnected-(U1-PA13/SWDIO-Pad7)" class="Default">
       <node ref="U1" pin="7" pinfunction="PA13/SWDIO_7" pintype="bidirectional+no_connect"/>
     </net>
-    <net code="40" name="unconnected-(U1-PA14/SWCLK-Pad8)" class="Default">
+    <net code="39" name="unconnected-(U1-PA14/SWCLK-Pad8)" class="Default">
       <node ref="U1" pin="8" pinfunction="PA14/SWCLK_8" pintype="bidirectional+no_connect"/>
     </net>
-    <net code="41" name="unconnected-(U1-PB5-Pad30)" class="Default">
+    <net code="40" name="unconnected-(U1-PB5-Pad30)" class="Default">
       <node ref="U1" pin="30" pinfunction="PB5_30" pintype="bidirectional+no_connect"/>
     </net>
-    <net code="42" name="unconnected-(U1-PB6/UART1_TX-Pad4)" class="Default">
+    <net code="41" name="unconnected-(U1-PB6/UART1_TX-Pad4)" class="Default">
       <node ref="U1" pin="4" pinfunction="PB6/UART1_TX_4" pintype="bidirectional+no_connect"/>
     </net>
-    <net code="43" name="unconnected-(U1-PB7/UART1_RX-Pad5)" class="Default">
+    <net code="42" name="unconnected-(U1-PB7/UART1_RX-Pad5)" class="Default">
       <node ref="U1" pin="5" pinfunction="PB7/UART1_RX_5" pintype="bidirectional+no_connect"/>
     </net>
-    <net code="44" name="unconnected-(U1-PB12-Pad27)" class="Default">
+    <net code="43" name="unconnected-(U1-PB12-Pad27)" class="Default">
       <node ref="U1" pin="27" pinfunction="PB12_27" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="44" name="unconnected-(U3-VBAT_OK-Pad13)" class="Default">
+      <node ref="U3" pin="13" pinfunction="VBAT_OK_13" pintype="output+no_connect"/>
     </net>
   </nets>
 </export>

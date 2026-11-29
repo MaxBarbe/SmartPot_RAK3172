@@ -1,18 +1,39 @@
 {
-  "rf_tracks_unchanged": true,
-  "antenna_pad_positions_sizes_offsets_nets_unchanged": true,
+  "date": "2026-11-29",
+  "publication_status": "VERSION PROVISOIRE - RF non validee",
   "footprints": 50,
-  "RF_track_segments": 11,
+  "segments_total": 419,
+  "vias_total": 202,
+  "antenna_pad_definitions_unchanged": true,
+  "antenna_keepouts_unchanged": true,
+  "antenna_courtyard": "Contour adapte a la zone reservee et a la languette GND, sans modifier cuivre ni exclusion",
+  "rf_tracks_unchanged": false,
+  "RF_track_segments": 6,
+  "RF_old_track_length_mm": 20.32317055318646,
+  "RF_new_track_length_mm": 15.24,
+  "RF_width_mm": 0.229278,
+  "RF_signal_vias": 0,
+  "RF_placement_changed": [
+    "R4",
+    "J3",
+    "C6",
+    "R6",
+    "L1"
+  ],
+  "RF_validated": false,
   "storage_connector": {
     "J19.1": "GND",
     "J19.2": "/BQ25570/VBAT_STORAGE"
   },
   "GPIO_J2.4": "PA15 = U1.3",
   "EN_U3.5": "GND",
-  "C22": "DNP; external storage required",
-  "RF_validated": false,
-  "segments_total": 420,
-  "vias_total": 205,
-  "publication_status": "VERSION PROVISOIRE - non validee RF/fabrication",
-  "date": "2026-11-29"
+  "C22": "DNP; stockage externe a definir",
+  "ERC_rules_unchanged": true,
+  "warnings_corrected": [
+    "VBAT_OK inutilise : NC sur U3.13",
+    "Marqueur NC flottant retire",
+    "Un seul nom pour les lignes SDA et SCL",
+    "Symbole BQ25570 local identique au cache de schema"
+  ],
+  "electrical_connectivity_preserved_from_previous_V5": true
 }

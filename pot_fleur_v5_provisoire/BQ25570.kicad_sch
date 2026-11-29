@@ -5,7 +5,7 @@
 	(uuid "acb5177e-572f-4361-986f-c29dc2529348")
 	(paper "A4")
 	(lib_symbols
-		(symbol "Battery_Management:BQ25570"
+		(symbol "SmartPot_Power:BQ25570"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -2032,10 +2032,6 @@
 		(color 0 0 0 0)
 		(uuid "ff57984b-979e-40f8-ae42-d8c4c6c60d72")
 	)
-	(no_connect
-		(at 147.32 81.28)
-		(uuid "627f7ad8-668a-4875-b3fd-af945577680a")
-	)
 	(wire
 		(pts
 			(xy 184.15 90.17) (xy 184.15 92.71)
@@ -2998,16 +2994,6 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 81.28) (xy 148.59 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e031cec6-0e20-4327-83fc-18e08968ca90")
-	)
-	(wire
-		(pts
 			(xy 140.97 88.9) (xy 148.59 88.9)
 		)
 		(stroke
@@ -3178,30 +3164,6 @@
 		(at 140.97 72.39 0)
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "c7ebfc42-58db-47bc-a89b-4b2f58ec1da1")
-	)
-	(global_label "VBAT_OK"
-		(shape passive)
-		(at 146.05 81.28 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "d027ec66-7c1b-4188-8fcd-ee6879368c11")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 136.1932 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
 	)
 	(symbol
 		(lib_id "Device:C")
@@ -4977,7 +4939,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Battery_Management:BQ25570")
+		(lib_id "SmartPot_Power:BQ25570")
 		(at 163.83 76.2 0)
 		(unit 1)
 		(body_style 1)
@@ -7214,4 +7176,5 @@
 		)
 		(uuid "7518714f-7b43-43ea-98e1-30e6f0b1dd94")
 	)
+	(no_connect (at 148.59 81.28) (uuid "52d8887e-d2ae-4d63-bfdc-d1bc8425a860"))
 )

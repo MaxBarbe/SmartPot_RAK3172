@@ -1,0 +1,31 @@
+{
+  "old_RF_track_length_mm": 20.32317055318646,
+  "new_RF_track_length_mm": 15.24,
+  "RF_width_mm": 0.229278,
+  "routing_style": "segments horizontaux et verticaux sur F.Cu",
+  "RF_vias": 0,
+  "RF_validated": false,
+  "moved_footprints": [
+    "R4",
+    "J3",
+    "C6",
+    "R6",
+    "L1"
+  ],
+  "removed_ground_stitching_vias": [
+    "61c071c4-5737-4a6a-8883-dfc04ae62da2",
+    "62a30b1b-4802-4367-bd16-b2a55fa70bd6",
+    "9c3e9942-d9f4-4b9b-9db9-475d4e419724"
+  ],
+  "removed_ground_vias_in_new_RF_ground_pads": [
+    "7d95fd95-1630-495a-b292-af86bde99ec0",
+    "9c4194eb-c474-40eb-baed-0486fad58638"
+  ],
+  "RF_track_segments": 6,
+  "footprints": 50,
+  "segments_total": 419,
+  "vias_total": 202,
+  "antenna_copper_changed": false,
+  "antenna_keepout_changed": false,
+  "antenna_courtyard_changed": true
+}

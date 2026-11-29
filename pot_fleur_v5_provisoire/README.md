@@ -2,7 +2,7 @@
 
 Copie de travail de la V4, créée le 29 novembre 2026. Ouvrir `pot_fleur.kicad_pro`, puis le schéma ou le PCB. La V4 source est conservée.
 
-Routage terminé pour ces corrections : **420 segments, 205 vias, 50 empreintes**, avec tous les réseaux raccordés. Les liaisons électroniques non modifiées reprennent le routage V4 ; EN et le stockage sont repris localement. Cette mention « routée » ne vaut pas validation RF ou autorisation de fabrication.
+Routage terminé pour ces corrections : **419 segments, 202 vias, 50 empreintes**, avec tous les réseaux raccordés. Les liaisons électroniques non modifiées reprennent le routage V4 ; EN et le stockage sont repris localement. La chaîne RF est ensuite réalignée et raccourcie, de 20,32 à 15,24 mm de pistes. Cette mention « routée » ne vaut pas validation RF ou autorisation de fabrication.
 
 Cette V5 KiCad est distincte du dossier `CST/V5_ADAPTATION_868` : celui-ci est une ancienne proposition de simulation L/C. Ses valeurs 4,3 nH / 3,9 pF ne sont pas appliquées ici.
 
@@ -30,14 +30,20 @@ La commande externe d'EN est facultative. La datasheet TI recommande de relier E
 
 ## Partie RF et limites
 
-Les 11 segments RF, les positions/dimensions des pads de l'antenne, ses raccords et ses empreintes 0603 sont conservés et comparés automatiquement à la V4. R4/R6 restent à 0 ohm ; C6/L1/J3 restent DNP. L'optimisation du placement RF n'est pas réalisée dans cette correction électrique.
+R4, J3, C6, R6 et L1 sont réalignés. Le trajet RF comporte maintenant **6 segments horizontaux / verticaux sur F.Cu**, sans via signal : **15,24 mm au lieu de 20,32 mm**, hors traversée des composants. La largeur provisoire reste 0,229278 mm. R4/R6 restent à 0 ohm ; C6/L1/J3 restent DNP et les passifs RF restent en 0603.
+
+Les retours GND sont repris à proximité des composants. Les vias de couture qui entraient en conflit avec la ligne ou les nouvelles plages de soudure sont retirés ou déplacés, puis les plans sont remplis à nouveau. Le contour d'occupation F.CrtYd de l'antenne suit désormais la zone réservée et sa languette GND, au lieu d'englober un rectangle vide devant l'antenne. Le cuivre des pads d'antenne et les surfaces d'exclusion sont comparés à la V4 : ils sont inchangés. L'empreinte locale est nommée `CST_IFA_868MHz_3QUARTS_V5` pour refléter ce changement de contour d'occupation.
+
+![Détail de la ligne RF réalignée, plans masqués](docs/RF_V5_droite.png)
+
+[Audit de la révision RF](docs/Revision_RF_droite.json).
 
 La nouvelle liaison VBAT et la connexion de masse modifient localement le cuivre : cette V5 n'a pas été simulée dans CST et aucun résultat S11 V4 n'est une validation de la V5. Aucun objectif -14 dB n'est annoncé comme atteint. Pas d'exports de fabrication fournis comme version validée.
 
 ## Contrôles et documents
 
 - [DRC du PCB](docs/DRC_V5.json) : 0 violation, 0 connexion manquante, 0 écart schéma/PCB avec les règles configurées, après remplissage des zones.
-- [ERC du schéma](docs/ERC_V5.json) : 0 erreur et 5 avertissements hérités de la V4 : VBAT_OK inutilisé, symbole BQ25570 personnalisé différent de la bibliothèque installée, alias SDA/SOIL_SDA et SCL/SOIL_SCL, marqueur NC flottant près de VBAT_OK. Ces avertissements ne sont pas masqués.
+- [ERC du schéma](docs/ERC_V5.json) : **0 erreur et 0 avertissement**. Les causes sont corrigées, sans modifier les niveaux de sévérité ni les exclusions du projet : VBAT_OK inutilisé porte un NC sur la broche U3.13 ; le marqueur flottant et sa branche inutilisée sont retirés ; le bus utilise uniquement SDA et SCL ; le symbole BQ25570 est publié dans `symbols/SmartPot_Power.kicad_sym`, identique au cache de schéma avec son brochage conservé. Les NC physiques 9 et 17 restent reliées au PowerPAD/GND conformément à TI.
 - [Audit des modifications](docs/Audit_modifications_V5.json).
 - [Schéma PDF V5](docs/Schema_V5_provisoire.pdf).
 - [Vue du routage](docs/Routage_V5.svg).

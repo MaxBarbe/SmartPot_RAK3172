@@ -2,7 +2,7 @@
 
 Projet de **Maxime — [MaxBarbe](https://github.com/MaxBarbe)**, développé dans le cadre du Master M2 : carte RAK3172, gestion d’énergie BQ25570, capteur SHT40, antenne imprimée et pot modélisé en 3D.
 
-**Mise à jour du 29 novembre 2026.** La dernière carte KiCad de travail est la **V5 - VERSION PROVISOIRE**, routée en quatre couches. Elle corrige EN, le raccord du stockage externe à VBAT et le repère PA15. Les contrôles DRC ne signalent aucune violation, connexion manquante ou différence schéma/PCB. L’ERC conserve cinq avertissements hérités de la V4, sans erreur. **La RF, le stockage réel et l’autonomie restent à valider avant fabrication.**
+**Mise à jour du 29 novembre 2026.** La dernière carte KiCad de travail est la **V5 - VERSION PROVISOIRE**, routée en quatre couches. Elle corrige EN, le raccord du stockage externe à VBAT et le repère PA15. Les contrôles DRC ne signalent aucune violation, connexion manquante ou différence schéma/PCB. L’ERC est également à zéro erreur et zéro avertissement. **La RF, le stockage réel et l’autonomie restent à valider avant fabrication.**
 
 [Projet KiCad V5 provisoire](pot_fleur_v5_provisoire/pot_fleur.kicad_pro) · [PCB V5](pot_fleur_v5_provisoire/pot_fleur.kicad_pcb) · [Modifications et limites](pot_fleur_v5_provisoire/README.md) · [Schéma PDF](pot_fleur_v5_provisoire/docs/Schema_V5_provisoire.pdf) · [Routage](pot_fleur_v5_provisoire/docs/Routage_V5.svg)
 
@@ -14,7 +14,7 @@ La V4 reste conservée comme référence. Son modèle CST M2 donnait **S11 = −
 
 ![Routage V5 provisoire, plans masqués pour la lecture](pot_fleur_v5_provisoire/docs/Routage_V5_sans_plans.png)
 
-Le PCB V5 conserve 50 empreintes, le contour 30 × 60 mm et les quatre couches. Le routage électronique reprend la V4, avec reprise locale d’EN et du stockage ; la ligne RF et l’antenne sont conservées. L’image masque les plans pour la lisibilité ; les plans restent présents dans le PCB.
+Le PCB V5 conserve 50 empreintes, le contour 30 × 60 mm et les quatre couches. Le routage électronique reprend la V4, avec reprise locale d’EN et du stockage. La ligne RF est réalignée et raccourcie de 20,32 à 15,24 mm ; le cuivre de l’antenne est conservé. L’image masque les plans pour la lisibilité ; les plans restent présents dans le PCB.
 
 [Rapport DRC V5](pot_fleur_v5_provisoire/docs/DRC_V5.json) · [Rapport ERC V5](pot_fleur_v5_provisoire/docs/ERC_V5.json) · [Audit](pot_fleur_v5_provisoire/docs/Audit_modifications_V5.json) · [Brochage des connecteurs](pot_fleur_v5_provisoire/docs/Brochage_connecteurs_V5.csv)
 
