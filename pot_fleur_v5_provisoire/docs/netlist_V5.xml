@@ -1,0 +1,1969 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>/Users/maxime/Documents/Master_M2/Projet/EDU_RAK_2026/pot_fleur_v5_provisoire/pot_fleur.kicad_sch</source>
+    <date>2026-11-29T12:58:26</date>
+    <tool>Eeschema 10.0.6</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title/>
+        <company/>
+        <rev/>
+        <date/>
+        <source>pot_fleur.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="2" name="/Microcontroleur/" tstamps="/b9354401-9acc-46da-89c3-050c4bff531e/">
+      <title_block>
+        <title/>
+        <company/>
+        <rev/>
+        <date/>
+        <source>untitled.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="3" name="/capteur/" tstamps="/01edb5f9-7c3d-4aaf-94fe-c57c4b201bae/">
+      <title_block>
+        <title/>
+        <company/>
+        <rev/>
+        <date/>
+        <source>capteur.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="4" name="/BQ25570/" tstamps="/68e45797-6bb2-4b82-b7b7-beb32a08a539/">
+      <title_block>
+        <title/>
+        <company/>
+        <rev/>
+        <date/>
+        <source>BQ25570.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="A1">
+      <value>IFA_868_3QUARTS_A_VALIDER</value>
+      <footprint>SmartPot_RF:CST_IFA_868MHz_3QUARTS_V4</footprint>
+      <datasheet>https://github.com/MaxBarbe/SmartPot_RAK3172/blob/main/CST/TP1_M2_Smart_2-3.cst</datasheet>
+      <description>CST IFA radiator; intentional short to GND through net tie; physical feed added, resimulation required</description>
+      <fields>
+        <field name="Footprint">SmartPot_RF:CST_IFA_868MHz_3QUARTS_V4</field>
+        <field name="Datasheet">https://github.com/MaxBarbe/SmartPot_RAK3172/blob/main/CST/TP1_M2_Smart_2-3.cst</field>
+        <field name="Description">CST IFA radiator; intentional short to GND through net tie; physical feed added, resimulation required</field>
+      </fields>
+      <libsource lib="antenne" part="Antenne_A1" description=""/>
+      <property name="Sheetname" value="Microcontroleur"/>
+      <property name="Sheetfile" value="untitled.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_pos_files"/>
+      <sheetpath names="/Microcontroleur/" tstamps="/b9354401-9acc-46da-89c3-050c4bff531e/"/>
+      <tstamps>54808beb-dfc7-4107-bc47-2d40d3679ede</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C3">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="Microcontroleur"/>
+      <property name="Sheetfile" value="untitled.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Microcontroleur/" tstamps="/b9354401-9acc-46da-89c3-050c4bff531e/"/>
+      <tstamps>0b158fec-10f1-49de-a9be-1c2c48d1581c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C6">
+      <value>DNP</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="Microcontroleur"/>
+      <property name="Sheetfile" value="untitled.kicad_sch"/>
+      <property name="dnp"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Microcontroleur/" tstamps="/b9354401-9acc-46da-89c3-050c4bff531e/"/>
+      <tstamps>02ea0205-743e-4d6f-a99a-4d91591b8953</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J1">
+      <value>Conn_01x04_Pin</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical</footprint>
+      <description>Generic connector, single row, 01x04, script generated</description>
+      <fields>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x04, script generated</field>
+      </fields>
+      <libsource lib="Connector" part="Conn_01x04_Pin" description="Generic connector, single row, 01x04, script generated"/>
+      <property name="Sheetname" value="Microcontroleur"/>
+      <property name="Sheetfile" value="untitled.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/Microcontroleur/" tstamps="/b9354401-9acc-46da-89c3-050c4bff531e/"/>
+      <tstamps>a5d39264-c03f-43fc-b9f5-18c516555410</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J2">
+      <value>Conn_01x04_Pin</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical</footprint>
+      <description>Generic connector, single row, 01x04, script generated</description>
+      <fields>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x04, script generated</field>
+      </fields>
+      <libsource lib="Connector" part="Conn_01x04_Pin" description="Generic connector, single row, 01x04, script generated"/>
+      <property name="Sheetname" value="Microcontroleur"/>
+      <property name="Sheetfile" value="untitled.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/Microcontroleur/" tstamps="/b9354401-9acc-46da-89c3-050c4bff531e/"/>
+      <tstamps>70c7da80-9e86-4802-acc8-936175b52540</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J3">
+      <value>Conn_Coaxial_Small</value>
+      <footprint>Connector_Coaxial:U.FL_Hirose_U.FL-R-SMT-1_Vertical</footprint>
+      <description>small coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)</description>
+      <fields>
+        <field name="Footprint">Connector_Coaxial:U.FL_Hirose_U.FL-R-SMT-1_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description">small coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)</field>
+      </fields>
+      <libsource lib="Connector" part="Conn_Coaxial_Small" description="small coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)"/>
+      <property name="Sheetname" value="Microcontroleur"/>
+      <property name="Sheetfile" value="untitled.kicad_sch"/>
+      <property name="dnp"/>
+      <property name="ki_keywords" value="BNC SMA SMB SMC LEMO coaxial connector CINCH RCA MCX MMCX U.FL UMRF"/>
+      <property name="ki_fp_filters" value="*BNC* *SMA* *SMB* *SMC* *Cinch* *LEMO* *UMRF* *MCX* *U.FL*"/>
+      <sheetpath names="/Microcontroleur/" tstamps="/b9354401-9acc-46da-89c3-050c4bff531e/"/>
+      <tstamps>b7025e01-4b2a-44f4-864c-9ab4fb26963b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J4">
+      <value>Conn_01x04_Pin</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical</footprint>
+      <description>Generic connector, single row, 01x04, script generated</description>
+      <fields>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x04, script generated</field>
+      </fields>
+      <libsource lib="Connector" part="Conn_01x04_Pin" description="Generic connector, single row, 01x04, script generated"/>
+      <property name="Sheetname" value="Microcontroleur"/>
+      <property name="Sheetfile" value="untitled.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/Microcontroleur/" tstamps="/b9354401-9acc-46da-89c3-050c4bff531e/"/>
+      <tstamps>bdadd04e-89a1-4562-9dbe-3c78e2b4aa5b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="L1">
+      <value>DNP</value>
+      <footprint>Inductor_SMD:L_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="Footprint">Inductor_SMD:L_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="L" description="Inductor"/>
+      <property name="Sheetname" value="Microcontroleur"/>
+      <property name="Sheetfile" value="untitled.kicad_sch"/>
+      <property name="dnp"/>
+      <property name="ki_keywords" value="inductor choke coil reactor magnetic"/>
+      <property name="ki_fp_filters" value="Choke_* *Coil* Inductor_* L_*"/>
+      <sheetpath names="/Microcontroleur/" tstamps="/b9354401-9acc-46da-89c3-050c4bff531e/"/>
+      <tstamps>0b14a4a4-b041-49eb-b068-0a21c4ce4198</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R3">
+      <value>100k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sheetname" value="Microcontroleur"/>
+      <property name="Sheetfile" value="untitled.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Microcontroleur/" tstamps="/b9354401-9acc-46da-89c3-050c4bff531e/"/>
+      <tstamps>d686508a-824e-4db7-8169-3321567cc9e8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R4">
+      <value>0</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sheetname" value="Microcontroleur"/>
+      <property name="Sheetfile" value="untitled.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Microcontroleur/" tstamps="/b9354401-9acc-46da-89c3-050c4bff531e/"/>
+      <tstamps>4fa3e7be-7407-4d02-b344-07581acbf9f8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R6">
+      <value>0</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sheetname" value="Microcontroleur"/>
+      <property name="Sheetfile" value="untitled.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Microcontroleur/" tstamps="/b9354401-9acc-46da-89c3-050c4bff531e/"/>
+      <tstamps>bfdb1fd4-6810-4ee3-9854-58b921447701</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SW1">
+      <value>B3U-1000P</value>
+      <footprint>Button_Switch_SMD:SW_SPST_B3U-1000P</footprint>
+      <description>Single Pole Single Throw (SPST) switch, separate symbol</description>
+      <fields>
+        <field name="Footprint">Button_Switch_SMD:SW_SPST_B3U-1000P</field>
+        <field name="Datasheet"/>
+        <field name="Description">Single Pole Single Throw (SPST) switch, separate symbol</field>
+      </fields>
+      <libsource lib="Switch" part="SW_SPST" description="Single Pole Single Throw (SPST) switch"/>
+      <property name="Sheetname" value="Microcontroleur"/>
+      <property name="Sheetfile" value="untitled.kicad_sch"/>
+      <property name="ki_keywords" value="switch lever"/>
+      <sheetpath names="/Microcontroleur/" tstamps="/b9354401-9acc-46da-89c3-050c4bff531e/"/>
+      <tstamps>3ce4ae47-f281-463b-bad0-352d5f665982</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SW2">
+      <value>B3U-1000P</value>
+      <footprint>Button_Switch_SMD:SW_SPST_B3U-1000P</footprint>
+      <description>Single Pole Single Throw (SPST) switch, separate symbol</description>
+      <fields>
+        <field name="Footprint">Button_Switch_SMD:SW_SPST_B3U-1000P</field>
+        <field name="Datasheet"/>
+        <field name="Description">Single Pole Single Throw (SPST) switch, separate symbol</field>
+      </fields>
+      <libsource lib="Switch" part="SW_SPST" description="Single Pole Single Throw (SPST) switch"/>
+      <property name="Sheetname" value="Microcontroleur"/>
+      <property name="Sheetfile" value="untitled.kicad_sch"/>
+      <property name="ki_keywords" value="switch lever"/>
+      <sheetpath names="/Microcontroleur/" tstamps="/b9354401-9acc-46da-89c3-050c4bff531e/"/>
+      <tstamps>ae8d3c0c-16a3-487b-9e99-6b5a58a5dca2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U1">
+      <value>RAK3172-xx-8-SM-xI</value>
+      <footprint>RF_Module:RAK3172</footprint>
+      <datasheet>https://docs.rakwireless.com/Product-Categories/WisDuo/RAK3172-Module/Datasheet/</datasheet>
+      <description>LoRa Module, STM32WLE5, RU864/IN865/EU868, RAKwireless</description>
+      <fields>
+        <field name="Footprint">RF_Module:RAK3172</field>
+        <field name="Datasheet">https://docs.rakwireless.com/Product-Categories/WisDuo/RAK3172-Module/Datasheet/</field>
+        <field name="Description">LoRa Module, STM32WLE5, RU864/IN865/EU868, RAKwireless</field>
+      </fields>
+      <libsource lib="RF_Module" part="RAK3172-xx-8-SM-xI" description="LoRa Module, STM32WLE5, RU864/IN865/EU868, RAKwireless"/>
+      <property name="Sheetname" value="Microcontroleur"/>
+      <property name="Sheetfile" value="untitled.kicad_sch"/>
+      <property name="ki_keywords" value="IoT LoRa LoRaWAN RF"/>
+      <property name="ki_fp_filters" value="RAK3172*"/>
+      <sheetpath names="/Microcontroleur/" tstamps="/b9354401-9acc-46da-89c3-050c4bff531e/"/>
+      <tstamps>603f95dd-130e-43c2-b0be-e678e7c8fba1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="22"/>
+            <pin num="21"/>
+            <pin num="26"/>
+            <pin num="32"/>
+            <pin num="31"/>
+            <pin num="30"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="27"/>
+            <pin num="24"/>
+            <pin num="11"/>
+            <pin num="17"/>
+            <pin num="18"/>
+            <pin num="23"/>
+            <pin num="28"/>
+            <pin num="12"/>
+            <pin num="29"/>
+            <pin num="6"/>
+            <pin num="2"/>
+            <pin num="1"/>
+            <pin num="16"/>
+            <pin num="15"/>
+            <pin num="14"/>
+            <pin num="13"/>
+            <pin num="19"/>
+            <pin num="20"/>
+            <pin num="25"/>
+            <pin num="10"/>
+            <pin num="9"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C5">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="capteur"/>
+      <property name="Sheetfile" value="capteur.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/capteur/" tstamps="/01edb5f9-7c3d-4aaf-94fe-c57c4b201bae/"/>
+      <tstamps>771b5cae-f6cb-43b9-b16a-555d72e34248</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J7">
+      <value>Conn_01x04_Pin</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical</footprint>
+      <description>Generic connector, single row, 01x04, script generated</description>
+      <fields>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x04, script generated</field>
+      </fields>
+      <libsource lib="Connector" part="Conn_01x04_Pin" description="Generic connector, single row, 01x04, script generated"/>
+      <property name="Sheetname" value="capteur"/>
+      <property name="Sheetfile" value="capteur.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/capteur/" tstamps="/01edb5f9-7c3d-4aaf-94fe-c57c4b201bae/"/>
+      <tstamps>3a2e3245-e2b9-4ddc-a61e-f0b12cfbc7ad</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R8">
+      <value>4,7k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sheetname" value="capteur"/>
+      <property name="Sheetfile" value="capteur.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/capteur/" tstamps="/01edb5f9-7c3d-4aaf-94fe-c57c4b201bae/"/>
+      <tstamps>cfe85435-c055-4c88-87cd-816cc5a2a8c1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R9">
+      <value>4,7k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sheetname" value="capteur"/>
+      <property name="Sheetfile" value="capteur.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/capteur/" tstamps="/01edb5f9-7c3d-4aaf-94fe-c57c4b201bae/"/>
+      <tstamps>78efba96-f82a-44f4-bdbd-b045ff816181</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U4">
+      <value>SHT40-AD1B-R2</value>
+      <footprint>SHT40:SHT4X</footprint>
+      <description>Digital Relative Humidity Temperature Sensor, ±1.8 / max 3.5 %RH, ±0.2 °C, Ultra-Low-Power</description>
+      <fields>
+        <field name="MF">Sensirion</field>
+        <field name="Package">DFN-4 Sensirion</field>
+        <field name="Price">None</field>
+        <field name="SnapEDA_Link">https://www.snapeda.com/parts/SHT40-AD1B-R2/Sensirion/view-part/?ref=snap</field>
+        <field name="MP">SHT40-AD1B-R2</field>
+        <field name="Purchase-URL">https://www.snapeda.com/api/url_track_click_mouser/?unipart_id=5161667&amp;manufacturer=Sensirion&amp;part_name=SHT40-AD1B-R2&amp;search_term=None</field>
+        <field name="Availability">In Stock</field>
+        <field name="Check_prices">https://www.snapeda.com/parts/SHT40-AD1B-R2/Sensirion/view-part/?ref=eda</field>
+        <field name="Footprint">SHT40:SHT4X</field>
+        <field name="Datasheet"/>
+        <field name="Description">Digital Relative Humidity Temperature Sensor, ±1.8 / max 3.5 %RH, ±0.2 °C, Ultra-Low-Power</field>
+      </fields>
+      <libsource lib="SHT40-AD1B-R2" part="SHT40-AD1B-R2" description="Digital Relative Humidity Temperature Sensor, ±1.8 / max 3.5 %RH, ±0.2 °C, Ultra-Low-Power"/>
+      <property name="MF" value="Sensirion"/>
+      <property name="Package" value="DFN-4 Sensirion"/>
+      <property name="Price" value="None"/>
+      <property name="SnapEDA_Link" value="https://www.snapeda.com/parts/SHT40-AD1B-R2/Sensirion/view-part/?ref=snap"/>
+      <property name="MP" value="SHT40-AD1B-R2"/>
+      <property name="Purchase-URL" value="https://www.snapeda.com/api/url_track_click_mouser/?unipart_id=5161667&amp;manufacturer=Sensirion&amp;part_name=SHT40-AD1B-R2&amp;search_term=None"/>
+      <property name="Availability" value="In Stock"/>
+      <property name="Check_prices" value="https://www.snapeda.com/parts/SHT40-AD1B-R2/Sensirion/view-part/?ref=eda"/>
+      <property name="Sheetname" value="capteur"/>
+      <property name="Sheetfile" value="capteur.kicad_sch"/>
+      <sheetpath names="/capteur/" tstamps="/01edb5f9-7c3d-4aaf-94fe-c57c4b201bae/"/>
+      <tstamps>9f68e009-c81f-4de3-81e1-bace7ebf3da8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C4">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="LCSC">C1591</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="LCSC" value="C1591"/>
+      <property name="Sheetname" value="BQ25570"/>
+      <property name="Sheetfile" value="BQ25570.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/BQ25570/" tstamps="/68e45797-6bb2-4b82-b7b7-beb32a08a539/"/>
+      <tstamps>3c5c4fc7-3f8a-4883-98e6-6d9f38df36a9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C22">
+      <value>100uF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="LCSC"/>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="LCSC" value=""/>
+      <property name="Sheetname" value="BQ25570"/>
+      <property name="Sheetfile" value="BQ25570.kicad_sch"/>
+      <property name="dnp"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/BQ25570/" tstamps="/68e45797-6bb2-4b82-b7b7-beb32a08a539/"/>
+      <tstamps>b7ea76cc-4167-4727-aa1b-3ae6c9aa7633</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="CBYP1">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="LCSC">C1591</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="LCSC" value="C1591"/>
+      <property name="Sheetname" value="BQ25570"/>
+      <property name="Sheetfile" value="BQ25570.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/BQ25570/" tstamps="/68e45797-6bb2-4b82-b7b7-beb32a08a539/"/>
+      <tstamps>02473003-dfa7-4fd9-a8aa-d53b8b15347c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="CIN1">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="LCSC">C1591</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="LCSC" value="C1591"/>
+      <property name="Sheetname" value="BQ25570"/>
+      <property name="Sheetfile" value="BQ25570.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/BQ25570/" tstamps="/68e45797-6bb2-4b82-b7b7-beb32a08a539/"/>
+      <tstamps>c5b51332-08e2-4294-99d8-4b0c6aa803f7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="CIN2">
+      <value>4.7uF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="LCSC">C107368 </field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="LCSC" value="C107368 "/>
+      <property name="Sheetname" value="BQ25570"/>
+      <property name="Sheetfile" value="BQ25570.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/BQ25570/" tstamps="/68e45797-6bb2-4b82-b7b7-beb32a08a539/"/>
+      <tstamps>e101fe1f-ce60-4c83-b6b8-efd98e8aa071</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="COUT1">
+      <value>22uF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="LCSC">C2762594</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="LCSC" value="C2762594"/>
+      <property name="Sheetname" value="BQ25570"/>
+      <property name="Sheetfile" value="BQ25570.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/BQ25570/" tstamps="/68e45797-6bb2-4b82-b7b7-beb32a08a539/"/>
+      <tstamps>cac80489-e14a-418e-9845-58d81167cc1f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="CREF1">
+      <value>10nF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="LCSC">C1591</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="LCSC" value="C1591"/>
+      <property name="Sheetname" value="BQ25570"/>
+      <property name="Sheetfile" value="BQ25570.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/BQ25570/" tstamps="/68e45797-6bb2-4b82-b7b7-beb32a08a539/"/>
+      <tstamps>0a43504b-4b5d-4647-a135-9875ce3847c1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="CSTOR1">
+      <value>22uF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="LCSC">C2762594</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="LCSC" value="C2762594"/>
+      <property name="Sheetname" value="BQ25570"/>
+      <property name="Sheetfile" value="BQ25570.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/BQ25570/" tstamps="/68e45797-6bb2-4b82-b7b7-beb32a08a539/"/>
+      <tstamps>91311553-9232-46f9-bec8-d568c286a8e0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J5">
+      <value>Conn_01x02_Pin</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</footprint>
+      <description>Generic connector, single row, 01x02, script generated</description>
+      <fields>
+        <field name="LCSC">C3332353</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x02, script generated</field>
+      </fields>
+      <libsource lib="Connector" part="Conn_01x02_Pin" description="Generic connector, single row, 01x02, script generated"/>
+      <property name="LCSC" value="C3332353"/>
+      <property name="Sheetname" value="BQ25570"/>
+      <property name="Sheetfile" value="BQ25570.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/BQ25570/" tstamps="/68e45797-6bb2-4b82-b7b7-beb32a08a539/"/>
+      <tstamps>6f344812-daea-4937-9220-ac86786ef644</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J6">
+      <value>Conn_01x02_Pin</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</footprint>
+      <description>Generic connector, single row, 01x02, script generated</description>
+      <fields>
+        <field name="LCSC">C3332353</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x02, script generated</field>
+      </fields>
+      <libsource lib="Connector" part="Conn_01x02_Pin" description="Generic connector, single row, 01x02, script generated"/>
+      <property name="LCSC" value="C3332353"/>
+      <property name="Sheetname" value="BQ25570"/>
+      <property name="Sheetfile" value="BQ25570.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/BQ25570/" tstamps="/68e45797-6bb2-4b82-b7b7-beb32a08a539/"/>
+      <tstamps>561faec5-b079-48ac-b416-3abf5f2685a5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J10">
+      <value>P-MFC</value>
+      <footprint>SmartPot_RF:Wire_Solder_2x_P5.08mm_D1.3mm</footprint>
+      <description>Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <fields>
+        <field name="LCSC">C2683165</field>
+        <field name="Footprint">SmartPot_RF:Wire_Solder_2x_P5.08mm_D1.3mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)</field>
+      </fields>
+      <libsource lib="Connector" part="Screw_Terminal_01x02" description="Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="LCSC" value="C2683165"/>
+      <property name="Sheetname" value="BQ25570"/>
+      <property name="Sheetfile" value="BQ25570.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_pos_files"/>
+      <property name="ki_keywords" value="screw terminal"/>
+      <property name="ki_fp_filters" value="TerminalBlock*:*"/>
+      <sheetpath names="/BQ25570/" tstamps="/68e45797-6bb2-4b82-b7b7-beb32a08a539/"/>
+      <tstamps>ed3141df-fff4-4cab-8c05-0a23abbe3b7b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J19">
+      <value>STOCKAGE_VBAT_EXT</value>
+      <footprint>Connector_PinSocket_2.54mm:PinSocket_1x02_P2.54mm_Vertical</footprint>
+      <description>Generic connector, single row, 01x02, script generated</description>
+      <fields>
+        <field name="LCSC">C5372032</field>
+        <field name="Footprint">Connector_PinSocket_2.54mm:PinSocket_1x02_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x02, script generated</field>
+      </fields>
+      <libsource lib="Connector" part="Conn_01x02_Socket" description="Generic connector, single row, 01x02, script generated"/>
+      <property name="LCSC" value="C5372032"/>
+      <property name="Sheetname" value="BQ25570"/>
+      <property name="Sheetfile" value="BQ25570.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/BQ25570/" tstamps="/68e45797-6bb2-4b82-b7b7-beb32a08a539/"/>
+      <tstamps>bc742d8f-6697-495d-8efc-e9c6567bbe9e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="LBOOST1">
+      <value>22uH</value>
+      <footprint>LBOOST:IND_LPS4018-223MRC</footprint>
+      <description>Inductor</description>
+      <fields>
+        <field name="LCSC">C5441602</field>
+        <field name="Footprint">LBOOST:IND_LPS4018-223MRC</field>
+        <field name="Datasheet"/>
+        <field name="Description">Inductor</field>
+      </fields>
+      <libsource lib="Device" part="L" description="Inductor"/>
+      <property name="LCSC" value="C5441602"/>
+      <property name="Sheetname" value="BQ25570"/>
+      <property name="Sheetfile" value="BQ25570.kicad_sch"/>
+      <property name="ki_keywords" value="inductor choke coil reactor magnetic"/>
+      <property name="ki_fp_filters" value="Choke_* *Coil* Inductor_* L_*"/>
+      <sheetpath names="/BQ25570/" tstamps="/68e45797-6bb2-4b82-b7b7-beb32a08a539/"/>
+      <tstamps>11ee609d-9f09-4e8e-b356-7fbfd473b8ac</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="LBUCK1">
+      <value>10uH</value>
+      <footprint>Inductor_SMD:L_1008_2520Metric</footprint>
+      <description>Inductor</description>
+      <fields>
+        <field name="LCSC">C237599 </field>
+        <field name="Footprint">Inductor_SMD:L_1008_2520Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Inductor</field>
+      </fields>
+      <libsource lib="Device" part="L" description="Inductor"/>
+      <property name="LCSC" value="C237599 "/>
+      <property name="Sheetname" value="BQ25570"/>
+      <property name="Sheetfile" value="BQ25570.kicad_sch"/>
+      <property name="ki_keywords" value="inductor choke coil reactor magnetic"/>
+      <property name="ki_fp_filters" value="Choke_* *Coil* Inductor_* L_*"/>
+      <sheetpath names="/BQ25570/" tstamps="/68e45797-6bb2-4b82-b7b7-beb32a08a539/"/>
+      <tstamps>a304852d-f90f-4611-a47f-01fc489dd8d7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="ROK1">
+      <value>4.12M</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="LCSC">C3009313</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="LCSC" value="C3009313"/>
+      <property name="Sheetname" value="BQ25570"/>
+      <property name="Sheetfile" value="BQ25570.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/BQ25570/" tstamps="/68e45797-6bb2-4b82-b7b7-beb32a08a539/"/>
+      <tstamps>7c06a713-46ce-425e-aa04-b8cf61573d74</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="ROK1B1">
+      <value>R</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sheetname" value="BQ25570"/>
+      <property name="Sheetfile" value="BQ25570.kicad_sch"/>
+      <property name="dnp"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/BQ25570/" tstamps="/68e45797-6bb2-4b82-b7b7-beb32a08a539/"/>
+      <tstamps>809ae0d8-fbc2-4e47-ba3f-629003e7ae56</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="ROK2">
+      <value>7.87M</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="LCSC">C482913</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="LCSC" value="C482913"/>
+      <property name="Sheetname" value="BQ25570"/>
+      <property name="Sheetfile" value="BQ25570.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/BQ25570/" tstamps="/68e45797-6bb2-4b82-b7b7-beb32a08a539/"/>
+      <tstamps>54e6a24c-3917-45d8-b137-6a49de98dafa</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="ROK2B1">
+      <value>R</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sheetname" value="BQ25570"/>
+      <property name="Sheetfile" value="BQ25570.kicad_sch"/>
+      <property name="dnp"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/BQ25570/" tstamps="/68e45797-6bb2-4b82-b7b7-beb32a08a539/"/>
+      <tstamps>fd327815-7174-4927-a8e6-977256e31276</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="ROK3">
+      <value>1.02M</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="LCSC">C2930138</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="LCSC" value="C2930138"/>
+      <property name="Sheetname" value="BQ25570"/>
+      <property name="Sheetfile" value="BQ25570.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/BQ25570/" tstamps="/68e45797-6bb2-4b82-b7b7-beb32a08a539/"/>
+      <tstamps>295c7dc6-dd76-4db5-a786-b727e781b6df</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="ROK3B1">
+      <value>R</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sheetname" value="BQ25570"/>
+      <property name="Sheetfile" value="BQ25570.kicad_sch"/>
+      <property name="dnp"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/BQ25570/" tstamps="/68e45797-6bb2-4b82-b7b7-beb32a08a539/"/>
+      <tstamps>372a6786-5205-4ba1-bd27-dd706319bc62</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="ROUT1">
+      <value>4.64M</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="LCSC">C2079741</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="LCSC" value="C2079741"/>
+      <property name="Sheetname" value="BQ25570"/>
+      <property name="Sheetfile" value="BQ25570.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/BQ25570/" tstamps="/68e45797-6bb2-4b82-b7b7-beb32a08a539/"/>
+      <tstamps>448c84fc-d351-42d4-a8f0-811228a29fc1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="ROUT1B1">
+      <value>R</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sheetname" value="BQ25570"/>
+      <property name="Sheetfile" value="BQ25570.kicad_sch"/>
+      <property name="dnp"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/BQ25570/" tstamps="/68e45797-6bb2-4b82-b7b7-beb32a08a539/"/>
+      <tstamps>b278b24a-e9fb-460a-a54e-ddcacfe4d4af</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="ROUT2">
+      <value>8.25M</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="LCSC">C166757</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="LCSC" value="C166757"/>
+      <property name="Sheetname" value="BQ25570"/>
+      <property name="Sheetfile" value="BQ25570.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/BQ25570/" tstamps="/68e45797-6bb2-4b82-b7b7-beb32a08a539/"/>
+      <tstamps>ef2b6ef7-a67c-4b40-b4ae-2cc310161d00</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="ROUT2B1">
+      <value>R</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sheetname" value="BQ25570"/>
+      <property name="Sheetfile" value="BQ25570.kicad_sch"/>
+      <property name="dnp"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/BQ25570/" tstamps="/68e45797-6bb2-4b82-b7b7-beb32a08a539/"/>
+      <tstamps>9e11df5b-99e6-42d3-9132-fad041c54a0b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="ROV1">
+      <value>7.15M</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="LCSC">C422907</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="LCSC" value="C422907"/>
+      <property name="Sheetname" value="BQ25570"/>
+      <property name="Sheetfile" value="BQ25570.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/BQ25570/" tstamps="/68e45797-6bb2-4b82-b7b7-beb32a08a539/"/>
+      <tstamps>fc3580c6-b4a3-4963-813d-b89de78e397a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="ROV1B1">
+      <value>R</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sheetname" value="BQ25570"/>
+      <property name="Sheetfile" value="BQ25570.kicad_sch"/>
+      <property name="dnp"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/BQ25570/" tstamps="/68e45797-6bb2-4b82-b7b7-beb32a08a539/"/>
+      <tstamps>2eb4c959-a6a8-46a3-a802-331e3bf351fd</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="ROV2">
+      <value>8.66M</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="LCSC">C4087386</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="LCSC" value="C4087386"/>
+      <property name="Sheetname" value="BQ25570"/>
+      <property name="Sheetfile" value="BQ25570.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/BQ25570/" tstamps="/68e45797-6bb2-4b82-b7b7-beb32a08a539/"/>
+      <tstamps>e7eb3e41-9a11-4d40-9730-d9bf507e6f6e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="ROV2B1">
+      <value>R</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sheetname" value="BQ25570"/>
+      <property name="Sheetfile" value="BQ25570.kicad_sch"/>
+      <property name="dnp"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/BQ25570/" tstamps="/68e45797-6bb2-4b82-b7b7-beb32a08a539/"/>
+      <tstamps>82e77645-fe71-4f6b-8e64-84b4c18dc6e0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U3">
+      <value>BQ25570</value>
+      <footprint>Package_DFN_QFN:QFN-20-1EP_3.5x3.5mm_P0.5mm_EP2x2mm</footprint>
+      <datasheet>http://www.ti.com/lit/ds/symlink/bq25570.pdf</datasheet>
+      <description>Nano Power Boost Charger and Buck Converter for Energy Harvester Powered Applications, QFN-20</description>
+      <fields>
+        <field name="LCSC">C506250</field>
+        <field name="Footprint">Package_DFN_QFN:QFN-20-1EP_3.5x3.5mm_P0.5mm_EP2x2mm</field>
+        <field name="Datasheet">http://www.ti.com/lit/ds/symlink/bq25570.pdf</field>
+        <field name="Description">Nano Power Boost Charger and Buck Converter for Energy Harvester Powered Applications, QFN-20</field>
+      </fields>
+      <libsource lib="Battery_Management" part="BQ25570" description="Nano Power Boost Charger and Buck Converter for Energy Harvester Powered Applications, QFN-20"/>
+      <property name="LCSC" value="C506250"/>
+      <property name="Sheetname" value="BQ25570"/>
+      <property name="Sheetfile" value="BQ25570.kicad_sch"/>
+      <property name="ki_keywords" value="harvester solar TEG charger li-on buck"/>
+      <property name="ki_fp_filters" value="QFN*1EP*3.5x3.5mm*P0.5mm*"/>
+      <sheetpath names="/BQ25570/" tstamps="/68e45797-6bb2-4b82-b7b7-beb32a08a539/"/>
+      <tstamps>74a948bb-ad95-4274-9adc-e5e2d6470c31</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="20"/>
+            <pin num="2"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="13"/>
+            <pin num="3"/>
+            <pin num="19"/>
+            <pin num="18"/>
+            <pin num="16"/>
+            <pin num="14"/>
+            <pin num="8"/>
+            <pin num="7"/>
+            <pin num="11"/>
+            <pin num="10"/>
+            <pin num="12"/>
+            <pin num="9"/>
+            <pin num="17"/>
+            <pin num="21"/>
+            <pin num="1"/>
+            <pin num="15"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="Battery_Management" part="BQ25570">
+      <description>Nano Power Boost Charger and Buck Converter for Energy Harvester Powered Applications, QFN-20</description>
+      <docs>http://www.ti.com/lit/ds/symlink/bq25570.pdf</docs>
+      <footprints>
+        <fp>QFN*1EP*3.5x3.5mm*P0.5mm*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U2</field>
+        <field name="Value">BQ25570</field>
+        <field name="Footprint">Package_DFN_QFN:QFN-20-1EP_3.5x3.5mm_P0.5mm_EP2x2mm</field>
+        <field name="Datasheet">http://www.ti.com/lit/ds/symlink/bq25570.pdf</field>
+        <field name="Description">Nano Power Boost Charger and Buck Converter for Energy Harvester Powered Applications, QFN-20</field>
+        <field name="LCSC"/>
+      </fields>
+      <pins>
+        <pin num="1" name="VSS" type="power_in"/>
+        <pin num="2" name="VIN_DC" type="power_in"/>
+        <pin num="3" name="VOC_SAMP" type="input"/>
+        <pin num="4" name="VREF_SAMP" type="passive"/>
+        <pin num="5" name="~{EN}" type="input"/>
+        <pin num="6" name="VSTOR" type="input"/>
+        <pin num="7" name="VBAT_OV" type="input"/>
+        <pin num="8" name="VRDIV" type="output"/>
+        <pin num="9" name="VSS" type="passive"/>
+        <pin num="10" name="OK_HYST" type="input"/>
+        <pin num="11" name="OK_PROG" type="input"/>
+        <pin num="12" name="VOUT_SET" type="input"/>
+        <pin num="13" name="VBAT_OK" type="output"/>
+        <pin num="14" name="VOUT" type="power_out"/>
+        <pin num="15" name="VSS" type="passive"/>
+        <pin num="16" name="LBUCK" type="passive"/>
+        <pin num="17" name="VSS" type="passive"/>
+        <pin num="18" name="VBAT" type="power_in"/>
+        <pin num="19" name="VSTOR" type="power_out"/>
+        <pin num="20" name="LBOOST" type="passive"/>
+        <pin num="21" name="VSS" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Connector" part="Conn_01x02_Pin">
+      <description>Generic connector, single row, 01x02, script generated</description>
+      <footprints>
+        <fp>Connector*:*_1x??_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Conn_01x02_Pin</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x02, script generated</field>
+      </fields>
+      <pins>
+        <pin num="1" name="Pin_1" type="passive"/>
+        <pin num="2" name="Pin_2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Connector" part="Conn_01x02_Socket">
+      <description>Generic connector, single row, 01x02, script generated</description>
+      <footprints>
+        <fp>Connector*:*_1x??_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Conn_01x02_Socket</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x02, script generated</field>
+      </fields>
+      <pins>
+        <pin num="1" name="Pin_1" type="passive"/>
+        <pin num="2" name="Pin_2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Connector" part="Conn_01x04_Pin">
+      <description>Generic connector, single row, 01x04, script generated</description>
+      <footprints>
+        <fp>Connector*:*_1x??_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Conn_01x04_Pin</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x04, script generated</field>
+      </fields>
+      <pins>
+        <pin num="1" name="Pin_1" type="passive"/>
+        <pin num="2" name="Pin_2" type="passive"/>
+        <pin num="3" name="Pin_3" type="passive"/>
+        <pin num="4" name="Pin_4" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Connector" part="Conn_Coaxial_Small">
+      <description>small coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)</description>
+      <footprints>
+        <fp>*BNC*</fp>
+        <fp>*SMA*</fp>
+        <fp>*SMB*</fp>
+        <fp>*SMC*</fp>
+        <fp>*Cinch*</fp>
+        <fp>*LEMO*</fp>
+        <fp>*UMRF*</fp>
+        <fp>*MCX*</fp>
+        <fp>*U.FL*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Conn_Coaxial_Small</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">small coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)</field>
+      </fields>
+      <pins>
+        <pin num="1" name="In" type="passive"/>
+        <pin num="2" name="Ext" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Connector" part="Screw_Terminal_01x02">
+      <description>Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <footprints>
+        <fp>TerminalBlock*:*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Screw_Terminal_01x02</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)</field>
+      </fields>
+      <pins>
+        <pin num="1" name="Pin_1" type="passive"/>
+        <pin num="2" name="Pin_2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="C">
+      <description>Unpolarized capacitor</description>
+      <footprints>
+        <fp>C_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="L">
+      <description>Inductor</description>
+      <footprints>
+        <fp>Choke_*</fp>
+        <fp>*Coil*</fp>
+        <fp>Inductor_*</fp>
+        <fp>L_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">L</field>
+        <field name="Value">L</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Inductor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="R">
+      <description>Resistor</description>
+      <footprints>
+        <fp>R_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="RF_Module" part="RAK3172-xx-8-SM-xI">
+      <description>LoRa Module, STM32WLE5, RU864/IN865/EU868, RAKwireless</description>
+      <docs>https://docs.rakwireless.com/Product-Categories/WisDuo/RAK3172-Module/Datasheet/</docs>
+      <footprints>
+        <fp>RAK3172*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">RAK3172-xx-8-SM-xI</field>
+        <field name="Footprint">RF_Module:RAK3172</field>
+        <field name="Datasheet">https://docs.rakwireless.com/Product-Categories/WisDuo/RAK3172-Module/Datasheet/</field>
+        <field name="Description">LoRa Module, STM32WLE5, RU864/IN865/EU868, RAKwireless</field>
+      </fields>
+      <pins>
+        <pin num="1" name="UART2_RX/PA3" type="bidirectional"/>
+        <pin num="2" name="UART2_TX/PA2" type="bidirectional"/>
+        <pin num="3" name="PA15/PIN_A4" type="bidirectional"/>
+        <pin num="4" name="PB6/UART1_TX" type="bidirectional"/>
+        <pin num="5" name="PB7/UART1_RX" type="bidirectional"/>
+        <pin num="6" name="PA1" type="bidirectional"/>
+        <pin num="7" name="PA13/SWDIO" type="bidirectional"/>
+        <pin num="8" name="PA14/SWCLK" type="bidirectional"/>
+        <pin num="9" name="PA12/SCL" type="bidirectional"/>
+        <pin num="10" name="PA11/SDA" type="bidirectional"/>
+        <pin num="11" name="GND" type="power_in"/>
+        <pin num="12" name="RF" type="passive"/>
+        <pin num="13" name="PA7/SPI1_MOSI" type="bidirectional"/>
+        <pin num="14" name="PA6/SPI1_MISO" type="bidirectional"/>
+        <pin num="15" name="PA5/SPI1_CLK" type="bidirectional"/>
+        <pin num="16" name="PA4/~{SPI1_SS}" type="bidirectional"/>
+        <pin num="17" name="GND" type="passive"/>
+        <pin num="18" name="GND" type="passive"/>
+        <pin num="19" name="PA8" type="bidirectional"/>
+        <pin num="20" name="PA9" type="bidirectional"/>
+        <pin num="21" name="BOOT0" type="input"/>
+        <pin num="22" name="~{RST}" type="passive"/>
+        <pin num="23" name="GND" type="passive"/>
+        <pin num="24" name="VDD" type="power_in"/>
+        <pin num="25" name="PA10/PIN_A3" type="bidirectional"/>
+        <pin num="26" name="PB2/PIN_A2" type="bidirectional"/>
+        <pin num="27" name="PB12" type="bidirectional"/>
+        <pin num="28" name="GND" type="passive"/>
+        <pin num="29" name="PA0" type="bidirectional"/>
+        <pin num="30" name="PB5" type="bidirectional"/>
+        <pin num="31" name="PB4/PIN_A1" type="bidirectional"/>
+        <pin num="32" name="PB3/PIN_A0" type="bidirectional"/>
+      </pins>
+    </libpart>
+    <libpart lib="SHT40-AD1B-R2" part="SHT40-AD1B-R2">
+      <description>Digital Relative Humidity Temperature Sensor, ±1.8 / max 3.5 %RH, ±0.2 °C, Ultra-Low-Power</description>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">SHT40-AD1B-R2</field>
+        <field name="Footprint">SHT40-AD1B-R2:SHT4X</field>
+        <field name="Datasheet"/>
+        <field name="Description">Digital Relative Humidity Temperature Sensor, ±1.8 / max 3.5 %RH, ±0.2 °C, Ultra-Low-Power</field>
+        <field name="MF">Sensirion</field>
+        <field name="Package">DFN-4 Sensirion</field>
+        <field name="Price">None</field>
+        <field name="SnapEDA_Link">https://www.snapeda.com/parts/SHT40-AD1B-R2/Sensirion/view-part/?ref=snap</field>
+        <field name="MP">SHT40-AD1B-R2</field>
+        <field name="Purchase-URL">https://www.snapeda.com/api/url_track_click_mouser/?unipart_id=5161667&amp;manufacturer=Sensirion&amp;part_name=SHT40-AD1B-R2&amp;search_term=None</field>
+        <field name="Availability">In Stock</field>
+        <field name="Check_prices">https://www.snapeda.com/parts/SHT40-AD1B-R2/Sensirion/view-part/?ref=eda</field>
+      </fields>
+      <pins>
+        <pin num="1" name="SDA" type="bidirectional"/>
+        <pin num="2" name="SCL" type="input"/>
+        <pin num="3" name="VDD" type="power_in"/>
+        <pin num="4" name="VSS" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="Switch" part="SW_SPST">
+      <description>Single Pole Single Throw (SPST) switch</description>
+      <fields>
+        <field name="Reference">SW</field>
+        <field name="Value">SW_SPST</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Single Pole Single Throw (SPST) switch</field>
+      </fields>
+      <pins>
+        <pin num="1" name="A" type="passive"/>
+        <pin num="2" name="B" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="antenne" part="Antenne_A1">
+      <fields>
+        <field name="Reference">A</field>
+        <field name="Value"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="VIN" type="input"/>
+        <pin num="2" name="GND" type="input"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="Battery_Management">
+      <uri>${KICAD10_SYMBOL_DIR}/Battery_Management.kicad_sym</uri>
+    </library>
+    <library logical="Connector">
+      <uri>${KICAD10_SYMBOL_DIR}/Connector.kicad_sym</uri>
+    </library>
+    <library logical="Device">
+      <uri>${KICAD10_SYMBOL_DIR}/Device.kicad_sym</uri>
+    </library>
+    <library logical="RF_Module">
+      <uri>${KICAD10_SYMBOL_DIR}/RF_Module.kicad_sym</uri>
+    </library>
+    <library logical="SHT40-AD1B-R2">
+      <uri>${KIPRJMOD}/symbols/SHT40-AD1B-R2.kicad_sym</uri>
+    </library>
+    <library logical="Switch">
+      <uri>${KICAD10_SYMBOL_DIR}/Switch.kicad_sym</uri>
+    </library>
+    <library logical="antenne">
+      <uri>${KIPRJMOD}/antenne.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/BQ25570/VBAT_STORAGE" class="Default">
+      <node ref="C22" pin="1" pintype="passive"/>
+      <node ref="C4" pin="1" pintype="passive"/>
+      <node ref="J19" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="U3" pin="18" pinfunction="VBAT_18" pintype="power_in"/>
+    </net>
+    <net code="2" name="/BQ25570/VRDIV" class="Default">
+      <node ref="ROK3" pin="1" pintype="passive"/>
+      <node ref="ROK3B1" pin="1" pintype="passive"/>
+      <node ref="ROUT2" pin="1" pintype="passive"/>
+      <node ref="ROUT2B1" pin="1" pintype="passive"/>
+      <node ref="ROV2" pin="1" pintype="passive"/>
+      <node ref="ROV2B1" pin="1" pintype="passive"/>
+      <node ref="U3" pin="8" pinfunction="VRDIV_8" pintype="output"/>
+    </net>
+    <net code="3" name="/Microcontroleur/RF_FEED" class="Default">
+      <node ref="R4" pin="1" pintype="passive"/>
+      <node ref="U1" pin="12" pinfunction="RF_12" pintype="passive"/>
+    </net>
+    <net code="4" name="/Microcontroleur/RF_MATCH" class="Default">
+      <node ref="C6" pin="2" pintype="passive"/>
+      <node ref="J3" pin="1" pinfunction="In_1" pintype="passive"/>
+      <node ref="R4" pin="2" pintype="passive"/>
+      <node ref="R6" pin="1" pintype="passive"/>
+    </net>
+    <net code="5" name="BOOT" class="Default">
+      <node ref="R3" pin="1" pintype="passive"/>
+      <node ref="SW1" pin="1" pinfunction="A_1" pintype="passive"/>
+      <node ref="U1" pin="21" pinfunction="BOOT0_21" pintype="input"/>
+    </net>
+    <net code="6" name="GND" class="Default">
+      <node ref="A1" pin="2" pinfunction="GND_2" pintype="input"/>
+      <node ref="C22" pin="2" pintype="passive"/>
+      <node ref="C3" pin="2" pintype="passive"/>
+      <node ref="C4" pin="2" pintype="passive"/>
+      <node ref="C5" pin="2" pintype="passive"/>
+      <node ref="C6" pin="1" pintype="passive"/>
+      <node ref="CBYP1" pin="2" pintype="passive"/>
+      <node ref="CIN1" pin="2" pintype="passive"/>
+      <node ref="CIN2" pin="2" pintype="passive"/>
+      <node ref="COUT1" pin="1" pintype="passive"/>
+      <node ref="CREF1" pin="2" pintype="passive"/>
+      <node ref="CSTOR1" pin="2" pintype="passive"/>
+      <node ref="J1" pin="4" pinfunction="Pin_4_4" pintype="passive"/>
+      <node ref="J10" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="J19" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="J3" pin="2" pinfunction="Ext_2" pintype="passive"/>
+      <node ref="J7" pin="4" pinfunction="Pin_4_4" pintype="passive"/>
+      <node ref="L1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R3" pin="2" pintype="passive"/>
+      <node ref="ROK1" pin="2" pintype="passive"/>
+      <node ref="ROK1B1" pin="2" pintype="passive"/>
+      <node ref="ROUT1" pin="2" pintype="passive"/>
+      <node ref="ROUT1B1" pin="2" pintype="passive"/>
+      <node ref="ROV1" pin="2" pintype="passive"/>
+      <node ref="ROV1B1" pin="2" pintype="passive"/>
+      <node ref="SW2" pin="2" pinfunction="B_2" pintype="passive"/>
+      <node ref="U1" pin="11" pinfunction="GND_11" pintype="power_in"/>
+      <node ref="U1" pin="17" pinfunction="GND_17" pintype="passive"/>
+      <node ref="U1" pin="18" pinfunction="GND_18" pintype="passive"/>
+      <node ref="U1" pin="23" pinfunction="GND_23" pintype="passive"/>
+      <node ref="U1" pin="28" pinfunction="GND_28" pintype="passive"/>
+      <node ref="U3" pin="1" pinfunction="VSS_1" pintype="power_in"/>
+      <node ref="U3" pin="15" pinfunction="VSS_15" pintype="passive"/>
+      <node ref="U3" pin="17" pinfunction="VSS_17" pintype="passive"/>
+      <node ref="U3" pin="21" pinfunction="VSS_21" pintype="passive"/>
+      <node ref="U3" pin="5" pinfunction="~{EN}_5" pintype="input"/>
+      <node ref="U3" pin="9" pinfunction="VSS_9" pintype="passive"/>
+      <node ref="U4" pin="4" pinfunction="VSS_4" pintype="power_in"/>
+    </net>
+    <net code="7" name="NRST" class="Default">
+      <node ref="C3" pin="1" pintype="passive"/>
+      <node ref="SW2" pin="1" pinfunction="A_1" pintype="passive"/>
+      <node ref="U1" pin="22" pinfunction="~{RST}_22" pintype="passive"/>
+    </net>
+    <net code="8" name="Net-(A1-VIN)" class="Default">
+      <node ref="A1" pin="1" pinfunction="VIN_1" pintype="input"/>
+      <node ref="L1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R6" pin="2" pintype="passive"/>
+    </net>
+    <net code="9" name="Net-(J5-Pin_2)" class="Default">
+      <node ref="CIN1" pin="1" pintype="passive"/>
+      <node ref="CIN2" pin="1" pintype="passive"/>
+      <node ref="J5" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="LBOOST1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U3" pin="2" pinfunction="VIN_DC_2" pintype="power_in"/>
+    </net>
+    <net code="10" name="Net-(J6-Pin_1)" class="Default">
+      <node ref="COUT1" pin="2" pintype="passive"/>
+      <node ref="J6" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="LBUCK1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U3" pin="14" pinfunction="VOUT_14" pintype="power_out"/>
+    </net>
+    <net code="11" name="Net-(J10-Pin_1)" class="Default">
+      <node ref="J10" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="J5" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+    </net>
+    <net code="12" name="Net-(U3-LBOOST)" class="Default">
+      <node ref="LBOOST1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U3" pin="20" pinfunction="LBOOST_20" pintype="passive"/>
+    </net>
+    <net code="13" name="Net-(U3-LBUCK)" class="Default">
+      <node ref="LBUCK1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U3" pin="16" pinfunction="LBUCK_16" pintype="passive"/>
+    </net>
+    <net code="14" name="Net-(U3-OK_HYST)" class="Default">
+      <node ref="ROK2" pin="1" pintype="passive"/>
+      <node ref="ROK2B1" pin="1" pintype="passive"/>
+      <node ref="ROK3" pin="2" pintype="passive"/>
+      <node ref="ROK3B1" pin="2" pintype="passive"/>
+      <node ref="U3" pin="10" pinfunction="OK_HYST_10" pintype="input"/>
+    </net>
+    <net code="15" name="Net-(U3-OK_PROG)" class="Default">
+      <node ref="ROK1" pin="1" pintype="passive"/>
+      <node ref="ROK1B1" pin="1" pintype="passive"/>
+      <node ref="ROK2" pin="2" pintype="passive"/>
+      <node ref="ROK2B1" pin="2" pintype="passive"/>
+      <node ref="U3" pin="11" pinfunction="OK_PROG_11" pintype="input"/>
+    </net>
+    <net code="16" name="Net-(U3-VBAT_OV)" class="Default">
+      <node ref="ROV1" pin="1" pintype="passive"/>
+      <node ref="ROV1B1" pin="1" pintype="passive"/>
+      <node ref="ROV2" pin="2" pintype="passive"/>
+      <node ref="ROV2B1" pin="2" pintype="passive"/>
+      <node ref="U3" pin="7" pinfunction="VBAT_OV_7" pintype="input"/>
+    </net>
+    <net code="17" name="Net-(U3-VOUT_SET)" class="Default">
+      <node ref="ROUT1" pin="1" pintype="passive"/>
+      <node ref="ROUT1B1" pin="1" pintype="passive"/>
+      <node ref="ROUT2" pin="2" pintype="passive"/>
+      <node ref="ROUT2B1" pin="2" pintype="passive"/>
+      <node ref="U3" pin="12" pinfunction="VOUT_SET_12" pintype="input"/>
+    </net>
+    <net code="18" name="Net-(U3-VREF_SAMP)" class="Default">
+      <node ref="CREF1" pin="1" pintype="passive"/>
+      <node ref="U3" pin="4" pinfunction="VREF_SAMP_4" pintype="passive"/>
+    </net>
+    <net code="19" name="PA0" class="Default">
+      <node ref="J4" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="U1" pin="29" pinfunction="PA0_29" pintype="bidirectional"/>
+    </net>
+    <net code="20" name="PA1" class="Default">
+      <node ref="J4" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="U1" pin="6" pinfunction="PA1_6" pintype="bidirectional"/>
+    </net>
+    <net code="21" name="PA8" class="Default">
+      <node ref="J4" pin="3" pinfunction="Pin_3_3" pintype="passive"/>
+      <node ref="U1" pin="19" pinfunction="PA8_19" pintype="bidirectional"/>
+    </net>
+    <net code="22" name="PA9" class="Default">
+      <node ref="J4" pin="4" pinfunction="Pin_4_4" pintype="passive"/>
+      <node ref="U1" pin="20" pinfunction="PA9_20" pintype="bidirectional"/>
+    </net>
+    <net code="23" name="PA15" class="Default">
+      <node ref="J2" pin="4" pinfunction="Pin_4_4" pintype="passive"/>
+      <node ref="U1" pin="3" pinfunction="PA15/PIN_A4_3" pintype="bidirectional"/>
+    </net>
+    <net code="24" name="PB2" class="Default">
+      <node ref="J2" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="U1" pin="26" pinfunction="PB2/PIN_A2_26" pintype="bidirectional"/>
+    </net>
+    <net code="25" name="PB3" class="Default">
+      <node ref="J2" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="U1" pin="32" pinfunction="PB3/PIN_A0_32" pintype="bidirectional"/>
+    </net>
+    <net code="26" name="PB4" class="Default">
+      <node ref="J2" pin="3" pinfunction="Pin_3_3" pintype="passive"/>
+      <node ref="U1" pin="31" pinfunction="PB4/PIN_A1_31" pintype="bidirectional"/>
+    </net>
+    <net code="27" name="PWR" class="Default">
+      <node ref="C5" pin="1" pintype="passive"/>
+      <node ref="J1" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="J6" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="J7" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="R8" pin="1" pintype="passive"/>
+      <node ref="R9" pin="1" pintype="passive"/>
+      <node ref="SW1" pin="2" pinfunction="B_2" pintype="passive"/>
+      <node ref="U1" pin="24" pinfunction="VDD_24" pintype="power_in"/>
+      <node ref="U4" pin="3" pinfunction="VDD_3" pintype="power_in"/>
+    </net>
+    <net code="28" name="SCL" class="Default">
+      <node ref="J7" pin="3" pinfunction="Pin_3_3" pintype="passive"/>
+      <node ref="R8" pin="2" pintype="passive"/>
+      <node ref="U1" pin="9" pinfunction="PA12/SCL_9" pintype="bidirectional"/>
+      <node ref="U4" pin="2" pinfunction="SCL_2" pintype="input"/>
+    </net>
+    <net code="29" name="SDA" class="Default">
+      <node ref="J7" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="R9" pin="2" pintype="passive"/>
+      <node ref="U1" pin="10" pinfunction="PA11/SDA_10" pintype="bidirectional"/>
+      <node ref="U4" pin="1" pinfunction="SDA_1" pintype="bidirectional"/>
+    </net>
+    <net code="30" name="UART2_RX" class="Default">
+      <node ref="J1" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="U1" pin="1" pinfunction="UART2_RX/PA3_1" pintype="bidirectional"/>
+    </net>
+    <net code="31" name="UART2_TX" class="Default">
+      <node ref="J1" pin="3" pinfunction="Pin_3_3" pintype="passive"/>
+      <node ref="U1" pin="2" pinfunction="UART2_TX/PA2_2" pintype="bidirectional"/>
+    </net>
+    <net code="32" name="VBAT_OK" class="Default">
+      <node ref="U3" pin="13" pinfunction="VBAT_OK_13" pintype="output"/>
+    </net>
+    <net code="33" name="VSTOR" class="Default">
+      <node ref="CBYP1" pin="1" pintype="passive"/>
+      <node ref="CSTOR1" pin="1" pintype="passive"/>
+      <node ref="U3" pin="19" pinfunction="VSTOR_19" pintype="power_out"/>
+      <node ref="U3" pin="3" pinfunction="VOC_SAMP_3" pintype="input"/>
+      <node ref="U3" pin="6" pinfunction="VSTOR_6" pintype="input"/>
+    </net>
+    <net code="34" name="unconnected-(U1-PA4/~{SPI1_SS}-Pad16)" class="Default">
+      <node ref="U1" pin="16" pinfunction="PA4/~{SPI1_SS}_16" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="35" name="unconnected-(U1-PA5/SPI1_CLK-Pad15)" class="Default">
+      <node ref="U1" pin="15" pinfunction="PA5/SPI1_CLK_15" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="36" name="unconnected-(U1-PA6/SPI1_MISO-Pad14)" class="Default">
+      <node ref="U1" pin="14" pinfunction="PA6/SPI1_MISO_14" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="37" name="unconnected-(U1-PA7/SPI1_MOSI-Pad13)" class="Default">
+      <node ref="U1" pin="13" pinfunction="PA7/SPI1_MOSI_13" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="38" name="unconnected-(U1-PA10/PIN_A3-Pad25)" class="Default">
+      <node ref="U1" pin="25" pinfunction="PA10/PIN_A3_25" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="39" name="unconnected-(U1-PA13/SWDIO-Pad7)" class="Default">
+      <node ref="U1" pin="7" pinfunction="PA13/SWDIO_7" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="40" name="unconnected-(U1-PA14/SWCLK-Pad8)" class="Default">
+      <node ref="U1" pin="8" pinfunction="PA14/SWCLK_8" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="41" name="unconnected-(U1-PB5-Pad30)" class="Default">
+      <node ref="U1" pin="30" pinfunction="PB5_30" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="42" name="unconnected-(U1-PB6/UART1_TX-Pad4)" class="Default">
+      <node ref="U1" pin="4" pinfunction="PB6/UART1_TX_4" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="43" name="unconnected-(U1-PB7/UART1_RX-Pad5)" class="Default">
+      <node ref="U1" pin="5" pinfunction="PB7/UART1_RX_5" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="44" name="unconnected-(U1-PB12-Pad27)" class="Default">
+      <node ref="U1" pin="27" pinfunction="PB12_27" pintype="bidirectional+no_connect"/>
+    </net>
+  </nets>
+</export>

@@ -1,0 +1,18 @@
+{
+  "rf_tracks_unchanged": true,
+  "antenna_pad_positions_sizes_offsets_nets_unchanged": true,
+  "footprints": 50,
+  "RF_track_segments": 11,
+  "storage_connector": {
+    "J19.1": "GND",
+    "J19.2": "/BQ25570/VBAT_STORAGE"
+  },
+  "GPIO_J2.4": "PA15 = U1.3",
+  "EN_U3.5": "GND",
+  "C22": "DNP; external storage required",
+  "RF_validated": false,
+  "segments_total": 420,
+  "vias_total": 205,
+  "publication_status": "VERSION PROVISOIRE - non validee RF/fabrication",
+  "date": "2026-11-29"
+}

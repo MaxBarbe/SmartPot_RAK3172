@@ -2,11 +2,23 @@
 
 Projet de **Maxime — [MaxBarbe](https://github.com/MaxBarbe)**, développé dans le cadre du Master M2 : carte RAK3172, gestion d’énergie BQ25570, capteur SHT40, antenne imprimée et pot modélisé en 3D.
 
-**Mise à jour du 28 octobre 2026.** La carte KiCad actuelle est la **V4 quatre couches**. Sa reconstruction CST avec excitation côté radio a produit un premier résultat M2 : **S11 = −8,97 dB à 868 MHz**. La convergence du maillage reste à démontrer. Une **V5 d’adaptation existe dans CST**, sans résultat publié à ce stade et sans modification de l’assemblage KiCad V4.
+**Mise à jour du 29 novembre 2026.** La dernière carte KiCad de travail est la **V5 - VERSION PROVISOIRE**, routée en quatre couches. Elle corrige EN, le raccord du stockage externe à VBAT et le repère PA15. Les contrôles DRC ne signalent aucune violation, connexion manquante ou différence schéma/PCB. L’ERC conserve cinq avertissements hérités de la V4, sans erreur. **La RF, le stockage réel et l’autonomie restent à valider avant fabrication.**
 
-[Projet KiCad V4](pot_fleur_v4_nouvelle_antenne/pot_fleur.kicad_pro) · [PCB](pot_fleur_v4_nouvelle_antenne/pot_fleur.kicad_pcb) · [Simulation V4 M2](CST/V4_U112_868/README.md) · [Proposition V5](CST/V5_ADAPTATION_868/README.md) · [Anciennes versions](old/README.md)
+[Projet KiCad V5 provisoire](pot_fleur_v5_provisoire/pot_fleur.kicad_pro) · [PCB V5](pot_fleur_v5_provisoire/pot_fleur.kicad_pcb) · [Modifications et limites](pot_fleur_v5_provisoire/README.md) · [Schéma PDF](pot_fleur_v5_provisoire/docs/Schema_V5_provisoire.pdf) · [Routage](pot_fleur_v5_provisoire/docs/Routage_V5.svg)
 
-## Carte V4 en 3D et intégration mécanique
+La V4 reste conservée comme référence. Son modèle CST M2 donnait **S11 = −8,97 dB à 868 MHz**, avec convergence non démontrée ; ce résultat ne valide pas la V5. Le dossier **V5 CST d’adaptation** du 28 octobre est une étude distincte : ses valeurs L/C ne sont pas appliquées dans cette V5 KiCad.
+
+[Référence KiCad V4](pot_fleur_v4_nouvelle_antenne/README.md) · [Simulation V4 M2](CST/V4_U112_868/README.md) · [Étude V5 CST](CST/V5_ADAPTATION_868/README.md) · [Anciennes versions](old/README.md)
+
+## V5 KiCad - version provisoire routée
+
+![Routage V5 provisoire, plans masqués pour la lecture](pot_fleur_v5_provisoire/docs/Routage_V5_sans_plans.png)
+
+Le PCB V5 conserve 50 empreintes, le contour 30 × 60 mm et les quatre couches. Le routage électronique reprend la V4, avec reprise locale d’EN et du stockage ; la ligne RF et l’antenne sont conservées. L’image masque les plans pour la lisibilité ; les plans restent présents dans le PCB.
+
+[Rapport DRC V5](pot_fleur_v5_provisoire/docs/DRC_V5.json) · [Rapport ERC V5](pot_fleur_v5_provisoire/docs/ERC_V5.json) · [Audit](pot_fleur_v5_provisoire/docs/Audit_modifications_V5.json) · [Brochage des connecteurs](pot_fleur_v5_provisoire/docs/Brochage_connecteurs_V5.csv)
+
+## Référence V4 en 3D et intégration mécanique
 
 <table>
 <tr>
@@ -61,7 +73,7 @@ M1 donnait −0,02676 dB à 868 MHz avec 205 387 cellules. L’écart M1/M2 rest
 
 La V5 est une **variante de simulation dérivée de la V4 M2**, pas une nouvelle carte KiCad validée. Elle conserve la géométrie et le port côté radio, et propose :
 
-| Emplacement | V4 KiCad actuelle | Proposition V5 CST |
+| Emplacement | V4 KiCad de référence | Proposition V5 CST |
 |---|---|---|
 | R4 | 0 Ω monté | Liaison 0 Ω conservée |
 | R6 | 0 Ω monté | Inductance série idéale **4,3 nH** |
