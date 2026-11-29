@@ -1,0 +1,11 @@
+{
+  "date": "2026-11-29",
+  "old_V4_RF_keepouts_removed": 11,
+  "new_V5_RF_keepouts": 6,
+  "layer": "F.Cu",
+  "half_width_from_RF_centerline_mm": 0.65,
+  "effect": "Interdiction des remplissages de cuivre seulement; aucune piste ajoutee",
+  "antenna_keepout_preserved": true,
+  "ground_reference_In1_preserved": true,
+  "RF_validated": false
+}

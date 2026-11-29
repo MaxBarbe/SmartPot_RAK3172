@@ -32,11 +32,13 @@ La commande externe d'EN est facultative. La datasheet TI recommande de relier E
 
 R4, J3, C6, R6 et L1 sont réalignés. Le trajet RF comporte maintenant **6 segments horizontaux / verticaux sur F.Cu**, sans via signal : **15,24 mm au lieu de 20,32 mm**, hors traversée des composants. La largeur provisoire reste 0,229278 mm. R4/R6 restent à 0 ohm ; C6/L1/J3 restent DNP et les passifs RF restent en 0603.
 
-Les retours GND sont repris à proximité des composants. Les vias de couture qui entraient en conflit avec la ligne ou les nouvelles plages de soudure sont retirés ou déplacés, puis les plans sont remplis à nouveau. Le contour d'occupation F.CrtYd de l'antenne suit désormais la zone réservée et sa languette GND, au lieu d'englober un rectangle vide devant l'antenne. Le cuivre des pads d'antenne et les surfaces d'exclusion sont comparés à la V4 : ils sont inchangés. L'empreinte locale est nommée `CST_IFA_868MHz_3QUARTS_V5` pour refléter ce changement de contour d'occupation.
+Les retours GND sont repris à proximité des composants. Les vias de couture qui entraient en conflit avec la ligne ou les nouvelles plages de soudure sont retirés ou déplacés, puis les plans sont remplis à nouveau. Le contour d'occupation F.CrtYd de l'antenne suit désormais la zone réservée et sa languette GND, au lieu d'englober un rectangle vide devant l'antenne. Le cuivre des pads d'antenne et les surfaces d'exclusion propres à l'antenne sont comparés à la V4 : ils sont inchangés. L'empreinte locale est nommée `CST_IFA_868MHz_3QUARTS_V5` pour refléter ce changement de contour d'occupation.
 
 ![Détail de la ligne RF réalignée, plans masqués](docs/RF_V5_droite.png)
 
 [Audit de la révision RF](docs/Revision_RF_droite.json).
+
+Les **11 anciennes exclusions de remplissage F.Cu qui suivaient la RF V4** sont supprimées et remplacées par **6 zones suivant les pistes V5 réelles**, à 0,65 mm de part et d'autre de leur axe. Ces hachures sont des règles interdisant les plans de cuivre, pas des pistes. L'exclusion sous l'antenne et son entrée sont conservées. Les plans ont été remplis et le DRC repassé à zéro. [Audit des zones RF](docs/Correction_zones_RF_V5.json).
 
 La nouvelle liaison VBAT et la connexion de masse modifient localement le cuivre : cette V5 n'a pas été simulée dans CST et aucun résultat S11 V4 n'est une validation de la V5. Aucun objectif -14 dB n'est annoncé comme atteint. Pas d'exports de fabrication fournis comme version validée.
 

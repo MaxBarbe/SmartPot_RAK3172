@@ -35,5 +35,8 @@
     "Un seul nom pour les lignes SDA et SCL",
     "Symbole BQ25570 local identique au cache de schema"
   ],
-  "electrical_connectivity_preserved_from_previous_V5": true
+  "electrical_connectivity_preserved_from_previous_V5": true,
+  "RF_pour_clearance_zones_updated_to_new_route": true,
+  "old_RF_clearance_zones_removed": 11,
+  "new_RF_clearance_zones": 6
 }
