@@ -1,0 +1,104 @@
+{
+  "cells": 60840,
+  "nodes": [
+    46,
+    53,
+    27
+  ],
+  "minimum_step_mm": [
+    0.9756263090478612,
+    1.4700622201202194,
+    0.8
+  ],
+  "intervals": [
+    {
+      "name": "feed_width",
+      "requested_range_mm": [
+        51.851151,
+        52.851151
+      ],
+      "native_nodes_mm": [
+        52.18459996687664
+      ],
+      "cells_within_range": 0
+    },
+    {
+      "name": "left_short",
+      "requested_range_mm": [
+        50.499999,
+        51.546391
+      ],
+      "native_nodes_mm": [
+        51.20897365782878
+      ],
+      "cells_within_range": 0
+    },
+    {
+      "name": "inner_vertical",
+      "requested_range_mm": [
+        55.482817,
+        56.579037
+      ],
+      "native_nodes_mm": [
+        55.62488378948954
+      ],
+      "cells_within_range": 0
+    },
+    {
+      "name": "right_vertical",
+      "requested_range_mm": [
+        78.403779,
+        79.499999
+      ],
+      "native_nodes_mm": [
+        78.56159217135493
+      ],
+      "cells_within_range": 0
+    },
+    {
+      "name": "top_strip",
+      "requested_range_mm": [
+        -51.5,
+        -50.5
+      ],
+      "native_nodes_mm": [
+        -51.47006222012022
+      ],
+      "cells_within_range": 0
+    },
+    {
+      "name": "lower_strip",
+      "requested_range_mm": [
+        -58.05,
+        -57
+      ],
+      "native_nodes_mm": [
+        -57.350311100603506
+      ],
+      "cells_within_range": 0
+    },
+    {
+      "name": "inner_strip",
+      "requested_range_mm": [
+        -54.55,
+        -53.5
+      ],
+      "native_nodes_mm": [
+        -54.41018666036186
+      ],
+      "cells_within_range": 0
+    },
+    {
+      "name": "substrate",
+      "requested_range_mm": [
+        -0.8,
+        0
+      ],
+      "native_nodes_mm": [
+        -0.8,
+        0.0
+      ],
+      "cells_within_range": 1
+    }
+  ]
+}

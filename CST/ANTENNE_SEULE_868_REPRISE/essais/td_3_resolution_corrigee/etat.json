@@ -1,0 +1,18 @@
+{
+  "label": "td_3_resolution_corrigee",
+  "feed_x_mm": 52.351151,
+  "tip_trim_mm": 4.753695,
+  "passes_max": 5,
+  "frequency_GHz": 0.868,
+  "port_type": "face_1mm_physical_edges",
+  "metal_model": "opaque_lossy_sheet",
+  "basis_order": "Second",
+  "solver": "HF Time Domain",
+  "cells_across_strip": 3,
+  "solver_return": null,
+  "status": "mesh_checked_not_solved",
+  "S11_real": null,
+  "S11_imag": null,
+  "S11_dB": null,
+  "mesh_cells": 60840
+}

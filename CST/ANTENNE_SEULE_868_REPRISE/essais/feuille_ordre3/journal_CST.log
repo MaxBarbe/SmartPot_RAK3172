@@ -1,0 +1,159 @@
+2026-12-02 15:28:50   In order to get an optimal performance, hyperthreading is ignored for parallel
+                      computations.
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:28:52   The frequency sample at 0.868 GHz has been chosen as the mesh adaptation
+                      frequency sample.
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:28:52   Units settings: 
+
+                        Dimensions: mm
+                        Frequency:  GHz
+                        Time:       ns
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:28:52   Boundary conditions: 
+
+                        YZsymmetry: none
+                        XZsymmetry: none
+                        XYsymmetry: none
+
+                        Xmin: expanded open
+                        Xmax: expanded open
+
+                        Ymin: expanded open
+                        Ymax: expanded open
+
+                        Zmin: expanded open
+                        Zmax: expanded open
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:28:52   Order settings: 
+
+                        Solver order   : 3rd (constant)
+                        Curved elements: up to order 5 (automatic)
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:28:52     Mesh time                :	1 s
+
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:28:52   
+                      ================================================================================
+                      Frequency Domain Solver calculation cycle started
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:28:52   Solver started at: 2026-12-02 15:28:52 +0100
+
+                        Module:  Frequency Domain: S-Parameter (Win 64)
+                        Version: 2026.4 Release from 2026-04-14 (change 1669599)
+
+                        Free disk space at solver start is 558 GB.
+
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:28:52   All discrete face ports are using a numerically calculated field, regardless of the port's shape.
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:28:52     Calculation 1 of 1 (Frequency: 0.868 GHz)
+
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:28:52   Running the PortModeSolver.
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:28:52   Adaptive mesh refinement pass 1
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:28:53     Matrix setup time        :	0 s
+                        Degrees of freedom       :	67110
+                        Number of mesh cells     :	3440
+
+                        Stimulation port         :	1
+                        Accuracy                 :	2.18455e-12
+                        Iterations               :	1
+                        Solver time              :	0 s
+
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:28:53   56% of all mesh edges seem to be longer than expected. The adaptive mesh refinement's growth limitation will therefore 
+                      use 15160 instead of 3391 mesh cells as a reference.
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:28:53   Running the PortModeSolver.
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:28:53   Adaptive mesh refinement pass 2
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:28:55     Matrix setup time        :	0 s
+                        Solver setup             :	1 s
+                        Degrees of freedom       :	91554
+                        Number of mesh cells     :	4723
+
+                        Stimulation port         :	1
+                        Accuracy                 :	2.47161e-12
+                        Iterations               :	1
+                        Solver time              :	0 s
+
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:28:55     Delta calculation        
+2026-12-02 15:28:55     All S-Parameters         :	0.393925
+2026-12-02 15:28:55   
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:28:55   Running the PortModeSolver.
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:28:55   Adaptive mesh refinement pass 3
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:28:57     Matrix setup time        :	0 s
+                        Solver setup             :	1 s
+                        Degrees of freedom       :	129027
+                        Number of mesh cells     :	6715
+
+                        Stimulation port         :	1
+                        Accuracy                 :	3.35971e-12
+                        Iterations               :	1
+                        Solver time              :	0 s
+
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:28:57     Delta calculation        
+2026-12-02 15:28:57     All S-Parameters         :	0.100914
+2026-12-02 15:28:57   
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:28:58   *** Error ***
+
+2026-12-02 15:28:58   This version is licensed for up to 8889 mesh cells only for the selected solver order. The current mesh size exceeds 
+                      this limit. Please reduce the mesh size accordingly.
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:28:58   Some exception was reported.
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:28:58     ----------------------------------------------------------------------------
+                                            Peak memory used (GB)         Free physical memory (GB) 
+                                                                          At begin     Minimum      
+                        ----------------------------------------------------------------------------
+                        Solver start        0.027                         15.651       15.650       
+                        Eq. system setup    0.395                         15.635       15.393       
+                        Eq. system solve    0.809                         15.465       14.995       
+                        Mesh refinement     0.320                         15.504       15.499       
+                        Solver run total    0.809                         15.651       14.995       
+
+                        Computer name       Maxime
+                        ----------------------------------------------------------------------------
+
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:28:58   Running post-processing.
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:28:58   Post-processing finished.
+
+                      ------------------------------------------------------------------------------

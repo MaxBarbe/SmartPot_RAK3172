@@ -1,0 +1,30 @@
+{
+    "parameters": [
+        {
+            "expr": "52.95",
+            "name": "feed_x",
+            "value": "52.95"
+        },
+        {
+            "expr": "7",
+            "name": "feed_length",
+            "value": "7"
+        },
+        {
+            "expr": "0",
+            "name": "tip_trim",
+            "value": "0"
+        },
+        {
+            "expr": "4.3",
+            "name": "eps_FR4",
+            "value": "4.3"
+        },
+        {
+            "expr": "0.02",
+            "name": "tanD_FR4",
+            "value": "0.02"
+        }
+    ],
+    "version": 1
+}

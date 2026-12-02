@@ -1,0 +1,220 @@
+{
+  "status": "importable_geometry_candidate_RF_NOT_validated",
+  "footprint": "IFA_868_CANDIDAT_NON_VALIDE.kicad_mod",
+  "sha256": "25345c2d994c2101b8a96064587281e27937cca702f316fd329e6e58ac7cddf4",
+  "source_trial": {
+    "label": "geo_012_p5",
+    "feed_x_mm": 52.351151,
+    "tip_trim_mm": 4.753695,
+    "passes_max": 5,
+    "returncode": 0,
+    "S11_real": -0.038172361,
+    "S11_imag": 0.026579902,
+    "S11_dB": -26.64818945522565
+  },
+  "origin_global_KiCad_mm": [
+    52.351151,
+    58.4
+  ],
+  "local_axes": "KiCad X right, Y down; do not mirror on top layer",
+  "RF_pin": "1",
+  "GND_pin": "2",
+  "net_tie": "1,2: intentional IFA DC short",
+  "pad_rectangles": [
+    {
+      "number": "1",
+      "rect_global_kicad_mm": [
+        51.851151,
+        52.851151,
+        58.2,
+        58.4
+      ],
+      "center_local_mm": [
+        0.0,
+        -0.10000000000000142
+      ],
+      "size_mm": [
+        1.0,
+        0.19999999999999574
+      ]
+    },
+    {
+      "number": "1",
+      "rect_global_kicad_mm": [
+        50.499999,
+        51.546391,
+        50.5,
+        60.5
+      ],
+      "center_local_mm": [
+        -1.3279560000000004,
+        -2.8999999999999986
+      ],
+      "size_mm": [
+        1.0463919999999973,
+        10.0
+      ]
+    },
+    {
+      "number": "1",
+      "rect_global_kicad_mm": [
+        51.851151,
+        52.851151,
+        51.4,
+        58.4
+      ],
+      "center_local_mm": [
+        0.0,
+        -3.5
+      ],
+      "size_mm": [
+        1.0,
+        7.0
+      ]
+    },
+    {
+      "number": "1",
+      "rect_global_kicad_mm": [
+        55.482817,
+        56.579037,
+        53.5,
+        58.05
+      ],
+      "center_local_mm": [
+        3.679775999999997,
+        -2.625
+      ],
+      "size_mm": [
+        1.0962200000000024,
+        4.549999999999997
+      ]
+    },
+    {
+      "number": "1",
+      "rect_global_kicad_mm": [
+        55.482818,
+        64.780669,
+        53.5,
+        54.55
+      ],
+      "center_local_mm": [
+        7.780592499999997,
+        -4.375
+      ],
+      "size_mm": [
+        9.297851000000001,
+        1.0499999999999972
+      ]
+    },
+    {
+      "number": "1",
+      "rect_global_kicad_mm": [
+        50.499999,
+        79.499999,
+        50.5,
+        51.5
+      ],
+      "center_local_mm": [
+        12.648848000000001,
+        -7.399999999999999
+      ],
+      "size_mm": [
+        29.0,
+        1.0
+      ]
+    },
+    {
+      "number": "1",
+      "rect_global_kicad_mm": [
+        55.482817,
+        79.499999,
+        57,
+        58.05
+      ],
+      "center_local_mm": [
+        15.140257000000005,
+        -0.875
+      ],
+      "size_mm": [
+        24.017182000000005,
+        1.0499999999999972
+      ]
+    },
+    {
+      "number": "1",
+      "rect_global_kicad_mm": [
+        78.403779,
+        79.499999,
+        50.5,
+        58.05
+      ],
+      "center_local_mm": [
+        26.600737999999993,
+        -4.125
+      ],
+      "size_mm": [
+        1.0962200000000024,
+        7.549999999999997
+      ]
+    },
+    {
+      "number": "2",
+      "rect_global_kicad_mm": [
+        50.499999,
+        51.546391,
+        60.3,
+        61.8
+      ],
+      "center_local_mm": [
+        -1.3279560000000004,
+        2.6499999999999986
+      ],
+      "size_mm": [
+        1.0463919999999973,
+        1.5
+      ]
+    }
+  ],
+  "reference_support_global_mm": {
+    "X": [
+      50,
+      80
+    ],
+    "Y": [
+      50,
+      110
+    ],
+    "thickness": 0.8
+  },
+  "reference_ground_global_mm": {
+    "X": [
+      50,
+      80
+    ],
+    "Y": [
+      60.5,
+      110
+    ]
+  },
+  "physical_feed_port_gap_mm": 2.1,
+  "CST_port_exported_as_copper": false,
+  "target_minus30_or_minus40_validated": false,
+  "native_KiCad_open_and_DRC_tested": false,
+  "checks_required": [
+    "Open footprint in KiCad and review rule areas for configured board layers",
+    "Assign RF to1 and GND to2; preserve net-tie declaration",
+    "Review physical RF feed route and ground connection; no fabricated port bridge",
+    "Re-simulate integrated board: full-board stackup and routing differ from isolated antenna"
+  ],
+  "CST_retained_edge_port_terminal_separation_mm": 2.45,
+  "CST_retained_port_global_KiCad_XY_mm": [
+    [
+      52.351151,
+      58.3
+    ],
+    [
+      52.351151,
+      60.75
+    ]
+  ]
+}

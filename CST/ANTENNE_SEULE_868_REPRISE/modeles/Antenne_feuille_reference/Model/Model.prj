@@ -1,0 +1,13 @@
+{
+   "Author": "maxim",
+   "Comment": "",
+   "Last Problem Type": "High Frequency",
+   "Last Solver Type": "HF Frequency Domain",
+   "Last Solver Type Abb": "f",
+   "Mesh Cells": "",
+   "Mesh Type": "Tetrahedral",
+   "Modeler Unique ID": "5:antenne_feuille_reference.cst?fec31c5c9392d5e9f795ace0285de6a0?4141:numberofparameters=5:port=1>mode=1>zre=0>zim=0:::tand_fr4?eps_fr4?tip_trim?feed_length?feed_x",
+   "ProjectVersion": "'# MWS Version: Version 2026.4 - Apr 14 2026 - ACIS 35.0.0 - Learning Edition",
+   "Results": "Unavailable",
+   "Version": "3"
+}

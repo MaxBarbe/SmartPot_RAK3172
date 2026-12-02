@@ -30,3 +30,10 @@
 /CST/ANTENNE_SEULE_868_M30/modeles/** binary
 /CST/ANTENNE_SEULE_868_M30/essais/*/*.txt -text -whitespace
 /CST/ANTENNE_SEULE_868_M30/essais/*/*.log -text -whitespace
+
+# Preserve antenna native models and raw solver evidence.
+/CST/ANTENNE_SEULE_868_REPRISE/modeles/** binary
+/CST/ANTENNE_SEULE_868_REPRISE/essais/*/*.txt -text -whitespace
+/CST/ANTENNE_SEULE_868_REPRISE/essais/*/*.log -text -whitespace
+/CST/ANTENNE_SEULE_868_REPRISE/*.zip binary
+/CST/ANTENNE_SEULE_868_REPRISE/LIVRAISON_KICAD/SmartPot_Antenne.pretty/*.kicad_mod -text whitespace=trailing-space,space-before-tab,cr-at-eol

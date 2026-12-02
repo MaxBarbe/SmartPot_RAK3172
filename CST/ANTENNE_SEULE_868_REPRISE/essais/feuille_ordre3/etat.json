@@ -1,0 +1,16 @@
+{
+  "label": "feuille_ordre3",
+  "feed_x_mm": 52.351151,
+  "tip_trim_mm": 4.753695,
+  "passes_max": 6,
+  "frequency_GHz": 0.868,
+  "port_type": "face_1mm_physical_edges",
+  "metal_model": "opaque_lossy_sheet",
+  "basis_order": "Third",
+  "solver_return": 0,
+  "status": "failed",
+  "S11_real": null,
+  "S11_imag": null,
+  "S11_dB": null,
+  "error": "CST solve failed; inspect native Model.log"
+}

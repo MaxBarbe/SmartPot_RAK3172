@@ -1,5 +1,9 @@
 # Simulations CST SmartPot — 868 MHz
 
+## Livraison de l’antenne pour KiCad — 2 décembre 2026
+
+[Reprise, étude arrêtée et export KiCad](ANTENNE_SEULE_868_REPRISE/README.md) : meilleur essai conservé −26,648 dB à 868 MHz, non convergé. [Archive de l’empreinte KiCad](ANTENNE_SEULE_868_REPRISE/Antenne_868_pour_KiCad.zip), brochage RF/GND, règles de cuivre et guide d’import disponibles. Aucun −30 / −40 dB validé.
+
 ## Antenne seule — 2 décembre 2026
 
 [Nouvelle étude de l’antenne seule](ANTENNE_SEULE_868_M30/README.md) : recherche vers −30 / −40 dB à 868 MHz. Meilleur essai −26,648 dB, non convergé ; contrôle plus fin −17,873 dB, puis limite de licence. Aucun objectif validé. Projet CST, courbe, exports et journaux inclus.

@@ -1,0 +1,160 @@
+2026-12-02 15:31:28   According to the selected features the <Time Domain Solver (HEX)> will be
+                      started.
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:31:28   
+                      Solver started at: 2026-12-02 15:31:28 +0100
+
+                        Module:  Time Domain: S-Parameter (Win 64)
+                        Version: 2026.4 Release from 2026-04-14 (change 1669599)
+
+2026-12-02 15:31:28   
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:31:28   
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:31:28   ======================================================================
+                      Solver uses float precision.
+                      ======================================================================
+
+
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:31:28   ======================================================================
+                       Solver cycle: 1
+                      ======================================================================
+
+                      Stimulation at discrete port 1 
+
+
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:31:29   Units settings: 
+
+                        Dimensions: mm
+                        Frequency:  GHz
+                        Time:       ns
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:31:29   The dispersive material update [Automatic] will be performed using the "Standard" update schema
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:31:34   The following discrete face port is connected to metal material:
+                      	1
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:31:34   Mesh statistics:
+
+                         Hexahedral mesh type: Perfect Boundary Approximation (PBA)
+                            Version: default
+
+                         Parallelization type: domain decomposition
+                            Number of parallel working threads: 2
+                            Number of calculation domains used: 2
+
+                         Used point accuracy enhancement value: 74.00%.
+                         Acceleration mode: CPU
+                         PBA fill limit: 99.00% (inverse)
+
+2026-12-02 15:31:35   Boundary conditions: 
+
+                        YZsymmetry: none
+                        XZsymmetry: none
+                        XYsymmetry: none
+
+                        Xmin: expanded open, 4 Layer, depth 57.9269 mm
+                        Xmax: expanded open, 4 Layer, depth 57.9269 mm
+
+                        Ymin: expanded open, 4 Layer, depth 57.8675 mm
+                        Ymax: expanded open, 4 Layer, depth 56.3542 mm
+
+                        Zmin: expanded open, 4 Layer, depth 57.2361 mm
+                        Zmax: expanded open, 4 Layer, depth 52.3832 mm
+
+                        PML-Type: Convolution PML
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:31:35   Frequency settings: 
+
+                        Fmin:         0.7
+                        Fmax:         1
+                        Nfsteps:      3001
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:31:35   Field update statistics:
+
+                        Number of components in total: 	379749
+                        Number of lossy metal components:	1938
+
+                      Subcycling state:      			Automatically deactivated
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:31:35   Port: 1
+
+                        Discrete element, reference impedance = 50 Ohm
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:32:03   
+                      --------------------------------------------------------------------------------
+2026-12-02 15:32:03   Steady state energy criterion met, solver finished successfully.
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:32:03   Frequency domain results normalized to default signal.
+
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:32:03   
+                        ----------------------------------------------------------------------------
+                                            Peak memory used (GB)         Free physical memory (GB) 
+                                                                          At begin     Minimum      
+                        ----------------------------------------------------------------------------
+                        CAD preparation     0.018                         15.877       15.877       
+                        Matrices calc.      0.052                         15.815       15.780       
+                        Solver run total    0.086                         15.885       15.783       
+                        ----------------------------------------------------------------------------
+
+                      --------------------------------------------------------------------------------
+                      Solver Statistics:
+
+                        Hardware:
+                           Computer name:                 	Maxime 
+
+                           Number of CPU threads:               4
+                           Hardware info:                  	Hardware Accelerator Device not activated
+
+                        Number of mesh cells:             	60840
+                        Excitation duration:              	2.36969917e+001 ns 
+                        Calculation time for excitation:  	7 	s
+                        Number of calculated pulse widths:	4.12833 
+                        Steady state accuracy limit:      	-70	dB 
+                        Simulated number of time steps:   	46610 
+                        Maximum number of time steps:     	2258009 
+                        Time step width:
+                           without subcycles:             	2.098927576e-003 ns
+                           used:                          	2.098927576e-003 ns
+
+                        CAD preparation time:             	0      	s
+                        Matrix calculation time:          	5 	s
+                        Solver setup time:                	2 	s
+                        Solver loop time:                 	25 	s
+                        Solver post-processing time:      	1 	s
+                                                          	------------
+                        Total solver time:                	33 	s
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:32:03   
+                        Total solver time (all cycles):      	33     	s
+                        Solver initialization and clean-up:  	1      	s
+                                                             	------------
+                        Total simulation time:               	34     	s
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:32:03   Time Domain: S-ParameterSolver finished at: 2026-12-02 15:32:03 +0100
+
+
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:32:04   Creating parametric 1D results for Run ID 1
+
+                      ------------------------------------------------------------------------------
