@@ -1,0 +1,8 @@
+{
+  "geometry_check_passed": true,
+  "copper_difference_mm2_with_reference_ground": 4.72510919280466e-14,
+  "no_port_copper_bridge": true,
+  "zones": 8,
+  "native_KiCad_import_DRC_tested": false,
+  "footprint_sha256": "0defc7f24e28c3368f4abdfc7a2976c74951de7ecedaeef1b45772168a4e42c9"
+}

@@ -6,11 +6,29 @@ Routage terminé pour ces corrections : **52 empreintes**, dont R10/R11 au dos p
 
 Cette V5 KiCad est distincte du dossier `CST/V5_ADAPTATION_868` : celui-ci est une ancienne proposition de simulation L/C. Ses valeurs 4,3 nH / 3,9 pF ne sont pas appliquées ici.
 
+## Antenne GEO010 retenue pour la V5 — 868 MHz
+
+La géométrie **GEO010 accordée à 868 MHz** est le choix retenu pour l'antenne A1 de la V5. Le PCB, l'empreinte locale et le schéma utilisent désormais **SmartPot_RF:CST_IFA_868MHz_GEO010_V5**.
+
+![Capture native CST : S11 à 868 MHz sur le maillage de travail](../CST/ANTENNE_GEO010_REFERENCE/captures/CST_S11_868_natif.png)
+
+**Lecture du marqueur CST : 868 MHz / −40,26 dB.** Ce résultat concerne l'antenne isolée avec son support et sa masse de référence, sur le maillage de travail de 30 240 cellules. **La convergence spatiale n'est pas obtenue** : les contrôles donnent −3,49 dB et −13,60 dB à 868 MHz. Le choix de géométrie est fixé pour la V5 ; la valeur −40,26 dB n'est pas une performance RF validée de la carte assemblée.
+
+<p align="center"><img src="../CST/ANTENNE_GEO010_REFERENCE/captures/CST_antenne_geometrie_recadree.png" alt="Géométrie native CST GEO010, support FR4 et masse de référence" width="300"></p>
+
+Vue native CST recadrée uniquement pour la lecture, sans redessin. [Original haute résolution](../CST/ANTENNE_GEO010_REFERENCE/captures/CST_antenne_geometrie_original.png) · [Traçabilité du recadrage](../CST/ANTENNE_GEO010_REFERENCE/captures/recadrage.json).
+
+[Étude CST et limites](../CST/ANTENNE_GEO010_REFERENCE/README.md) · [Projet CST retenu](../CST/ANTENNE_GEO010_REFERENCE/modeles/Antenne_GEO010_868_PROVISOIRE.cst) · [Empreinte intégrée à la V5](footprints/SmartPot_RF.pretty/CST_IFA_868MHz_GEO010_V5.kicad_mod) · [Livraison antenne seule pour KiCad](../ANTENNE_KICAD/GEO010_868/README.md) · [Audit d'intégration V5](docs/Antenne_GEO010_868_V5.json).
+
+Les rapports DRC/ERC, vues de routage, PDF et STEP V5 déjà présents précèdent cette révision d'A1. **Le DRC natif doit être relancé dans KiCad après cette modification** ; KiCad n'était pas disponible sur ce poste pour le refaire. Aucun calcul RF de la V5 assemblée n'est présenté.
+
 ## Modèle 3D actualisé
 
 [STEP de la carte assemblée](exports_3D/SmartPot_V5_assemblee.step) · [Vue du dessous](exports_3D/V5_dessous.png).
 
-![V5 assemblée](exports_3D/V5_dessus.png)
+![V5 assemblée avant révision GEO010](exports_3D/V5_dessus.png)
+
+Ce STEP et cette vue précèdent la nouvelle géométrie d’antenne A1.
 
 ## Calculateur TI et stockage à confirmer
 
@@ -50,19 +68,19 @@ Vue du dos : [R10/R11 et routage](docs/Routage_V5_dos.png).
 
 R4, J3, C6, R6 et L1 sont réalignés. Le trajet RF comporte maintenant **6 segments horizontaux / verticaux sur F.Cu**, sans via signal : **15,24 mm au lieu de 20,32 mm**, hors traversée des composants. La largeur provisoire reste 0,229278 mm. R4/R6 restent à 0 ohm ; C6/L1/J3 restent DNP et les passifs RF restent en 0603.
 
-Les retours GND sont repris à proximité des composants. Les vias de couture qui entraient en conflit avec la ligne ou les nouvelles plages de soudure sont retirés ou déplacés, puis les plans sont remplis à nouveau. Le contour d'occupation F.CrtYd de l'antenne suit désormais la zone réservée et sa languette GND, au lieu d'englober un rectangle vide devant l'antenne. Le cuivre des pads d'antenne et les surfaces d'exclusion propres à l'antenne sont comparés à la V4 : ils sont inchangés. L'empreinte locale est nommée `CST_IFA_868MHz_3QUARTS_V5` pour refléter ce changement de contour d'occupation.
+L'antenne A1 utilise maintenant CST_IFA_868MHz_GEO010_V5 : entrée X = 52,668427 mm, longueur d'entrée 7 mm, tip_trim = 3,636176 mm et brin ouvert de 10,415370 mm. Les autres pads, l'origine, les réseaux, les pistes, vias et zones du PCB sont conservés. Le contact cuivre de la piste existante avec la nouvelle entrée est préservé ; son axe est décalé de 0,281573 mm par rapport au port du modèle isolé. Cette intégration demande une validation RF de la carte.
 
-![Détail de la ligne RF réalignée, plans masqués](docs/RF_V5_droite.png)
+![Détail historique de la ligne RF avant révision GEO010, plans masqués](docs/RF_V5_droite.png)
 
 [Audit de la révision RF](docs/Revision_RF_droite.json).
 
-Les **11 anciennes exclusions de remplissage F.Cu qui suivaient la RF V4** sont supprimées et remplacées par **6 zones suivant les pistes V5 réelles**, à 0,65 mm de part et d'autre de leur axe. Ces hachures sont des règles interdisant les plans de cuivre, pas des pistes. L'exclusion sous l'antenne et son entrée sont conservées. Les plans ont été remplis et le DRC repassé à zéro. [Audit des zones RF](docs/Correction_zones_RF_V5.json).
+Les **11 anciennes exclusions de remplissage F.Cu qui suivaient la RF V4** sont supprimées et remplacées par **6 zones suivant les pistes V5 réelles**, à 0,65 mm de part et d'autre de leur axe. Ces hachures sont des règles interdisant les plans de cuivre, pas des pistes. L'exclusion sous l'antenne et son entrée sont conservées. Les plans avaient été remplis et le DRC repassé à zéro avant la révision GEO010. [Audit des zones RF](docs/Correction_zones_RF_V5.json).
 
 La nouvelle liaison VBAT et la connexion de masse modifient localement le cuivre : cette V5 n'a pas été simulée dans CST et aucun résultat S11 V4 n'est une validation de la V5. Aucun objectif -14 dB n'est annoncé comme atteint. Pas d'exports de fabrication fournis comme version validée.
 
 ## Contrôles et documents
 
-- [DRC du PCB](docs/DRC_V5.json) : 0 violation, 0 connexion manquante, 0 écart schéma/PCB avec les règles configurées, après remplissage des zones.
+- [DRC historique du PCB](docs/DRC_V5.json) : 0 violation avant la révision GEO010. Ce rapport doit être renouvelé après la modification d’A1.
 - [ERC du schéma](docs/ERC_V5.json) : **0 erreur et 0 avertissement**. Les causes sont corrigées, sans modifier les niveaux de sévérité ni les exclusions du projet : VBAT_OK est relié à PA7 via le pont R10/R11, sans NC sur ces deux broches ; le marqueur flottant et sa branche inutilisée sont retirés ; le bus utilise uniquement SDA et SCL ; le symbole BQ25570 est publié dans `symbols/SmartPot_Power.kicad_sym`, identique au cache de schéma avec son brochage conservé. Les NC physiques 9 et 17 restent reliées au PowerPAD/GND conformément à TI.
 - [Audit des modifications](docs/Audit_modifications_V5.json).
 - [Schéma PDF V5](docs/Schema_V5_provisoire.pdf).

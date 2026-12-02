@@ -1,0 +1,34 @@
+{
+   "execution": {
+      "classname": "SMAPowerByEmagHPCFrame",
+      "libname": "SMAPowerByEmagUI"
+   },
+   "inputVariables": [
+      {
+         "name": "feed_x",
+         "type": "float",
+         "value": 52.668427
+      },
+      {
+         "name": "feed_length",
+         "type": "float",
+         "value": 7.0
+      },
+      {
+         "name": "tip_trim",
+         "type": "float",
+         "value": 4.766172
+      },
+      {
+         "name": "eps_FR4",
+         "type": "float",
+         "value": 4.3
+      },
+      {
+         "name": "tanD_FR4",
+         "type": "float",
+         "value": 0.02
+      }
+   ],
+   "outputVariables": []
+}

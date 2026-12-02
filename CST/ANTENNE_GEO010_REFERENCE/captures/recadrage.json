@@ -1,0 +1,10 @@
+{
+  "source": "CST_antenne_geometrie_original.png",
+  "crop_pixels": [
+    2692,
+    2123,
+    3326,
+    3316
+  ],
+  "operation": "crop only, no resize or redraw; geometry unchanged"
+}

@@ -2468,7 +2468,7 @@
 			)
 		)
 	)
-	(footprint "SmartPot_RF:CST_IFA_868MHz_3QUARTS_V5"
+	(footprint "SmartPot_RF:CST_IFA_868MHz_GEO010_V5"
 		(layer "F.Cu")
 		(uuid "41a0d882-588d-49cd-a737-c77bc5c33966")
 		(at 52.044673 61.05)
@@ -2485,7 +2485,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "IFA_868_3QUARTS_A_VALIDER"
+		(property "Value" "IFA_GEO010_868_V5"
 			(at 0 2.6 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -2497,7 +2497,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://github.com/MaxBarbe/SmartPot_RAK3172/blob/main/CST/TP1_M2_Smart_2-3.cst"
+		(property "Datasheet" "https://github.com/MaxBarbe/SmartPot_RAK3172/blob/main/CST/ANTENNE_GEO010_REFERENCE/README.md"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -2508,7 +2508,7 @@
 				)
 			)
 		)
-		(property "Description" "CST IFA radiator; intentional short to GND through net tie; physical feed added, resimulation required"
+		(property "Description" "GEO010 selected V5 geometry; isolated CST result not mesh converged; full-board RF not validated"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -2593,7 +2593,7 @@
 			(uuid "d902c981-583f-40fa-b181-78deb7c3a2ef")
 		)
 		(pad "1" smd rect
-			(at 0.905327 -6.15)
+			(at 0.623754 -6.15)
 			(size 1 7)
 			(layers "F.Cu" "F.Mask")
 			(net "Net-(A1-VIN)")
@@ -2611,8 +2611,8 @@
 			(uuid "0bfa0009-b809-4e9e-8b5d-f359462e0e2b")
 		)
 		(pad "1" smd rect
-			(at 10.463918 -7.025)
-			(size 14.051546 1.05)
+			(at 8.645830 -7.025)
+			(size 10.415370 1.05)
 			(layers "F.Cu" "F.Mask")
 			(net "Net-(A1-VIN)")
 			(solder_mask_margin 0.05)

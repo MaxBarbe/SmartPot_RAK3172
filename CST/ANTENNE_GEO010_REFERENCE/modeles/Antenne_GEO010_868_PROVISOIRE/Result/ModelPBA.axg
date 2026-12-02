@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CSTAuxiliaryGeometry version="20170928">
+  <Objects>
+    <Object name="Ports\port1" id="3">
+      <Cone position="52.6684265 -60.1058083 0.0350000001" direction="0 -1 0" dimension="10 10 10" material="$PortMaterial$" text="1" short="1"/>
+      <LineSet points="52.6684265 -58.2999992 0.0350000001 52.6684265 -59.4616203 0.0350000001 52.6684265 -59.4616203 0.0350000001 52.6684265 -60.75 0.0350000001" stripped="1" material="$WireMaterial$"/>
+      <LineSet points="52.6684265 -59.4616203 0.0350000001 52.6684265 -60.75 0.0350000001" stripped="1" material=""/>
+    </Object>
+  </Objects>
+  <Materials>
+    <Material name="$noSnappingMaterial$">
+      <Drawstyle color="0 0 0" transparency="0" linestrength="5"/>
+    </Material>
+    <Material name="">
+      <Drawstyle color="0 0 0.949999988" transparency="0.600000024" linestrength="0"/>
+    </Material>
+  </Materials>
+  <Groups/>
+</CSTAuxiliaryGeometry>

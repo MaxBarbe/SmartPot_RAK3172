@@ -1,5 +1,10 @@
 # Simulations CST SmartPot — 868 MHz
 
+## GEO010 choisie puis accord numérique à 868 MHz
+
+[Référence sauvegardée et variante GEO010 à 868 MHz](ANTENNE_GEO010_REFERENCE/README.md). Le calcul de travail donne −40,26 dB à 868 MHz, mais les contrôles de maillage ne confirment pas ce résultat : convergence spatiale non obtenue. Projets CST, courbes, journaux et empreinte KiCad provisoire disponibles.
+
+
 ## Livraison de l’antenne pour KiCad — 2 décembre 2026
 
 [Reprise, étude arrêtée et export KiCad](ANTENNE_SEULE_868_REPRISE/README.md) : meilleur essai conservé −26,648 dB à 868 MHz, non convergé. [Archive de l’empreinte KiCad](ANTENNE_SEULE_868_REPRISE/Antenne_868_pour_KiCad.zip), brochage RF/GND, règles de cuivre et guide d’import disponibles. Aucun −30 / −40 dB validé.

@@ -1,0 +1,29 @@
+{
+  "label": "reference_energie70",
+  "feed_x_mm": 52.668427,
+  "tip_trim_mm": 4.766172,
+  "mesh_ratio": 10,
+  "near_steps": 10,
+  "energy_limit_dB": -70,
+  "source": "GEO010 user-selected TD reference",
+  "solver": "HF Time Domain",
+  "mesh_cells": 30240,
+  "solver_return": 1,
+  "status": "completed_numerical_validation_pending",
+  "error": null,
+  "S11_at_868_dB": -8.83950480223214,
+  "S11_at_868_real": 0.22592245932213484,
+  "S11_at_868_imag": 0.2821188144271123,
+  "Z_at_868_ohm": [
+    64.0383459312736,
+    41.56219663108459
+  ],
+  "minimum_sampled": {
+    "frequency_MHz": 873.65001,
+    "S11_dB": -54.34136929486948
+  },
+  "samples": 6001,
+  "native_complex_vs_dB_max_error": 7.044884178242228e-07,
+  "energy_criterion_met": true,
+  "spatial_convergence_demonstrated": false
+}

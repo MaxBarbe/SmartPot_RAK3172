@@ -1,0 +1,42 @@
+_______________________________________________________________________________________________________________________
+    Message output from C:\Users\maxim\Desktop\test\SmartPot_RAK3172\CST\ANTENNE_GEO010_REFERENCE\accord868\essais\accord868_energie80\accord868_energie80
+    Build: 2026.4 Release from 2026-04-14 (change 1669599)
+_______________________________________________________________________________________________________________________
+
+_______________________________________________________________________________________________________________________
+WARNING:
+Prevented attempt to change the value for parameter feed_x to 52.95 inside history rebuild at step 1.This can break parametrization and should be avoided. Please use the Parameter List to change the value of a parameter. The function "MakeSureParameterExists" can be used to create a parameter inside the history.
+
+_______________________________________________________________________________________________________________________
+WARNING:
+Prevented attempt to change the value for parameter tip_trim to 0 inside history rebuild at step 1.This can break parametrization and should be avoided. Please use the Parameter List to change the value of a parameter. The function "MakeSureParameterExists" can be used to create a parameter inside the history.
+
+_______________________________________________________________________________________________________________________
+Using 12 threads for parallelized CAD processing
+_______________________________________________________________________________________________________________________
+Matrix computation (PBA)
+	[Perfect Boundary Approximation (PBA), version: default]
+	[Matrixcalc GPU acceleration: off (by user)]
+
+_______________________________________________________________________________________________________________________
+Current PBA/TST version: default, 2.20260309 (diag 2)
+This is the newest version
+_______________________________________________________________________________________________________________________
+Solver Settings:
+Excited discrete port: 1 
+[Frequency domain results normalized to default signal]
+Excitation duration: 2.36969917e+001 ns 
+Steady state accuracy limit: -80 dB 
+Maximum number of time steps: 2402797 
+Time step width:
+     without subcycles: 1.972449811e-003 ns
+     used: 1.972449811e-003 ns
+Number of threads used: 4
+_______________________________________________________________________________________________________________________
+Steady state energy criterion met, solver finished successfully.
+_______________________________________________________________________________________________________________________
+Successfully finished Secondary Quantity Evaluation.
+_______________________________________________________________________________________________________________________
+Successfully finished Secondary Quantity Evaluation.
+_______________________________________________________________________________________________________________________
+Creating parametric 1D results for Run ID 1

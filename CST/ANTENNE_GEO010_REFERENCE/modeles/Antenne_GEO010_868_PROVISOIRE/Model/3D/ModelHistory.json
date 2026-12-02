@@ -1,0 +1,129 @@
+{
+    "general": {
+        "version": "2026.4",
+        "date": "2026-04-14",
+        "acis": "35.0.0",
+        "buildnumber": "20260414",
+        "project_type": "MWS",
+        "length": "mm",
+        "frequency": {
+            "unit": "GHz",
+            "minimum": "0.69999999999999996",
+            "maximum": "1",
+            "minimum_expr": "0.7",
+            "maximum_expr": "1"
+        },
+        "time": "ns",
+        "created": "2026.4|35.0.0|20260414"
+    },
+    "history": [
+        {
+            "caption": "Antenna only: materials, support and reference ground",
+            "version": "2026.4|35.0.0|20260414",
+            "hidden": false,
+            "type": "vba",
+            "code": [
+                "Scrambled \"04f1fca69968f17da6d0658fe556ade113d787b3cf11612a7dfb8c9fb307c102e3c52bd2d3edece9eaa7e0491f08d971b16961a3a82ffd1bd8f58130e51f1a0c28f70e6ed832a27ab33a7a9bb83f963b861522a3692d41dca78abd30481d809ddf5df1744ccdb05e7d22af7c7ad3fa9017d1926a176b0c49a1ad48b2da4ca15e3025a6fac89ac0eca85f6c16923bf51b0c581d56e4913c220da7f4a4ad3a70f34b3cde971cc08be87eb88ac390418aa521278e1f4b71eafd69d9aabe6497308f95a92eb90efab801dd828f03ce0388d65a2ec6bdf14beb97e7d82f3ca1a8e73eb50e3d9fade504b016162071a704dca555007c277a1044bd3b7f4dd683670b1a653a958a6cf8f92c707d69aa7182134fe09da86144992fa1cd735e9f40f3ca11d671d51531a324f00fb69821b26e29d30dd5ee8286482903ffcf8a3a1115f907e71984395fe2d74e4aab595a37a92a9b21d33b97dd50cf7a0344a1be28f125174e1ee1770a7d9eb3a26618efababa48e3c3af10426d0c85e0a9f8289f4ea3e22578c2c64ad3551f594e591719bc4d134be62f88ae2631dc8baed281c3af29905b823d4c129f307ce7ab1bb51fa0cc7d3dcf487288fad55012066aea4908fa8426294eb4a8e08d0b357bd9d05b4d49a10a9f2b9c320aee22a9ba5d19a6d0ab7925fba8f494d3c795e2ac196462dd07a1d5c456e381286a53098c03d7ae627337f5cb9a057d1e9ae0e71e43c61f012c6c679523de41f54ebf38fe45d41b9bb5737787399f760c49bc31b155ff3e1a2c576595bf01650ff56e80b44edfbb2f6e400bc4b4288e819a3e389f33d5d1045c82961017481bab28f38bdeadf346344661420251672df2ab5812eaeaeb3ca5544924b1926b9c976690911fa32ce86a95932e9438d25dfb19081af3a9a07f877c5b717b258d4f20c750c3d46aafdcc39d8e1f5bc7088cc1f665698f33f43d03ccc22b947bb2a226277c752facc0c9feb3c2914c50f19ab6d501b28e11d85e4f10fd6e656e32eadf1c48e8134b4f044a6b0f9eeff202770804bac4620affd157c13a0dcb6d44f318ad6cba5a6eb0aa40110d444c3ea7b4d38ad8967fcfb17eab0c87a23d6fcee6cd081abe8a6277a432a15a63dee7da34d9aaa0349bedd19553cb196733312246ec93f696e0c82c0bd120efc468a6cff1ad8f4ea89452519c75a51d87c825874b4d1156a4b255247e6c9a8fe97c610fd657dd9d67dba78a9d7145107d89cb8ee5130d84191a108ee87b1de2c3d\""
+            ]
+        },
+        {
+            "caption": "Radiator: Court_circuit_IFA",
+            "version": "2026.4|35.0.0|20260414",
+            "hidden": false,
+            "type": "vba",
+            "code": [
+                "Scrambled \"04d76bf7aef9753bfe815e086722c9565b01df4cbc989e71fb6faa798382bb87edb91b81e13d97443396e11bcc6f70a7c7c55ca44b229044e042c7ca980e02b77f84ddfd8cb15615be07a31f8f912111ffe1cf3a27e881d464c09821d875015951ae0b6f8aff018d6daed0a50c24d85cbf9f9cafa945223b9048f9b742a5d2185c75905c2458588e114553372cbc0cee11022b54e0eee7a9a82b69c1ded521f3d1305fc631ab9093a6d94ee36a993f32772f536813873213ceca076d6111858658\""
+            ]
+        },
+        {
+            "caption": "Radiator: Alimentation",
+            "version": "2026.4|35.0.0|20260414",
+            "hidden": false,
+            "type": "vba",
+            "code": [
+                "Scrambled \"049d29f0f4d1d75409514db09f790bb88acd10ec341079c0abb11a2072c60114c9cdd392d88a7be4cd971714828fc1fe25c24eb9cc0d2f46a108c9bceac5b017a49e408c656100e7d5d9afe03f6d511b3b019b91730f3350b950c4115d2b8770e85eca2252062c9b7c83476664ff35b080b40136a48b9a007ebfd38dbca022f384f94e9bd92f137650b9673378cd0d4e68c658c1ee64501a2905d8180f64b7619a6496a239587fb734f405cd1352f4a181d34c969f1d96b27803cf21e16da09af1\""
+            ]
+        },
+        {
+            "caption": "Radiator: Branche_interieure",
+            "version": "2026.4|35.0.0|20260414",
+            "hidden": false,
+            "type": "vba",
+            "code": [
+                "Scrambled \"047313b6ba1e574ea9d43aa4b9aa6498d74dfbba8e17928d8b8ae36ac0cdad33667f976bcd12ac835d857556fed11376b6533a0a3926d897656ad6f7c86afff4800eaef3af9fdf1eebd34cc89c65e3f28dd099c80c7caa2bce47e1294ce4f9fc3b9185c4e370e5046f6612bc2efc58a9f126065f1a606976c061e559611cbd8ecb6353494e331f24472ecbe863fabd3cade85c9e9eec3ea1c1b723b317c277193910c059b8ddb166910b1de08cd41804b364f32af584796bca3cb33225e0469026\""
+            ]
+        },
+        {
+            "caption": "Radiator: Extremite_ouverte",
+            "version": "2026.4|35.0.0|20260414",
+            "hidden": false,
+            "type": "vba",
+            "code": [
+                "Scrambled \"047f31d1164aa01eef63e915241abd3c74f995a607d626e15fb942a82f2419fc426395cc98c534256af47f5e2b59aa1ef01f9350a2b424b660bc6c0d0dcb1a9bd417ccfa785459ba332cd200259eb1dbdbed51dc91dcf6aa287ebf1712ac3c1fb84e68078a23acec46bf8d6d5223810c20e28fa42bd24ecfb0609ff8d0a9826367db008390713db8cf4e9a407710ae826f4be3810092f7b65d831c934e7085df90766f7c47c1d984139f3d0033906cd9b6ce58d73a8d67cfd9ab9956e3f7fbe720b9eb5a6cb79bb028971027dc195b30d4\""
+            ]
+        },
+        {
+            "caption": "Radiator: Brin_superieur",
+            "version": "2026.4|35.0.0|20260414",
+            "hidden": false,
+            "type": "vba",
+            "code": [
+                "Scrambled \"043f230e5ed93b5523d887b1e33dfbfc49d0c64cf5e3e2cb147af8542c8ff5a05e9a7671ebda6816c6590099e1d6813c57a086f25622d7adc90c318c26e7f262a521076aae191c6f402712e094455f97e2033f805998354da051bb6fb82e8ec2fc1cfa7c1e7926bf822780dd2990398e547d497974e7da5f109ffcb92370bf7e40f4f6617d9bcb1836365b70861aff17c933a1299b5a30b7646efad95a388ceec52cc4894631b664787c9c0483e45041e893ee53a7ffe4d1cb27217cc9d342d433\""
+            ]
+        },
+        {
+            "caption": "Radiator: Brin_inferieur",
+            "version": "2026.4|35.0.0|20260414",
+            "hidden": false,
+            "type": "vba",
+            "code": [
+                "Scrambled \"04138153acd0e01875a771d46547f398217e60b4c54724fd7bac399acb753798a655f5d6d53212178acd827ca7edaf63e67e8e6624a1a44d5158bf779326eb86aa9981b43f987af4d3dcabfd50537a4a84e9088450a23832f24ff641ea402a2e7810e9ddec2ac38b700d9ced61f7853ea31bef2dc6dce2c817a2beaf6e38bb576af6a03a7bbe4bdce58d563c4db1b8b0ea9944faf7c90b2a9985d0d46eddaa4b74cd4d97ab9b0d826d3bdff090986ffd5cc7c79a283f46a17cdfca8710c6d33487\""
+            ]
+        },
+        {
+            "caption": "Radiator: Brin_droit",
+            "version": "2026.4|35.0.0|20260414",
+            "hidden": false,
+            "type": "vba",
+            "code": [
+                "Scrambled \"04fe1368764aec06a1e80f8c25184a2b8d799b1b374447e290c0f8994861c6b34bb66fc8089ca26ebcda32d03e4459fc676b1ea2519214919e38ac9b7c42e152ee14a4f63fb11d3658ddc014c4dc8af6f8e521899e92fa7e63ff62797a3df00c893a57a749df83a3c81fa0943deffef9c3a4c1029284bc982d7ab20627b7dc137c013e47237bda8cdbbb5431032cdf1a958ccf18606c8f4003b945bc02baa48bd30178cef92f56f5aec79b040ea222f849232f9cbea44945fb20b4a3ad24e43eb3\""
+            ]
+        },
+        {
+            "caption": "Union of intentionally connected IFA copper",
+            "version": "2026.4|35.0.0|20260414",
+            "hidden": false,
+            "type": "vba",
+            "code": [
+                "Scrambled \"04503c533e4020f314e77a886ecbb8d049e5f6f99213acd011c0e9d8edc03a6b228af5496d245a21a29dd0b9aa75e4d8d1020402ea99b124fc06d67dc9ed42fe67b1d4661a787032f03d1f860da2cf98c2fdc3083522b0ac308ec7e342039efbe58d9a1b7bbe5eb4664aac1c5075069aa2c2da42fd5992e2b5c00b70b1f326e9222ce30e196eb4de503cce188d436b9cc495f7980d2fbbb9837f4fb4b071248ba0f25da79f359e07d5c21f20b65fadc7ec27a01c54fc1253191d547ff767b26add039c757efc31c342d1e5db9a6dc2fcb3a849db672a1e76ad91b0691fb8a88672583cc9443148abad6e89b375018a8b156572dcdc781dcb043fe22f3d76cfc9ad718146c1e7b66c0d53881e5c5c7b9eb0045537423209224428953322b8d7cca498d6dcf3bb45abe5fa48548b7245d8365a1140d46c548f573ce932301e4ff7be00780580c77eb3ea52e48ec389080f6241d597a3acb78ee50a3a06b4717d46b3dd836c2a0d0c98bee0965e57a031cfe3a363b9132b3b5840e06ca7b4f00058d2e91e03ca828ccfdb7d31d666a63c747e0e646fd2632921cf71c95cefb472e851f08e6234e43b8992a5d8194a0dbd887547822f496d127eca298452000fd9b3c2\""
+            ]
+        },
+        {
+            "caption": "50ohm antenna feed, physical copper above lower port gap",
+            "version": "2026.4|35.0.0|20260414",
+            "hidden": false,
+            "type": "vba",
+            "code": [
+                "Scrambled \"047fab138d2ac1192209abd3616c260beadd050b22f64ffa57b26d46bc16af341ad81afea6af339b07642eb26f0da4c2d295c46487c277eb4108d34c7208969409e8c156d04c111a452d3c6de7bac06fd890d389d2b5f587108aa122e86f9c7fa781802107241590acd304420ac2af0d45af1db3e1c425d441c3eec01334da4040bda7bee9e5d61bf2d69a50ad791349b7b948ee910bb3a62981e117602da2754667755c493d5b426cc0e977fd0e2bd41f975e325a6fb969f463da62d17d1e3cc1e7de5a905000c742e50d862bfe4c4262721916bde1407cecfa51511d36beac1227f7f9be870872eefb1ebc3bd3aa565be9d6acdc9564909aa563b27338f0f6d43c576a7083fff882816eb5e8ed353e76a64c98a5564bad8293f7023270b6de7df1a3c60a2d9afdae62f96061f84dfc81517e46804411b7d91bc7dc1435639d5197c432e5e38ccf2a8da0e0ef746bba11442c2464e44dffbb039cac1508a193d976e6d36304d747d7f517f1c95a2cb8a7a013ef5c836d626f61f623461b50cdba9784903794bf06f71ccd97d025ca42d7ba31928fe1761ce2f1a6a8798b10686e148070da9a752549d1bacb38d6e261efde97ab322eaa99ae732e489cf45f0f52ff159839d930141b78dc1bc9517809586d5509b6069000f0b6dbc794aab3dbca\""
+            ]
+        },
+        {
+            "caption": "change solver type",
+            "version": "2026.4|35.0.0|20260414",
+            "hidden": false,
+            "type": "vba",
+            "code": [
+                "Scrambled \"049e40dacf97e9a2134ac666e07b25c7feff89dda74bc747203aae4fe683c50f0e198f866c92d420e2a845ade00749a325\""
+            ]
+        },
+        {
+            "caption": "define time domain solver parameters",
+            "version": "2026.4|35.0.0|20260414",
+            "hidden": false,
+            "type": "vba",
+            "code": [
+                "Scrambled \"04f9244839353fa4a390d3679eea883865e5d3744e91f56d0021f814f3f2124da817b31cd09256bd8a47c0b75e7458cd8dd10dbbd7a739ff550b3a25facdce2746f949ea63f0df621e9b72764bd198a888252cb8274b40fbe968f6a329e355872da9d34238700f349ebc777a7db77bce3b9e2653b49371ba02deb92af42fd9c8f4980b53c359359b648f5a0a7153b7b298c62d9bfd20166df827a7b513ffb55ca53d31c1b629f1aab461936586b5bb3a293d8eca56c2ca6954f65f234935677dc8a31fa3d82db2893237ecfe32a9844175b68bee349074fa9e56815fb800521b2dc7abc575dd33bb26bbca5e0508a2fcc91254a13873cc66b59b07958e481c1a01b5ead23226d4f18afc09a5dc1cac5f9e6850f6c949dfbb38e62ede2ddcdee2cc0d9ce9c805b4b0c8e2388f51cb2ef2e24927597a23db41c4328e80f88170cc701497478bb926c95e0a972d4fe13af30fd563927bd1e295ac6d8ebf8a483ca5bb2cae03ab4b08d316a0785f195e365e0aefc1a332e2b96f64022484a61b290e8f8347297a819c99da94d573b54ab77bd81012344af3f6b35f67cc6eba4a2726d3b152a7cf35682ca9e2a75d58a2102da4edc95fe9c81722172bb8c544b1aa7ba5d702eefe2f8c1b16571cf10e13948c4180ee70c4b0b25e86521562062090833caaaefdad177f22c6fa4640f4ca579841\""
+            ]
+        }
+    ]
+}

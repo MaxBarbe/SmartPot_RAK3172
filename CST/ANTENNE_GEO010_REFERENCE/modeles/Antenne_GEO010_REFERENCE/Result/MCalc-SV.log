@@ -1,0 +1,12 @@
+ParaControl_AMD64-1xN @ Maxime:  =================================================================
+                                 Events - Cropping Matrices
+                                 -----------------------------------------------------------------
+                                 {13948} >2026-12-02 16:15:59.00218< Event :  Started SV-cropping
+                                 {13948} >2026-12-02 16:15:59.00227< Event :  Finished SV-cropping
+                                 =================================================================
+ParaControl_AMD64-1xN @ Maxime:  ==============================================================================================
+                                 2576.00 ms |          | SV-crop-all | Outside MCalcResultIdentification | 26.56 MB | 0.0000 MB
+                                 2577.00 ms |  --> 3rd | SV-crop-all |                        All meshes | 26.66 MB | 0.0983 MB
+                                 2584.00 ms | --> peak | SV-crop-all |                        All meshes | 26.67 MB | 0.0123 MB
+                                 2584.00 ms |  --> 2nd | SV-crop-all | Outside MCalcResultIdentification | 26.67 MB | 0.0000 MB
+                                 ==============================================================================================

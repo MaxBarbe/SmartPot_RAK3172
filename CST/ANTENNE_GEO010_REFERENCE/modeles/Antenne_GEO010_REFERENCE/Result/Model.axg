@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CSTAuxiliaryGeometry version="20170928" creator="modeler">
+  <Objects>
+    <Object name="Ports\port1" id="3">
+      <Cone position="52.6684265 -59.5250015 0.0350000001" direction="0 -2.45000005 0" dimension="10 10 10" material="$PortMaterial$" text="1" short="1"/>
+      <LineSet points="52.6684265 -58.2999992 0.0350000001 52.6684265 -60.75 0.0350000001" stripped="1" material="$WireMaterial$"/>
+    </Object>
+  </Objects>
+  <Materials/>
+  <Groups/>
+</CSTAuxiliaryGeometry>

@@ -2,7 +2,7 @@
 
 Projet de **Maxime — [MaxBarbe](https://github.com/MaxBarbe)**, développé dans le cadre du Master M2 : carte RAK3172, gestion d’énergie BQ25570, capteur SHT40, antenne imprimée et pot modélisé en 3D.
 
-**Mise à jour du 29 novembre 2026.** La dernière carte KiCad de travail est la **V5 - VERSION PROVISOIRE**, routée en quatre couches. Elle corrige EN, le raccord du stockage externe à VBAT et le repère PA15. Les contrôles DRC ne signalent aucune violation, connexion manquante ou différence schéma/PCB. L’ERC est également à zéro erreur et zéro avertissement. **La RF, le stockage réel et l’autonomie restent à valider avant fabrication.**
+**Mise à jour du 2 décembre 2026.** La carte de travail est la **V5 — version provisoire**, avec 52 empreintes sur quatre couches, surveillance VBAT_OK et antenne GEO010 sélectionnée à 868 MHz. La RF, le stockage réel et l’autonomie restent à valider avant fabrication. Les rapports DRC/ERC publiés précèdent la dernière modification de l’antenne.
 
 [Projet KiCad V5 provisoire](pot_fleur_v5_provisoire/pot_fleur.kicad_pro) · [PCB V5](pot_fleur_v5_provisoire/pot_fleur.kicad_pcb) · [Modifications et limites](pot_fleur_v5_provisoire/README.md) · [Schéma PDF](pot_fleur_v5_provisoire/docs/Schema_V5_provisoire.pdf) · [Routage](pot_fleur_v5_provisoire/docs/Routage_V5.svg)
 
@@ -10,11 +10,27 @@ La V4 reste conservée comme référence. Son modèle CST M2 donnait **S11 = −
 
 [Référence KiCad V4](pot_fleur_v4_nouvelle_antenne/README.md) · [Simulation V4 M2](CST/V4_U112_868/README.md) · [Étude V5 CST](CST/V5_ADAPTATION_868/README.md) · [Anciennes versions](old/README.md)
 
+## Antenne GEO010 retenue pour la V5 — 868 MHz
+
+La géométrie **GEO010 accordée à 868 MHz** est le choix retenu pour l'antenne A1 de la V5. Le PCB, l'empreinte locale et le schéma utilisent désormais **SmartPot_RF:CST_IFA_868MHz_GEO010_V5**.
+
+![Capture native CST : S11 à 868 MHz sur le maillage de travail](CST/ANTENNE_GEO010_REFERENCE/captures/CST_S11_868_natif.png)
+
+**Lecture du marqueur CST : 868 MHz / −40,26 dB.** Ce résultat concerne l'antenne isolée avec son support et sa masse de référence, sur le maillage de travail de 30 240 cellules. **La convergence spatiale n'est pas obtenue** : les contrôles donnent −3,49 dB et −13,60 dB à 868 MHz. Le choix de géométrie est fixé pour la V5 ; la valeur −40,26 dB n'est pas une performance RF validée de la carte assemblée.
+
+<p align="center"><img src="CST/ANTENNE_GEO010_REFERENCE/captures/CST_antenne_geometrie_recadree.png" alt="Géométrie native CST GEO010, support FR4 et masse de référence" width="300"></p>
+
+Vue native CST recadrée uniquement pour la lecture, sans redessin. [Original haute résolution](CST/ANTENNE_GEO010_REFERENCE/captures/CST_antenne_geometrie_original.png) · [Traçabilité du recadrage](CST/ANTENNE_GEO010_REFERENCE/captures/recadrage.json).
+
+[Étude CST et limites](CST/ANTENNE_GEO010_REFERENCE/README.md) · [Projet CST retenu](CST/ANTENNE_GEO010_REFERENCE/modeles/Antenne_GEO010_868_PROVISOIRE.cst) · [Empreinte intégrée à la V5](pot_fleur_v5_provisoire/footprints/SmartPot_RF.pretty/CST_IFA_868MHz_GEO010_V5.kicad_mod) · [Livraison antenne seule pour KiCad](ANTENNE_KICAD/GEO010_868/README.md) · [Audit d'intégration V5](pot_fleur_v5_provisoire/docs/Antenne_GEO010_868_V5.json).
+
+Les rapports DRC/ERC, vues de routage, PDF et STEP V5 déjà présents précèdent cette révision d'A1. **Le DRC natif doit être relancé dans KiCad après cette modification** ; KiCad n'était pas disponible sur ce poste pour le refaire. Aucun calcul RF de la V5 assemblée n'est présenté.
+
 ## V5 KiCad - version provisoire routée
 
 ![Routage V5 provisoire, plans masqués pour la lecture](pot_fleur_v5_provisoire/docs/Routage_V5_sans_plans.png)
 
-Le PCB V5 conserve 50 empreintes, le contour 30 × 60 mm et les quatre couches. Le routage électronique reprend la V4, avec reprise locale d’EN et du stockage. La ligne RF est réalignée et raccourcie de 20,32 à 15,24 mm ; le cuivre de l’antenne est conservé. L’image masque les plans pour la lisibilité ; les plans restent présents dans le PCB.
+Le PCB V5 conserve 52 empreintes, le contour 30 × 60 mm et les quatre couches. Le routage électronique reprend la V4, avec reprise locale d’EN et du stockage. La ligne RF est réalignée et raccourcie de 20,32 à 15,24 mm ; l’antenne A1 reprend maintenant la géométrie GEO010 décrite ci-dessus. Cette image de routage précède la révision GEO010 ; elle masque les plans pour la lisibilité, mais les plans restent présents dans le PCB.
 
 [Rapport DRC V5](pot_fleur_v5_provisoire/docs/DRC_V5.json) · [Rapport ERC V5](pot_fleur_v5_provisoire/docs/ERC_V5.json) · [Audit](pot_fleur_v5_provisoire/docs/Audit_modifications_V5.json) · [Brochage des connecteurs](pot_fleur_v5_provisoire/docs/Brochage_connecteurs_V5.csv)
 

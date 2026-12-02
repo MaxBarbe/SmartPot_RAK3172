@@ -1,0 +1,700 @@
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Wed Wed Dec  2 16:36:16 2026
+started: parallelization control
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+=============================================================================================================
+Access to CPU cores has been restricted for this process, reduce number of parallel matrixcalcs from 6 to 10.
+=============================================================================================================
+
+=================================================================================
+ - hardware info
+   + cpu name                    : 12th Gen Intel(R) Core(TM) i5-12600KF
+   + sockets                     : 1
+   + cores per socket            : 6
+   + hyperthreading              : on
+   + ht-units                    : 2
+   + efficiency cores            : 4, not used
+   + max cpuid level             : 32
+   + max cpuid ext. level        : 8
+   + numa nodes                  : 1
+   + Numa Memory Info
+     numa node     installed     available    (MByte)
+       0                 0         19560
+   + internal cpu info           : CPUID: selected engine is 'Leaf 0xB detection'
+performance cores:
+apic ids           : 0, 1, 8, 9, 16, 17, 24, 25, 32, 33, 40, 41
+apic ids (fallback): 0, 1, 8, 9, 16, 17, 24, 25, 32, 33, 40, 41
+from cpu registers: 0, 1, 8, 9, 16, 17, 24, 25, 32, 33, 40, 41
+fallback: 0, 1, 8, 9, 16, 17, 24, 25, 32, 33, 40, 41
+combined: 0, 1, 8, 9, 16, 17, 24, 25, 32, 33, 40, 41
+core 0 type: Intel Core
+core 1 type: Intel Core
+core 2 type: Intel Core
+core 3 type: Intel Core
+core 4 type: Intel Core
+core 5 type: Intel Core
+core 6 type: Intel Core
+core 7 type: Intel Core
+core 8 type: Intel Core
+core 9 type: Intel Core
+core 10 type: Intel Core
+core 11 type: Intel Core
+max id per cpu: 128
+SMT mask: 1
+Core mask: 7e
+Package mask: ffffff80
+set results:
+  - packages: 1
+  - cores: 6
+  - smts: 2
+generate core map, new implementation
+0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11
+packages: 1
+cores   : 6
+ht units: 2
+efficiency cores:
+apic ids           : 56, 58, 60, 62
+apic ids (fallback): 56, 58, 60, 62
+from cpu registers: 56, 58, 60, 62
+fallback: 56, 58, 60, 62
+combined: 56, 58, 60, 62
+core 0 type: Intel Atom
+core 1 type: Intel Atom
+core 2 type: Intel Atom
+core 3 type: Intel Atom
+max id per cpu: 128
+SMT mask: 1
+Core mask: 7e
+Package mask: ffffff80
+set results:
+  - packages: 1
+  - cores: 4
+  - smts: 1
+generate core map, new implementation
+0, 1, 2, 3
+packages: 1
+cores   : 4
+ht units: 1
+generate core map of combined efficiency and performance cores
+ - sockets ids in use            : 0
+ - pinning rule in use   : PINNING_RULE_MCALC_SKIP_ALL
+ - desired group         : 0
+ - num cores available   : 16
+ - efficiency cores      : 4, not used
+ - active core list from affinity: 
+   + num accessible procs          : 16
+   + num logical procs             : 16
+   + affinity (main thread)        : 1111111111111111
+   + socket ids                    : 0
+   + potential log. cores          : 0,2,4,6,8,10,12,13,14,15
+   + affinity                      : 1010101010101111
+   + core list                  (2): 0,2,4,6,8,10,12,13,14,15
+   + get list of cores again allowing for HT
+   + potential log. cores          : 0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15
+   + affinity                      : 1010101010101111
+   + core list                  (2): 0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15
+   + set/export affinity           : 0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15
+ - active cores          : 0,2,4,6,8,10,12,13,14,15
+ - hyperthreading        : on
+ - allowed core ids      : 0,2,4,6,8,10
+ - allowed core ids (aff): 101010 101010 0000
+ - used mask (string)    : 101010 101010 0000
+=================================================================================
+
+=========================================================================================================================================================
+Version: 2026.4 Release from 2026-04-14 (change 1669599) [Release]
+Workflow: QQ-Facets
+Operation: [acis, fpba, bg]
+Architecture: Windows, ID: AMD64
+System Windows-64bit
+Using processor group 0/1
+Matrix calculation information:
+# of Nodes: 0
+Concurrency: 0
+Start ID: 0
+Node ID: 0
+HEX Mesh information:
+Hex mesh: world: [hxr 0.0.0_37.41.22 [sm(37|41|22)] { (-0.0381743 | -0.198174 | -0.0889743) -> (0.168174 | 0.0381743 | 0.0882093) } np (no TSTs): 33374] 
+=========================================================================================================================================================
+
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Wed Wed Dec  2 16:36:16 2026
+started: processing CAD model
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+========================================================================
+Processing CAD model (for field results)
+	[Improved internal geometry representation]
+	[Accuracy improvement for long shapes in inhomogeneous mesh regions]
+Version: 2026.4 Release from 2026-04-14 (change 1669599)
+PBA version: default, 2.20260309 (diag 2)
+Model compatibility: 2026.20260414
+Sub-Workflow: Facets-QQ-GEX
+Workflow updated: -
+Wed Wed Dec  2 16:36:16 2026
+========================================================================
+
+========================================================================
+The maximum supported number of mesh cells without MPI is: 2,147,483,647
+========================================================================
+
+===========================================
+Finished CAD processing (for field results)
+===========================================
+
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Wed Wed Dec  2 16:36:17 2026
+Resource usage for processing CAD model:
+	Runtime                 00:00:00.00385 s
+	Peak Memory Usage                23 MB
+	--------------------------------------
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Wed Wed Dec  2 16:36:17 2026
+started: processing CAD model
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+========================================================================
+Processing CAD model
+	[Improved internal geometry representation]
+	[Accuracy improvement for long shapes in inhomogeneous mesh regions]
+Version: 2026.4 Release from 2026-04-14 (change 1669599)
+PBA version: default, 2.20260309 (diag 2)
+Model compatibility: 2026.20260414
+Sub-Workflow: Facets-QQ-GEX
+Workflow updated: -
+Wed Wed Dec  2 16:36:17 2026
+========================================================================
+
+----------------------------------------------
+Used point accuracy enhancement value: 75.00%.
+----------------------------------------------
+
+=============================================================================
+Mesh statistics:
+-----------------------------------------------------------------------------
+Minimum edge length (x): 0.771 @ mesh line 11 (x)
+Maximum edge length (x): 22.1 @ mesh line 0 (x)
+Minimum face area (x): 0.799 @ mesh lines 27 | 10 (y | z)
+Maximum face area (x): 736 @ mesh lines 0 | 20 (y | z)
+Minimum edge length (y): 0.957 @ mesh line 27 (y)
+Maximum edge length (y): 27 @ mesh line 0 (y)
+Minimum face area (y): 0.643 @ mesh lines 10 | 11 (z | x)
+Maximum face area (y): 602 @ mesh lines 20 | 0 (z | x)
+Minimum edge length (z): 0.835 @ mesh line 10 (z)
+Maximum edge length (z): 27.3 @ mesh line 20 (z)
+Minimum face area (z): 0.737 @ mesh lines 11 | 27 (x | y)
+Maximum face area (z): 596 @ mesh lines 0 | 0 (x | y)
+Maximum mesh face aspect ratio (x): 32.3 : 1.0  @ mesh lines 0 | 10 (y | z)
+Maximum mesh face aspect ratio (y): 35.4 : 1.0  @ mesh lines 20 | 11 (z | x)
+Maximum mesh face aspect ratio (z): 35 : 1.0  @ mesh lines 11 | 0 (x | y)
+=============================================================================
+
+=============================================================================
+Available resources to store TST cells: 2147450273 (6434500.73% of mesh size)
+=============================================================================
+
+========================================================================
+The maximum supported number of mesh cells without MPI is: 2,147,483,647
+========================================================================
+
+------------------------------------------------------------------------------------------------
+Geometry processing log
+	PEC background is represented by CAD geometry: false
+	Background shape: added
+	Multithread portion: 100.00
+	Number of CAD shapes: 2
+	Number of lumps: 0
+------------------------------------------------------------------------------------------------
+====================================================================================
+------------------------------------------------------------------------------------
+ 
+====================================================================================
+== CST Matrix Calculation Priority Log ==
+====================================================================================
+Priorities are sorted in ascending order beginning with the lowest priority
+Priority scheme based on: material properties [mcalc defaults]
+All shapes have a 2D or 3D geometric representation
+ 
+Group | Shape-ID | Shape-name              | Material       |    Material-attributes
+    1 |        2 | Antenne:Support_FR4     | FR4_PROVISOIRE |      kappa-eps.normal.
+    2 |        1 | Antenne:Masse_reference | Cuivre         | pec.surface-impedance.
+====================================================================================
+ 
+------------------------------------------------------------------------------------
+ 
+====================================================================================
+
+************************************************************************************************
+General settings
+	PBA version: default, 2.20260309 (diag 2), potentials: not required
+	Model compatibility: 2026.20260414
+	Software version: 2026.4 Release from 2026-04-14 (change 1669599)
+	TST specials: -
+------------------------------------------------------------------------------------------------
+Geometry processor: default
+	Geo accuracy: 75.000000
+	Watertightness check: true
+	Self intersection check: false
+	Inheritance (all): false
+	Normal dominance (all): false
+	Normal dominance (ports): false
+	Flanges hollow: true
+	One shape per flange: false
+	Multi threading: true
+		max # of threads used: 12
+		requested max # of threads: 12
+		representation: indexed
+		method: multi thread
+		retry: no
+------------------------------------------------------------------------------------------------
+CAD processing settings are set to default
+------------------------------------------------------------------------------------------------
+Connectivity settings
+	Workflow selection: 0
+	Workflow version: 20180101
+	Gap detection: true
+	Gap detection version: 2
+	TST version: default, 2.20260309 (diag 2), potentials: not required
+	QQ workflow: true
+	CoCo workflow: true
+	Legacy topology: false
+	Connectivity check: false
+------------------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------------
+CAD Processing Version Info
+	ACIS version installed:	35.0.0
+	ACIS version used:	35.0.0
+------------------------------------------------------------------------------------------------
+Success method:	multi-thread-22
+************************************************************************************************
+
+-------------------------------------------------------------------------------
+TST aware field source monitor processing forced by environment variable: false
+No TST aware field source monitors to be processed
+-------------------------------------------------------------------------------
+
+=======================
+Finished CAD processing
+=======================
+
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Wed Wed Dec  2 16:36:17 2026
+Resource usage for processing CAD model:
+	Runtime                 00:00:00.00404 s
+	Peak Memory Usage                24 MB
+	--------------------------------------
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+
+=============================================================================================================
+Access to CPU cores has been restricted for this process, reduce number of parallel matrixcalcs from 6 to 10.
+=============================================================================================================
+
+=============================================================================================================
+Access to CPU cores has been restricted for this process, reduce number of parallel matrixcalcs from 6 to 10.
+=============================================================================================================
+
+=============================================================================================================
+Access to CPU cores has been restricted for this process, reduce number of parallel matrixcalcs from 6 to 10.
+=============================================================================================================
+
+=============================================================================================================
+Access to CPU cores has been restricted for this process, reduce number of parallel matrixcalcs from 6 to 10.
+=============================================================================================================
+
+------------------------------------------------------------
+Parallelization Info
+------------------------------------------------------------
+Hyperthreading active: true
+Hyperthreading used: false
+Number of concurrent threads: 1
+Number of concurrent threads using GPU: 0
+Number of node domains: 1
+Domains-to-threads scaling: 2
+Average FI domain size: 2e+04
+Nice mode: true
+Delayed matrix calculation start: false
+Load balancing: Version 20090403
+Number of mesh fill domains: 2
+Memory downscale: 1
+Shared memory representation: none
+CPU load: 10.00%
+Emptiness: 0.00%
+Hex mesh complexity: 0.03024
+Geometric complexity: 0.00128
+lower size limit of domain (1D): 60
+------------------------------------------------------------
+Node order
+0
+------------------------------------------------------------
+
+-------------------------------------------------------------------
+Matrix calculation job submit section 0
+Currently running jobs: 0
+Waiting jobs: 1
+Concurrency for section: 1/1
+Memory physically installed: 34.1641 GB
+Memory hidden from installed: 0 GB
+Memory currently available: 20.4025 GB
+Memory already used: 13.7616 GB
+Memory reserved: 0 GB - Scale: 0.6
+Running 1 number of jobs in parallel
+Matrix calculation @ 1xN-Node 0000
+	Mesh coverage: 3024000.00 %
+	Estimated peak memory usage per node: 82 MB , tightness: 0.40 %
+	GPU acceleration: off
+	Processor group: 0
+Node distribution on 1 processor group: 1
+-------------------------------------------------------------------
+
+===========================================
+Data rearrangement statistics:
+Disk IO directories:	00:00:00.0000
+Disk IO node domain files:	00:00:00.0001
+Disk IO FI domain files:	00:00:00.0000
+Disk IO meta information:	00:00:00.0000
+Sequential merge (TST):	00:00:00.0024
+===========================================
+
+1xN000:  ==============================================================================================
+         [Boundaries] - MCalc
+         open-add-space, open-add-space, open-add-space, open-add-space, open-add-space, open-add-space
+         ==============================================================================================
+
+1xN000:  ========================================
+         [Mesh] Matrix calculation - NO ACIS mode
+         [Mesh] 1xN MPI or parallelization mode
+         ========================================
+
+1xN000:  =============================
+         [Mesh] Expansion: 0 0 0 0 0 0
+         =============================
+
+1xN000:  =================================================================================
+          - hardware info
+            + cpu name                    : 12th Gen Intel(R) Core(TM) i5-12600KF
+            + sockets                     : 1
+            + cores per socket            : 6
+            + hyperthreading              : on
+            + ht-units                    : 2
+            + efficiency cores            : 4, not used
+            + max cpuid level             : 32
+            + max cpuid ext. level        : 8
+            + numa nodes                  : 1
+            + Numa Memory Info
+              numa node     installed     available    (MByte)
+                0                 0         19467
+            + internal cpu info           : CPUID: selected engine is 'Leaf 0xB detection'
+         performance cores:
+         apic ids           : 0, 1, 8, 9, 16, 17, 24, 25, 32, 33, 40, 41
+         apic ids (fallback): 0, 1, 8, 9, 16, 17, 24, 25, 32, 33, 40, 41
+         from cpu registers: 0, 1, 8, 9, 16, 17, 24, 25, 32, 33, 40, 41
+         fallback: 0, 1, 8, 9, 16, 17, 24, 25, 32, 33, 40, 41
+         combined: 0, 1, 8, 9, 16, 17, 24, 25, 32, 33, 40, 41
+         core 0 type: Intel Core
+         core 1 type: Intel Core
+         core 2 type: Intel Core
+         core 3 type: Intel Core
+         core 4 type: Intel Core
+         core 5 type: Intel Core
+         core 6 type: Intel Core
+         core 7 type: Intel Core
+         core 8 type: Intel Core
+         core 9 type: Intel Core
+         core 10 type: Intel Core
+         core 11 type: Intel Core
+         max id per cpu: 128
+         SMT mask: 1
+         Core mask: 7e
+         Package mask: ffffff80
+         set results:
+           - packages: 1
+           - cores: 6
+           - smts: 2
+         generate core map, new implementation
+         0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11
+         packages: 1
+         cores   : 6
+         ht units: 2
+         efficiency cores:
+         apic ids           : 56, 58, 60, 62
+         apic ids (fallback): 56, 58, 60, 62
+         from cpu registers: 56, 58, 60, 62
+         fallback: 56, 58, 60, 62
+         combined: 56, 58, 60, 62
+         core 0 type: Intel Atom
+         core 1 type: Intel Atom
+         core 2 type: Intel Atom
+         core 3 type: Intel Atom
+         max id per cpu: 128
+         SMT mask: 1
+         Core mask: 7e
+         Package mask: ffffff80
+         set results:
+           - packages: 1
+           - cores: 4
+           - smts: 1
+         generate core map, new implementation
+         0, 1, 2, 3
+         packages: 1
+         cores   : 4
+         ht units: 1
+         generate core map of combined efficiency and performance cores
+          - sockets ids in use            : 0
+          - pinning rule in use   : PINNING_RULE_MCALC_SKIP_ALL
+          - desired group         : 0
+          - num cores available   : 16
+          - efficiency cores      : 4, not used
+          - active core list from affinity:
+            + num accessible procs          : 16
+            + num logical procs             : 16
+            + affinity (main thread)        : 1111111111111111
+            + socket ids                    : 0
+            + potential log. cores          : 0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15
+            + affinity                      : 1111111111111111
+            + core list                  (2): 0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15
+            + use the list now
+            + set/export affinity           : 0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15
+          - active cores          : 0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15
+          - hyperthreading        : on
+          - skip pinning: + allowed number of sockets = available number of sockets
+                          + hyperthreading allowed by solver
+         =================================================================================
+
+1xN000:  ==============================================================================================================================================================
+         Version: 2026.4 Release from 2026-04-14 (change 1669599) [Release]
+         Workflow: PBA matrix coefficients
+         Operation: [fpba, meshfill, bg, port-path, tst, tst-nextgen, coeff, surface-imp]
+         Architecture: Windows, ID: AMD64
+         System Windows-64bit
+         Using processor group 0/1
+         Matrix calculation information:
+         # of Nodes: 1
+         Concurrency: 1
+         Start ID: 0
+         Node ID: 0
+         HEX Mesh information:
+         Hex mesh: world: [hxr 0.0.0_37.41.22 [sm(37|41|22)] { (-0.0381743 | -0.198174 | -0.0889743) -> (0.168174 | 0.0381743 | 0.0882093) } np (no TSTs): 33374]
+         Hex mesh: mcalc-node: [hxr 0.0.0_37.41.22 [sm(37|41|22)] { (-0.0381743 | -0.198174 | -0.0889743) -> (0.168174 | 0.0381743 | 0.0882093) } np (no TSTs): 33374]
+         ==============================================================================================================================================================
+
+1xN000:  -----------------------------------------------------
+         Memory status on node "1xN000" for matrix calculation
+         	Estimated memory consumption: 0.0820128 GB
+         	Physical memory installed: 34.1641 GB
+         	Available physical memory: 20.4153 GB
+         	Available relative memory: 59.7565 %
+         -----------------------------------------------------
+
+1xN000:  >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+         Wed Wed Dec  2 16:36:17 2026
+         started: calculating matrix coefficients per node
+         >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+1xN000:  ============================================================
+         Matrix computation (PBA)
+         	[Perfect Boundary Approximation (PBA), version: default]
+         	[Matrixcalc GPU acceleration: off (by user)]
+         Version: 2026.4 Release from 2026-04-14 (change 1669599)
+         PBA version: default, 2.20260309 (diag 2)
+         Model compatibility: 2026.20260414
+         Sub-Workflow: FARM-1xN-TST2-Node
+         Workflow updated: -
+         Wed Wed Dec  2 16:36:17 2026
+         ============================================================
+
+1xN000:  ----------------------------------------------
+         Used point accuracy enhancement value: 75.00%.
+         ----------------------------------------------
+
+1xN000:  -------------------------------------------------
+         Geometry representation: compact
+         Shared memory: none
+         FARM allocation scheme: PA
+         Parallelization: on, used
+
+1xN000:  Gap-Detection activated for FARM-topology. Gaps are resolved, even partially.: gap tolerance value is 0.001000 and mesh geometry scale is 0.001000
+1xN000:
+1xN000:
+
+
+
+1xN000:  ----------------------
+         Acceleration mode: CPU
+         ----------------------
+
+1xN000:  Port homogenization method: M2H point index deviation
+1xN000:  ccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+         FARM/Meshfill cache is set to 8 (local FI domains: 2, dynamic: false)
+         ccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+
+1xN000:  =============================================================
+         Hex cell analyzer settings:
+         	max number of E fields per mesh edge: 2
+         	max number of H fields per mesh face: 4
+         	supporting dual grid: false
+         	performance improvement: ROI limit: true
+         	performance improvement: ROI threshold: 2
+         	performance improvement: single topology extraction: true
+         	performance improvement: pre-categorize cell volume: true
+         	periodic align: 0
+         	periodic cells: true
+         	homogenization version: pid
+         =============================================================
+
+1xN000:  ===============
+         TST specials: -
+         ===============
+
+1xN000:  ===============================================================================================================================================
+         TST cell analysis in range (0 | 0 | 0) -> (37 | 41 | 22) [total range (0 | 0 | 0) -> (37 | 41 | 22)]  [mpi range (0 | 0 | 0) -> (37 | 41 | 22)]
+         ===============================================================================================================================================
+
+1xN000:  -------------------------------------
+         No TST Regions @ node 1xN000
+         	total # 5692
+         	cells # 5692 (PBA # 0, SB # 5692)
+         	faces # 17076
+         	edges # 17076
+         -------------------------------------
+
+1xN000:  -------------------
+         TST Statistics:
+         E Split (0 | 0 | 0)
+         E Adapt (0 | 0 | 0)
+         B Split (0 | 0 | 0)
+         B Adapt (0 | 0 | 0)
+         -------------------
+
+1xN000:  -------------------------------------------------------------
+         TST Version 2.20260309, tst tiny faces fix: on, TST1 BWC: off
+         -------------------------------------------------------------
+
+1xN000:  MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM
+         M2H setup as requested by solver
+         # of M2H matrices: 4
+         	M2H matrix: rep: e, alloc: n, dim: 3, sub: 1
+         	M2H matrix: rep: e, alloc: d, dim: 3, sub: 1
+         	M2H matrix: rep: f, alloc: n, dim: 3, sub: 1
+         	M2H matrix: rep: f, alloc: d, dim: 3, sub: 1
+         ---------------------------------------------------------------------------
+         # of created matrices: 18
+         	4Kappa (face, dual):             is not required
+         	M2H (edge, dual):                is computed
+         	M2H (edge, normal):              is computed
+         	M2H (face, dual) [sub-1]:        is computed
+         	M2H (face, dual) [sub-4]:        is not required
+         	M2H (face, normal):              is computed
+         	M2H (point, dual):               is not required
+         	M2H (point, normal):             is not required
+         	M2H (volume, dual):              is not required
+         	M2H (volume, normal):            is not required
+         	PiP (point, normal):             is computed
+         	S2H (edge, dual):                is computed
+         	S2H (edge, normal):              is computed
+         	Sensitivity (face, dual):        is not required
+         	Sensitivity (face, normal):      is not required
+         	Shape-at-point (point, normal):  is computed
+         	Space-Dependency (face, dual):   is not required
+         	Space-Dependency (face, normal): is not required
+         ---------------------------------------------------------------------------
+         M2H calculation flags
+         	Adjacency observer:       false
+         	Coefficient deviation:    true
+         	Shape-wise storage:       false
+         	Store PEC entries:        false
+         	Store SDM satellites:     false
+         	TST conformal, dual-face: false
+         	TST conformal, edge:      true
+         ---------------------------------------------------------------------------
+         MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM
+
+1xN000:  MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM
+         M2H Periodic boundary handling:
+         	matrix coefficients are scaled at periodic boundaries: false
+         	periodicity at boundaries: x low: no, x high: no, y low: no, y high: no, z low: no, z high: no
+         MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM
+
+1xN000:  MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM
+         ---------------------------------------------------------------------------
+         statistical values for rho:
+         	not available
+         ---------------------------------------------------------------------------
+         MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM
+
+1xN000:  sssssssssssssssssssssssssssssssssssssssssss
+         # of SI flex curls: 680
+         # of curls with SI accuracy enhancement : 0
+         sssssssssssssssssssssssssssssssssssssssssss
+
+1xN000:  ------------------------------------------------------------------------------
+         PBA fill limit is applied in inverse mode.
+         PBA fill limit is applied on faces filled with at least 99.00% metal material.
+         --------------------------------------------------------------
+         detailed accuracy settings:
+         --------------------------------------------------------------
+         augmented fill limit:       true
+         augmented fill limit value: 99.00
+         automatic fill limit:       true
+         early fill limit:           true
+         inverse fill limit:         true
+         model complexity:           0.00
+         legacy 2015:                false
+         fixed point accuracy:       false
+         minimum point accuracy:     0
+         mesh step inheritance:      false
+         accuracy mode:
+         ------------------------------------------------------------------------------
+
+1xN000:  discrete edge port "1" is connected to metal material.
+1xN000:  ----------------------------------------------------------------
+         The following discrete edge port is connected to metal material:
+         	1
+         ----------------------------------------------------------------
+
+1xN000:  -------------------------------------------------------------------------------
+         TST aware field source monitor processing forced by environment variable: false
+         No TST aware field source monitors to be processed
+         -------------------------------------------------------------------------------
+
+1xN000:  =================================
+         Finished matrix computation (PBA)
+         =================================
+
+1xN000:  <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+         Wed Wed Dec  2 16:36:18 2026
+         Resource usage for calculating matrix coefficients per node:
+         	Runtime                                          00:00:00.00987 s
+         	Peak Memory Estimation                                    82 MB
+         	Peak Memory Usage                                         33 MB
+         	---------------------------------------------------------------
+         	---------------------------------------------------------------
+         	---------------------------------------------------------------
+         	---------------------------------------------------------------
+         <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+
+
+
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Wed Wed Dec  2 16:36:20 2026
+Resource usage for parallelization control:
+	Runtime                      00:00:03.00549 s
+	-------------------------------------------
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+
+------------------------------------------------------------------------------------------------------------------------------
+PBAMeshFeedback - InfoMap: 0[ms] - SBCell navigation: Using legacy edges - CornerCorrectionLinesAndWires: 0[ms] - Write: 0[ms]
+ConnectivityAXG - Load: 0[ms] - Setup: 0[ms] - Convert: 0[ms] ( Groups: 2 - Shapes: 3 - Threads: 10 ) - Write: 0[ms]
+ConnectivityAXG - Load: 0[ms] - Setup: 0[ms] - Convert: 0[ms] ( Groups: 2 - Shapes: 3 - Threads: 10 ) - Write: 0[ms]
+------------------------------------------------------------------------------------------------------------------------------
+
+--------------------------------
+# of staircase filled cells: 0
+# of staircase filled areas: 0
+# of staircase filled edges: 0
+# of faces above fill limit: 0
+# of edges with FPBA topology: 0
+--------------------------------
+

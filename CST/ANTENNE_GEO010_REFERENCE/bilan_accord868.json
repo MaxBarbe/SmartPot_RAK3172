@@ -1,0 +1,461 @@
+{
+  "status": "calculated_868MHz_working_candidate_spatial_convergence_FAILED",
+  "source_selected": "geo_010_p5, user screenshot and saved native TD project",
+  "selected_candidate": {
+    "label": "accord868_energie80",
+    "feed_x_mm": 52.668427,
+    "tip_trim_mm": 3.636176,
+    "mesh_ratio": 10,
+    "near_steps": 10,
+    "requested_cells_across": 0,
+    "energy_limit_dB": -80,
+    "source": "GEO010 user-selected TD reference",
+    "solver": "HF Time Domain",
+    "mesh_cells": 30240,
+    "solver_return": 1,
+    "status": "completed_numerical_validation_pending",
+    "error": null,
+    "S11_at_868_dB": -40.26338642448832,
+    "S11_at_868_real": -0.006500561287044982,
+    "S11_at_868_imag": 0.007201267048468958,
+    "Z_at_868_ohm": [
+      49.34905657601904,
+      0.7108183690454268
+    ],
+    "minimum_sampled": {
+      "frequency_MHz": 867.95002,
+      "S11_dB": -40.36979315263154
+    },
+    "samples": 6001,
+    "native_complex_vs_dB_max_error": 6.748464578265612e-07,
+    "energy_criterion_met": true,
+    "spatial_convergence_demonstrated": false,
+    "native_mesh_audit": {
+      "nodes": [
+        37,
+        41,
+        22
+      ],
+      "cells": 30240,
+      "min_steps_mm": [
+        0.7705403658897794,
+        0.9565364993258356,
+        0.8350000000000001
+      ],
+      "substrate_Z_nodes_mm": [
+        -0.8,
+        0.035
+      ]
+    }
+  },
+  "S11_at868_dB": -40.26338642448832,
+  "target_minus40_met_on_working_mesh": true,
+  "target_minus40_physically_validated": false,
+  "temporal_energy70_vs80_delta_gamma": 0.0001487502921454418,
+  "spatial_controls": [
+    {
+      "label": "controle_impose3",
+      "feed_x_mm": 52.668427,
+      "tip_trim_mm": 3.636176,
+      "mesh_ratio": 25,
+      "near_steps": 10,
+      "requested_cells_across": 3,
+      "energy_limit_dB": -70,
+      "source": "GEO010 user-selected TD reference",
+      "solver": "HF Time Domain",
+      "mesh_cells": 54810,
+      "solver_return": 1,
+      "status": "completed_numerical_validation_pending",
+      "error": null,
+      "S11_at_868_dB": -13.599427296949909,
+      "S11_at_868_real": -0.17981902827834687,
+      "S11_at_868_imag": -0.10640703452309551,
+      "Z_at_868_ohm": [
+        34.07488767045799,
+        -7.582654000699158
+      ],
+      "minimum_sampled": {
+        "frequency_MHz": 864.7500299999999,
+        "S11_dB": -24.878595614135925
+      },
+      "samples": 6001,
+      "native_complex_vs_dB_max_error": 6.696311700693514e-07,
+      "energy_criterion_met": true,
+      "spatial_convergence_demonstrated": false,
+      "native_mesh_audit": {
+        "nodes": [
+          46,
+          59,
+          22
+        ],
+        "cells": 54810,
+        "min_steps_mm": [
+          0.4939055868402491,
+          0.10000000000000142,
+          0.8350000000000001
+        ],
+        "substrate_Z_nodes_mm": [
+          -0.8,
+          0.035
+        ]
+      }
+    },
+    {
+      "label": "controle_ratio15",
+      "feed_x_mm": 52.668427,
+      "tip_trim_mm": 3.636176,
+      "mesh_ratio": 15,
+      "near_steps": 10,
+      "energy_limit_dB": -70,
+      "source": "GEO010 user-selected TD reference",
+      "solver": "HF Time Domain",
+      "mesh_cells": 40635,
+      "solver_return": 1,
+      "status": "completed_numerical_validation_pending",
+      "error": null,
+      "S11_at_868_dB": -3.4930203562558466,
+      "S11_at_868_real": 0.26860015175165025,
+      "S11_at_868_imag": 0.6125814255968792,
+      "Z_at_868_ohm": [
+        30.355795347256354,
+        67.3017198276462
+      ],
+      "minimum_sampled": {
+        "frequency_MHz": 882.3500300000001,
+        "S11_dB": -28.842489788055357
+      },
+      "samples": 6001,
+      "native_complex_vs_dB_max_error": 7.218218449622782e-07,
+      "energy_criterion_met": true,
+      "spatial_convergence_demonstrated": false,
+      "native_mesh_audit": {
+        "nodes": [
+          46,
+          44,
+          22
+        ],
+        "cells": 40635,
+        "min_steps_mm": [
+          0.4999990000000025,
+          0.4838912668225177,
+          0.8350000000000001
+        ],
+        "substrate_Z_nodes_mm": [
+          -0.8,
+          0.035
+        ]
+      }
+    }
+  ],
+  "trials": [
+    {
+      "label": "accord868_energie80",
+      "feed_x_mm": 52.668427,
+      "tip_trim_mm": 3.636176,
+      "mesh_ratio": 10,
+      "near_steps": 10,
+      "requested_cells_across": 0,
+      "energy_limit_dB": -80,
+      "source": "GEO010 user-selected TD reference",
+      "solver": "HF Time Domain",
+      "mesh_cells": 30240,
+      "solver_return": 1,
+      "status": "completed_numerical_validation_pending",
+      "error": null,
+      "S11_at_868_dB": -40.26338642448832,
+      "S11_at_868_real": -0.006500561287044982,
+      "S11_at_868_imag": 0.007201267048468958,
+      "Z_at_868_ohm": [
+        49.34905657601904,
+        0.7108183690454268
+      ],
+      "minimum_sampled": {
+        "frequency_MHz": 867.95002,
+        "S11_dB": -40.36979315263154
+      },
+      "samples": 6001,
+      "native_complex_vs_dB_max_error": 6.748464578265612e-07,
+      "energy_criterion_met": true,
+      "spatial_convergence_demonstrated": false,
+      "native_mesh_audit": {
+        "nodes": [
+          37,
+          41,
+          22
+        ],
+        "cells": 30240,
+        "min_steps_mm": [
+          0.7705403658897794,
+          0.9565364993258356,
+          0.8350000000000001
+        ],
+        "substrate_Z_nodes_mm": [
+          -0.8,
+          0.035
+        ]
+      }
+    },
+    {
+      "label": "allongement_060",
+      "feed_x_mm": 52.668427,
+      "tip_trim_mm": 4.166172,
+      "mesh_ratio": 10,
+      "near_steps": 10,
+      "energy_limit_dB": -70,
+      "source": "GEO010 user-selected TD reference",
+      "solver": "HF Time Domain",
+      "mesh_cells": 30240,
+      "solver_return": 1,
+      "status": "completed_numerical_validation_pending",
+      "error": null,
+      "S11_at_868_dB": -14.911221249961482,
+      "S11_at_868_real": 0.13345164635872656,
+      "S11_at_868_imag": 0.12027685541691456,
+      "Z_at_868_ohm": [
+        63.21915447560607,
+        15.714811315566939
+      ],
+      "minimum_sampled": {
+        "frequency_MHz": 870.64999,
+        "S11_dB": -44.611890008032006
+      },
+      "samples": 6001,
+      "native_complex_vs_dB_max_error": 7.157992634176935e-07,
+      "energy_criterion_met": true,
+      "spatial_convergence_demonstrated": false,
+      "native_mesh_audit": {
+        "nodes": [
+          37,
+          41,
+          22
+        ],
+        "cells": 30240,
+        "min_steps_mm": [
+          0.7705403658897794,
+          0.9565364993258356,
+          0.8350000000000001
+        ],
+        "substrate_Z_nodes_mm": [
+          -0.8,
+          0.035
+        ]
+      }
+    },
+    {
+      "label": "allongement_113",
+      "feed_x_mm": 52.668427,
+      "tip_trim_mm": 3.636176,
+      "mesh_ratio": 10,
+      "near_steps": 10,
+      "energy_limit_dB": -70,
+      "source": "GEO010 user-selected TD reference",
+      "solver": "HF Time Domain",
+      "mesh_cells": 30240,
+      "solver_return": 1,
+      "status": "completed_numerical_validation_pending",
+      "error": null,
+      "S11_at_868_dB": -40.13972682685606,
+      "S11_at_868_real": -0.00655428017018835,
+      "S11_at_868_imag": 0.007339978731492355,
+      "Z_at_868_ohm": [
+        49.343557181546764,
+        0.7244314700048348
+      ],
+      "minimum_sampled": {
+        "frequency_MHz": 867.95002,
+        "S11_dB": -40.236080014473465
+      },
+      "samples": 6001,
+      "native_complex_vs_dB_max_error": 6.35103974744311e-07,
+      "energy_criterion_met": true,
+      "spatial_convergence_demonstrated": false,
+      "native_mesh_audit": {
+        "nodes": [
+          37,
+          41,
+          22
+        ],
+        "cells": 30240,
+        "min_steps_mm": [
+          0.7705403658897794,
+          0.9565364993258356,
+          0.8350000000000001
+        ],
+        "substrate_Z_nodes_mm": [
+          -0.8,
+          0.035
+        ]
+      }
+    },
+    {
+      "label": "controle_impose3",
+      "feed_x_mm": 52.668427,
+      "tip_trim_mm": 3.636176,
+      "mesh_ratio": 25,
+      "near_steps": 10,
+      "requested_cells_across": 3,
+      "energy_limit_dB": -70,
+      "source": "GEO010 user-selected TD reference",
+      "solver": "HF Time Domain",
+      "mesh_cells": 54810,
+      "solver_return": 1,
+      "status": "completed_numerical_validation_pending",
+      "error": null,
+      "S11_at_868_dB": -13.599427296949909,
+      "S11_at_868_real": -0.17981902827834687,
+      "S11_at_868_imag": -0.10640703452309551,
+      "Z_at_868_ohm": [
+        34.07488767045799,
+        -7.582654000699158
+      ],
+      "minimum_sampled": {
+        "frequency_MHz": 864.7500299999999,
+        "S11_dB": -24.878595614135925
+      },
+      "samples": 6001,
+      "native_complex_vs_dB_max_error": 6.696311700693514e-07,
+      "energy_criterion_met": true,
+      "spatial_convergence_demonstrated": false,
+      "native_mesh_audit": {
+        "nodes": [
+          46,
+          59,
+          22
+        ],
+        "cells": 54810,
+        "min_steps_mm": [
+          0.4939055868402491,
+          0.10000000000000142,
+          0.8350000000000001
+        ],
+        "substrate_Z_nodes_mm": [
+          -0.8,
+          0.035
+        ]
+      }
+    },
+    {
+      "label": "controle_ratio15",
+      "feed_x_mm": 52.668427,
+      "tip_trim_mm": 3.636176,
+      "mesh_ratio": 15,
+      "near_steps": 10,
+      "energy_limit_dB": -70,
+      "source": "GEO010 user-selected TD reference",
+      "solver": "HF Time Domain",
+      "mesh_cells": 40635,
+      "solver_return": 1,
+      "status": "completed_numerical_validation_pending",
+      "error": null,
+      "S11_at_868_dB": -3.4930203562558466,
+      "S11_at_868_real": 0.26860015175165025,
+      "S11_at_868_imag": 0.6125814255968792,
+      "Z_at_868_ohm": [
+        30.355795347256354,
+        67.3017198276462
+      ],
+      "minimum_sampled": {
+        "frequency_MHz": 882.3500300000001,
+        "S11_dB": -28.842489788055357
+      },
+      "samples": 6001,
+      "native_complex_vs_dB_max_error": 7.218218449622782e-07,
+      "energy_criterion_met": true,
+      "spatial_convergence_demonstrated": false,
+      "native_mesh_audit": {
+        "nodes": [
+          46,
+          44,
+          22
+        ],
+        "cells": 40635,
+        "min_steps_mm": [
+          0.4999990000000025,
+          0.4838912668225177,
+          0.8350000000000001
+        ],
+        "substrate_Z_nodes_mm": [
+          -0.8,
+          0.035
+        ]
+      }
+    },
+    {
+      "label": "maillage_impose3",
+      "feed_x_mm": 52.668427,
+      "tip_trim_mm": 3.636176,
+      "mesh_ratio": 25,
+      "near_steps": 10,
+      "requested_cells_across": 3,
+      "energy_limit_dB": -70,
+      "source": "GEO010 user-selected TD reference",
+      "solver": "HF Time Domain",
+      "mesh_cells": 54810,
+      "solver_return": null,
+      "status": "mesh_checked_not_solved",
+      "error": null
+    },
+    {
+      "label": "maillage_ratio25",
+      "feed_x_mm": 52.668427,
+      "tip_trim_mm": 3.636176,
+      "mesh_ratio": 25,
+      "near_steps": 10,
+      "energy_limit_dB": -70,
+      "source": "GEO010 user-selected TD reference",
+      "solver": "HF Time Domain",
+      "mesh_cells": 51975,
+      "solver_return": null,
+      "status": "mesh_checked_not_solved",
+      "error": null
+    },
+    {
+      "label": "reference_energie70",
+      "feed_x_mm": 52.668427,
+      "tip_trim_mm": 4.766172,
+      "mesh_ratio": 10,
+      "near_steps": 10,
+      "energy_limit_dB": -70,
+      "source": "GEO010 user-selected TD reference",
+      "solver": "HF Time Domain",
+      "mesh_cells": 30240,
+      "solver_return": 1,
+      "status": "completed_numerical_validation_pending",
+      "error": null,
+      "S11_at_868_dB": -8.83950480223214,
+      "S11_at_868_real": 0.22592245932213484,
+      "S11_at_868_imag": 0.2821188144271123,
+      "Z_at_868_ohm": [
+        64.0383459312736,
+        41.56219663108459
+      ],
+      "minimum_sampled": {
+        "frequency_MHz": 873.65001,
+        "S11_dB": -54.34136929486948
+      },
+      "samples": 6001,
+      "native_complex_vs_dB_max_error": 7.044884178242228e-07,
+      "energy_criterion_met": true,
+      "spatial_convergence_demonstrated": false,
+      "native_mesh_audit": {
+        "nodes": [
+          37,
+          41,
+          22
+        ],
+        "cells": 30240,
+        "min_steps_mm": [
+          0.7705403658897794,
+          0.9565364993258356,
+          0.8350000000000001
+        ],
+        "substrate_Z_nodes_mm": [
+          -0.8,
+          0.035
+        ]
+      }
+    }
+  ],
+  "KiCad_export": "ANTENNE_KICAD/GEO010_868/SmartPot_GEO010_868.pretty/IFA_GEO010_868_PROVISOIRE.kicad_mod",
+  "native_KiCad_import_DRC_tested": false
+}

@@ -1,0 +1,15 @@
+{
+  "label": "controle_impose3",
+  "feed_x_mm": 52.668427,
+  "tip_trim_mm": 3.636176,
+  "mesh_ratio": 25,
+  "near_steps": 10,
+  "requested_cells_across": 3,
+  "energy_limit_dB": -70,
+  "source": "GEO010 user-selected TD reference",
+  "solver": "HF Time Domain",
+  "mesh_cells": 54810,
+  "solver_return": 1,
+  "status": "completed_numerical_validation_pending",
+  "error": null
+}

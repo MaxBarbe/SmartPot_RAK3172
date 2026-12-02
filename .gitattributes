@@ -39,3 +39,12 @@
 /CST/ANTENNE_SEULE_868_REPRISE/LIVRAISON_KICAD/SmartPot_Antenne.pretty/*.kicad_mod -text whitespace=trailing-space,space-before-tab,cr-at-eol
 
 /ANTENNE_KICAD/SmartPot_Antenne.pretty/*.kicad_mod -text whitespace=trailing-space,space-before-tab,cr-at-eol
+
+# GEO010 native data must preserve byte identity.
+/CST/ANTENNE_GEO010_REFERENCE/modeles/** binary
+/CST/ANTENNE_GEO010_REFERENCE/S11*.txt -text -whitespace
+/CST/ANTENNE_GEO010_REFERENCE/accord868/*.txt -text -whitespace
+/CST/ANTENNE_GEO010_REFERENCE/accord868/essais/*/*.txt -text -whitespace
+/CST/ANTENNE_GEO010_REFERENCE/accord868/essais/*/*.log -text -whitespace
+/CST/ANTENNE_GEO010_REFERENCE/*.zip binary
+/ANTENNE_KICAD/GEO010_868/**/*.kicad_mod -text whitespace=trailing-space,space-before-tab,cr-at-eol

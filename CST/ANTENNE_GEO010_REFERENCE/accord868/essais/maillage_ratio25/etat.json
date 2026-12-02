@@ -1,0 +1,14 @@
+{
+  "label": "maillage_ratio25",
+  "feed_x_mm": 52.668427,
+  "tip_trim_mm": 3.636176,
+  "mesh_ratio": 25,
+  "near_steps": 10,
+  "energy_limit_dB": -70,
+  "source": "GEO010 user-selected TD reference",
+  "solver": "HF Time Domain",
+  "mesh_cells": 51975,
+  "solver_return": null,
+  "status": "mesh_checked_not_solved",
+  "error": null
+}

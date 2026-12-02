@@ -50,3 +50,12 @@ pot_fleur/.history/
 /CST/ANTENNE_SEULE_868_REPRISE/modeles/**/Temp/
 /CST/ANTENNE_SEULE_868_REPRISE/modeles/**/Result/Cache/
 /CST/ANTENNE_SEULE_868_REPRISE/modeles/*.bak*/
+
+# GEO010 reference and retuning: keep final native projects and solver evidence.
+/CST/ANTENNE_GEO010_REFERENCE/**/__pycache__/
+/CST/ANTENNE_GEO010_REFERENCE/accord868/essais/*/*/
+/CST/ANTENNE_GEO010_REFERENCE/accord868/essais/*/*.cst
+/CST/ANTENNE_GEO010_REFERENCE/modeles/**/ModelCache/
+/CST/ANTENNE_GEO010_REFERENCE/modeles/**/Temp/
+/CST/ANTENNE_GEO010_REFERENCE/modeles/**/Result/Cache/
+/CST/ANTENNE_GEO010_REFERENCE/modeles/*.bak*/

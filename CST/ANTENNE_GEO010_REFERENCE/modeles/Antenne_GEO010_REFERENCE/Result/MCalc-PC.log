@@ -1,0 +1,152 @@
+ParaControl_AMD64-1xN @ Maxime:  =============================================================================================================
+                                 Log
+                                 -------------------------------------------------------------------------------------------------------------
+                                 {13948} >2026-12-02 16:15:56.00618< Event :  MCalc::ParallelAgentBaseData::ParallelAgentBaseData
+                                 {13948} >2026-12-02 16:15:56.00626< Event :  MCalcAgent::MCalcAgent
+                                 {13948} >2026-12-02 16:15:56.00626< Event :   
+                                 {13948} >2026-12-02 16:15:56.00626< Event :  constructor
+                                 {13948} >2026-12-02 16:15:57.00736< Event :  MCalc::ParallelAgentBaseData::checkJobQueue
+                                 {13948} >2026-12-02 16:15:57.00736< Event :  MCalc::ParallelAgentBaseData::checkJobQueue
+                                 {13948} >2026-12-02 16:15:57.00736< Event :  job queue ok: 
+                                 {13948} >2026-12-02 16:15:57.00736< Event :  true
+                                 {13948} >2026-12-02 16:15:57.00744< Event :  MCalc::ParallelAgentBaseData::checkJobQueue
+                                 {13948} >2026-12-02 16:15:57.00744< Event :  MCalc::ParallelAgentBaseData::checkJobQueue
+                                 {13948} >2026-12-02 16:15:57.00744< Event :  job queue ok: 
+                                 {13948} >2026-12-02 16:15:57.00744< Event :  true
+                                 {13948} >2026-12-02 16:15:57.00744< Event :  MCalc::ParallelAgentBaseData::checkJobQueue
+                                 {13948} >2026-12-02 16:15:57.00744< Event :  MCalc::ParallelAgentBaseData::checkJobQueue
+                                 {13948} >2026-12-02 16:15:57.00744< Event :  job queue ok: 
+                                 {13948} >2026-12-02 16:15:57.00744< Event :  true
+                                 {13948} >2026-12-02 16:15:57.00744< Event :  MCalc::ParallelAgentBaseData::checkJobQueue
+                                 {13948} >2026-12-02 16:15:57.00744< Event :  MCalc::ParallelAgentBaseData::checkJobQueue
+                                 {13948} >2026-12-02 16:15:57.00744< Event :  job queue ok: 
+                                 {13948} >2026-12-02 16:15:57.00744< Event :  true
+                                 {13948} >2026-12-02 16:15:57.00744< Event :  MCalc::ParallelAgentBaseData::checkJobQueue
+                                 {13948} >2026-12-02 16:15:57.00744< Event :  MCalc::ParallelAgentBaseData::checkJobQueue
+                                 {13948} >2026-12-02 16:15:57.00744< Event :  job queue ok: 
+                                 {13948} >2026-12-02 16:15:57.00744< Event :  true
+                                 {13948} >2026-12-02 16:15:57.00744< Event :  MCalc::ParallelAgentBaseData::checkJobQueue
+                                 {13948} >2026-12-02 16:15:57.00744< Event :  MCalc::ParallelAgentBaseData::checkJobQueue
+                                 {13948} >2026-12-02 16:15:57.00744< Event :  job queue ok: 
+                                 {13948} >2026-12-02 16:15:57.00744< Event :  true
+                                 {13948} >2026-12-02 16:15:57.00754< Event :  MCalc::ParallelAgentBaseData::SubmitMatrixcalculationJobs
+                                 {13948} >2026-12-02 16:15:57.00754< Event :  MCalc::ParallelAgentBaseData::SubmitMatrixcalculationJobs
+                                 {13948} >2026-12-02 16:15:57.00754< Event :  job submit section: 
+                                 {13948} >2026-12-02 16:15:57.00754< Event :  0
+                                 {13948} >2026-12-02 16:15:57.00754< Event :  MCalc::ParallelAgentBaseData::sumReservedMemoryForRunningJobs
+                                 {13948} >2026-12-02 16:15:57.00754< Event :  MCalc::ParallelAgentBaseData::sumReservedMemoryForRunningJobs
+                                 {13948} >2026-12-02 16:15:57.00754< Event :  MCalc::ParallelAgentBaseData::SubmitMatrixcalculationJobs
+                                 {13948} >2026-12-02 16:15:57.00754< Event :  job creation concurrency, # of waiting jibs: 
+                                 {13948} >2026-12-02 16:15:57.00754< Event :  1
+                                 {13948} >2026-12-02 16:15:57.00754< Event :  MCalc::ParallelAgentBaseData::SubmitMatrixcalculationJobs
+                                 {13948} >2026-12-02 16:15:57.00754< Event :  job creation concurrency, max if no job is running: 
+                                 {13948} >2026-12-02 16:15:57.00754< Event :  1
+                                 {13948} >2026-12-02 16:15:57.00754< Event :  MCalc::ParallelAgentBaseData::SubmitMatrixcalculationJobs
+                                 {13948} >2026-12-02 16:15:57.00754< Event :  job creation concurrency, used considering running jobs: 
+                                 {13948} >2026-12-02 16:15:57.00754< Event :  1
+                                 {13948} >2026-12-02 16:15:57.00754< Event :  MCalc::ParallelAgentBaseData::CreateJob
+                                 {13948} >2026-12-02 16:15:57.00754< Event :  MCalc::ParallelAgentBaseData::checkJobQueue
+                                 {13948} >2026-12-02 16:15:57.00754< Event :  MCalc::ParallelAgentBaseData::checkJobQueue
+                                 {13948} >2026-12-02 16:15:57.00754< Event :  job queue ok: 
+                                 {13948} >2026-12-02 16:15:57.00754< Event :  true
+                                 {13948} >2026-12-02 16:15:57.00755< Event :  MCalc::ParallelAgentBaseData::SubmitMatrixcalculationJobs
+                                 {13948} >2026-12-02 16:15:57.00755< Event :  job creation info: 
+                                 {13948} >2026-12-02 16:15:57.00755< Event :  Matrix calculation job submit section 0
+                                                                              Currently running jobs: 0
+                                                                              Waiting jobs: 1
+                                                                              Concurrency for section: 1/1
+                                                                              Memory physically installed: 34.1641 GB
+                                                                              Memory hidden from installed: 0 GB
+                                                                              Memory currently available: 22.3338 GB
+                                                                              Memory already used: 11.8303 GB
+                                                                              Memory reserved: 0 GB - Scale: 0.6
+                                                                              Running 1 number of jobs in parallel
+                                                                              Matrix calculation @ 1xN-Node 0000
+                                                                              	Mesh coverage: 3024000.00 %
+                                                                              	Estimated peak memory usage per node: 82 MB , tightness: 0.37 %
+                                                                              	GPU acceleration: off
+                                                                              	Processor group: 0
+                                                                              Node distribution on 1 processor group: 1
+                                 {13948} >2026-12-02 16:15:57.00823< Event :  MCalc::ParallelAgentBaseData::CatchWorkerStringMessage
+                                 {13948} >2026-12-02 16:15:57.00823< Event :  MCalc::ParallelAgentBaseData::AnsweringMachine
+                                 {13948} >2026-12-02 16:15:57.00829< Event :  MCalc::ParallelAgentBaseData::CatchWorkerStringMessage
+                                 {13948} >2026-12-02 16:15:57.00829< Event :  MCalc::ParallelAgentBaseData::AnsweringMachine
+                                 {13948} >2026-12-02 16:15:57.00833< Event :  MCalc::ParallelAgentBaseData::SendProgressToFrontend
+                                 {13948} >2026-12-02 16:15:57.00833< Event :  MCalc::ParallelAgentBaseData::AnsweringMachine
+                                 {13948} >2026-12-02 16:15:57.00855< Event :  MCalc::ParallelAgentBaseData::CatchWorkerStringMessage
+                                 {13948} >2026-12-02 16:15:57.00855< Event :  MCalc::ParallelAgentBaseData::AnsweringMachine
+                                 {13948} >2026-12-02 16:15:57.00872< Event :  MCalc::ParallelAgentBaseData::CatchWorkerStringMessage
+                                 {13948} >2026-12-02 16:15:57.00872< Event :  MCalc::ParallelAgentBaseData::AnsweringMachine
+                                 {13948} >2026-12-02 16:15:57.00931< Event :  MCalc::ParallelAgentBaseData::SendProgressToFrontend
+                                 {13948} >2026-12-02 16:15:57.00931< Event :  MCalc::ParallelAgentBaseData::AnsweringMachine
+                                 {13948} >2026-12-02 16:15:58.00023< Event :  MCalc::ParallelAgentBaseData::SendProgressToFrontend
+                                 {13948} >2026-12-02 16:15:58.00023< Event :  MCalc::ParallelAgentBaseData::AnsweringMachine
+                                 {13948} >2026-12-02 16:15:58.00023< Event :  MCalc::ParallelAgentBaseData::SendProgressToFrontend
+                                 {13948} >2026-12-02 16:15:58.00023< Event :  MCalc::ParallelAgentBaseData::AnsweringMachine
+                                 {13948} >2026-12-02 16:15:58.00052< Event :  MCalc::ParallelAgentBaseData::SendProgressToFrontend
+                                 {13948} >2026-12-02 16:15:58.00052< Event :  MCalc::ParallelAgentBaseData::AnsweringMachine
+                                 {13948} >2026-12-02 16:15:58.00052< Event :  MCalc::ParallelAgentBaseData::SendProgressToFrontend
+                                 {13948} >2026-12-02 16:15:58.00052< Event :  MCalc::ParallelAgentBaseData::AnsweringMachine
+                                 {13948} >2026-12-02 16:15:58.00146< Event :  MCalc::ParallelAgentBaseData::SendProgressToFrontend
+                                 {13948} >2026-12-02 16:15:58.00146< Event :  MCalc::ParallelAgentBaseData::AnsweringMachine
+                                 {13948} >2026-12-02 16:15:58.00159< Event :  MCalc::ParallelAgentBaseData::SendProgressToFrontend
+                                 {13948} >2026-12-02 16:15:58.00159< Event :  MCalc::ParallelAgentBaseData::AnsweringMachine
+                                 {13948} >2026-12-02 16:15:58.00159< Event :  MCalc::ParallelAgentBaseData::CatchWorkerStringMessage
+                                 {13948} >2026-12-02 16:15:58.00159< Event :  MCalc::ParallelAgentBaseData::AnsweringMachine
+                                 {13948} >2026-12-02 16:15:58.00289< Event :  MCalc::ParallelAgentBaseData::SendProgressToFrontend
+                                 {13948} >2026-12-02 16:15:58.00289< Event :  MCalc::ParallelAgentBaseData::AnsweringMachine
+                                 {13948} >2026-12-02 16:15:58.00295< Event :  MCalc::ParallelAgentBaseData::SendProgressToFrontend
+                                 {13948} >2026-12-02 16:15:58.00295< Event :  MCalc::ParallelAgentBaseData::AnsweringMachine
+                                 {13948} >2026-12-02 16:15:58.00297< Event :  MCalc::ParallelAgentBaseData::SendProgressToFrontend
+                                 {13948} >2026-12-02 16:15:58.00297< Event :  MCalc::ParallelAgentBaseData::AnsweringMachine
+                                 {13948} >2026-12-02 16:15:58.00298< Event :  MCalc::ParallelAgentBaseData::SendProgressToFrontend
+                                 {13948} >2026-12-02 16:15:58.00298< Event :  MCalc::ParallelAgentBaseData::AnsweringMachine
+                                 {13948} >2026-12-02 16:15:58.00298< Event :  MCalc::ParallelAgentBaseData::SendProgressToFrontend
+                                 {13948} >2026-12-02 16:15:58.00298< Event :  MCalc::ParallelAgentBaseData::AnsweringMachine
+                                 {13948} >2026-12-02 16:15:58.00299< Event :  MCalc::ParallelAgentBaseData::SendProgressToFrontend
+                                 {13948} >2026-12-02 16:15:58.00300< Event :  MCalc::ParallelAgentBaseData::AnsweringMachine
+                                 {13948} >2026-12-02 16:15:58.00301< Event :  MCalc::ParallelAgentBaseData::SendProgressToFrontend
+                                 {13948} >2026-12-02 16:15:58.00301< Event :  MCalc::ParallelAgentBaseData::AnsweringMachine
+                                 {13948} >2026-12-02 16:15:58.00301< Event :  MCalc::ParallelAgentBaseData::SendProgressToFrontend
+                                 {13948} >2026-12-02 16:15:58.00301< Event :  MCalc::ParallelAgentBaseData::AnsweringMachine
+                                 {13948} >2026-12-02 16:15:58.00302< Event :  MCalc::ParallelAgentBaseData::SendProgressToFrontend
+                                 {13948} >2026-12-02 16:15:58.00302< Event :  MCalc::ParallelAgentBaseData::AnsweringMachine
+                                 {13948} >2026-12-02 16:15:58.00302< Event :  MCalc::ParallelAgentBaseData::SendProgressToFrontend
+                                 {13948} >2026-12-02 16:15:58.00302< Event :  MCalc::ParallelAgentBaseData::AnsweringMachine
+                                 {13948} >2026-12-02 16:15:58.00305< Event :  MCalc::ParallelAgentBaseData::SendProgressToFrontend
+                                 {13948} >2026-12-02 16:15:58.00305< Event :  MCalc::ParallelAgentBaseData::AnsweringMachine
+                                 {13948} >2026-12-02 16:15:58.00307< Event :  MCalc::ParallelAgentBaseData::SendProgressToFrontend
+                                 {13948} >2026-12-02 16:15:58.00307< Event :  MCalc::ParallelAgentBaseData::AnsweringMachine
+                                 {13948} >2026-12-02 16:15:58.00327< Event :  MCalc::ParallelAgentBaseData::SendProgressToFrontend
+                                 {13948} >2026-12-02 16:15:58.00327< Event :  MCalc::ParallelAgentBaseData::AnsweringMachine
+                                 {13948} >2026-12-02 16:15:58.00328< Event :  MCalc::ParallelAgentBaseData::SendProgressToFrontend
+                                 {13948} >2026-12-02 16:15:58.00328< Event :  MCalc::ParallelAgentBaseData::AnsweringMachine
+                                 {13948} >2026-12-02 16:15:58.00462< Event :  MCalc::ParallelAgentBaseData::SendProgressToFrontend
+                                 {13948} >2026-12-02 16:15:58.00462< Event :  MCalc::ParallelAgentBaseData::AnsweringMachine
+                                 {13948} >2026-12-02 16:15:58.00597< Event :  MCalc::ParallelAgentBaseData::SendProgressToFrontend
+                                 {13948} >2026-12-02 16:15:58.00597< Event :  MCalc::ParallelAgentBaseData::AnsweringMachine
+                                 {13948} >2026-12-02 16:15:58.00618< Event :  MCalc::ParallelAgentBaseData::SendProgressToFrontend
+                                 {13948} >2026-12-02 16:15:58.00618< Event :  MCalc::ParallelAgentBaseData::AnsweringMachine
+                                 {13948} >2026-12-02 16:15:58.00634< Event :  MCalc::ParallelAgentBaseData::SendProgressToFrontend
+                                 {13948} >2026-12-02 16:15:58.00634< Event :  MCalc::ParallelAgentBaseData::AnsweringMachine
+                                 {13948} >2026-12-02 16:15:58.00637< Event :  MCalc::ParallelAgentBaseData::SendProgressToFrontend
+                                 {13948} >2026-12-02 16:15:58.00637< Event :  MCalc::ParallelAgentBaseData::AnsweringMachine
+                                 {13948} >2026-12-02 16:15:58.00649< Event :  MCalc::ParallelAgentBaseData::SendProgressToFrontend
+                                 {13948} >2026-12-02 16:15:58.00649< Event :  MCalc::ParallelAgentBaseData::AnsweringMachine
+                                 {13948} >2026-12-02 16:15:58.00682< Event :  MCalc::ParallelAgentBaseData::SendProgressToFrontend
+                                 {13948} >2026-12-02 16:15:58.00682< Event :  MCalc::ParallelAgentBaseData::AnsweringMachine
+                                 {13948} >2026-12-02 16:15:58.00790< Event :  MCalc::ParallelAgentBaseData::CatchWorkerStringMessage
+                                 {13948} >2026-12-02 16:15:58.00790< Event :  MCalc::ParallelAgentBaseData::AnsweringMachine
+                                 {13948} >2026-12-02 16:15:58.00790< Event :  MCalc::ParallelAgentBaseData::AnsweringMachine
+                                 {13948} >2026-12-02 16:15:58.00791< Event :  MCalc::ParallelAgentBaseData::SubmitMatrixcalculationJobs
+                                 {13948} >2026-12-02 16:15:58.00791< Event :  MCalc::ParallelAgentBaseData::SubmitMatrixcalculationJobs
+                                 {13948} >2026-12-02 16:15:58.00791< Event :  job submit section: 
+                                 {13948} >2026-12-02 16:15:58.00791< Event :  1
+                                 {13948} >2026-12-02 16:15:58.00791< Event :  MCalc::ParallelAgentBaseData::sumReservedMemoryForRunningJobs
+                                 {13948} >2026-12-02 16:15:59.00560< Event :  MCalc::ParallelAgentBaseData::SendFinishMessage
+                                 {13948} >2026-12-02 16:15:59.00560< Event :  MCalc::ParallelAgentBaseData::SendProgressToFrontend
+                                 {13948} >2026-12-02 16:15:59.00575< Event :  MCalc::ParallelAgentBaseData::AnsweringMachine
+                                 {13948} >2026-12-02 16:15:59.00575< Event :  MCalcAgent::Finished
+                                 {13948} >2026-12-02 16:15:59.00575< Event :   
+                                 {13948} >2026-12-02 16:15:59.00575< Event :  entered finished state
+                                 =============================================================================================================

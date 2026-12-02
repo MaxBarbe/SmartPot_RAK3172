@@ -1,0 +1,171 @@
+2026-12-02 16:33:19   According to the selected features the <Time Domain Solver (HEX)> will be
+                      started.
+
+                      ------------------------------------------------------------------------------
+2026-12-02 16:33:20   
+                      Solver started at: 2026-12-02 16:33:20 +0100
+
+                        Module:  Time Domain: S-Parameter (Win 64)
+                        Version: 2026.4 Release from 2026-04-14 (change 1669599)
+
+2026-12-02 16:33:20   
+
+                      ------------------------------------------------------------------------------
+2026-12-02 16:33:20   
+
+                      ------------------------------------------------------------------------------
+2026-12-02 16:33:20   ======================================================================
+                      Solver uses float precision.
+                      ======================================================================
+
+
+
+                      ------------------------------------------------------------------------------
+2026-12-02 16:33:20   ======================================================================
+                       Solver cycle: 1
+                      ======================================================================
+
+                      Stimulation at discrete port 1 
+
+
+
+                      ------------------------------------------------------------------------------
+2026-12-02 16:33:20   Units settings: 
+
+                        Dimensions: mm
+                        Frequency:  GHz
+                        Time:       ns
+
+                      ------------------------------------------------------------------------------
+2026-12-02 16:33:20   The dispersive material update [Automatic] will be performed using the "Standard" update schema
+
+                      ------------------------------------------------------------------------------
+2026-12-02 16:33:25   The following discrete edge port is connected to metal material:
+                      	1
+
+                      ------------------------------------------------------------------------------
+2026-12-02 16:33:25   Mesh statistics:
+
+                         Hexahedral mesh type: Perfect Boundary Approximation (PBA)
+                            Version: default
+
+                         Parallelization type: domain decomposition
+                            Number of parallel working threads: 2
+                            Number of calculation domains used: 2
+
+                         Used point accuracy enhancement value: 75.00%.
+                         Acceleration mode: CPU
+                         PBA fill limit: 99.00% (inverse)
+
+2026-12-02 16:33:25   *** Warning ***
+
+2026-12-02 16:33:25   The current settings will probably lead to a very long simulation time.
+
+                      You may improve the simulation speed by:
+
+                      1. checking the frequency range and units settings
+                      2. reducing the maximum solver duration
+                      3. checking the mesh to avoid very small mesh steps
+
+                      ------------------------------------------------------------------------------
+2026-12-02 16:33:26   Boundary conditions: 
+
+                        YZsymmetry: none
+                        XZsymmetry: none
+                        XYsymmetry: none
+
+                        Xmin: expanded open, 4 Layer, depth 107.178 mm
+                        Xmax: expanded open, 4 Layer, depth 107.177 mm
+
+                        Ymin: expanded open, 4 Layer, depth 108.057 mm
+                        Ymax: expanded open, 4 Layer, depth 104.823 mm
+
+                        Zmin: expanded open, 4 Layer, depth 105.429 mm
+                        Zmax: expanded open, 4 Layer, depth 109.178 mm
+
+                        PML-Type: Convolution PML
+
+                      ------------------------------------------------------------------------------
+2026-12-02 16:33:26   Frequency settings: 
+
+                        Fmin:         0.7
+                        Fmax:         1
+                        Nfsteps:      6001
+
+                      ------------------------------------------------------------------------------
+2026-12-02 16:33:26   Field update statistics:
+
+                        Number of components in total: 	343303
+                        Number of lossy metal components:	2208
+
+                      Subcycling state:      			Automatically deactivated
+
+                      ------------------------------------------------------------------------------
+2026-12-02 16:33:26   Port: 1
+
+                        Discrete element, reference impedance = 50 Ohm
+
+                      ------------------------------------------------------------------------------
+2026-12-02 16:35:49   
+                      --------------------------------------------------------------------------------
+2026-12-02 16:35:49   Steady state energy criterion met, solver finished successfully.
+
+                      ------------------------------------------------------------------------------
+2026-12-02 16:35:49   Frequency domain results normalized to default signal.
+
+
+                      ------------------------------------------------------------------------------
+2026-12-02 16:35:49   
+                        ----------------------------------------------------------------------------
+                                            Peak memory used (GB)         Free physical memory (GB) 
+                                                                          At begin     Minimum      
+                        ----------------------------------------------------------------------------
+                        CAD preparation     0.016                         19.525       19.525       
+                        Matrices calc.      0.052                         19.478       19.439       
+                        Solver run total    0.090                         19.537       19.376       
+                        ----------------------------------------------------------------------------
+
+                      --------------------------------------------------------------------------------
+                      Solver Statistics:
+
+                        Hardware:
+                           Computer name:                 	Maxime 
+
+                           Number of CPU threads:               4
+                           Hardware info:                  	Hardware Accelerator Device not activated
+
+                        Number of mesh cells:             	54810
+                        Excitation duration:              	2.36969917e+001 ns 
+                        Calculation time for excitation:  	0 	s
+                        Number of calculated pulse widths:	4.14748 
+                        Steady state accuracy limit:      	-70	dB 
+                        Simulated number of time steps:   	258715 
+                        Maximum number of time steps:     	12475712 
+                        Time step width:
+                           without subcycles:             	3.798899880e-004 ns
+                           used:                          	3.798899880e-004 ns
+
+                        CAD preparation time:             	0      	s
+                        Matrix calculation time:          	5 	s
+                        Solver setup time:                	1 	s
+                        Solver loop time:                 	131 	s
+                        Solver post-processing time:      	11 	s
+                                                          	------------
+                        Total solver time:                	148 	s  ( = 0 h, 2 m, 28 s )
+
+                      ------------------------------------------------------------------------------
+2026-12-02 16:35:49   
+                        Total solver time (all cycles):      	148    	s  ( = 0 h, 2 m, 28 s )
+                        Solver initialization and clean-up:  	1      	s
+                                                             	------------
+                        Total simulation time:               	149    	s  ( = 0 h, 2 m, 29 s )
+
+                      ------------------------------------------------------------------------------
+2026-12-02 16:35:49   Time Domain: S-ParameterSolver finished at: 2026-12-02 16:35:49 +0100
+
+
+
+                      ------------------------------------------------------------------------------
+2026-12-02 16:35:50   Creating parametric 1D results for Run ID 1
+
+                      ------------------------------------------------------------------------------
