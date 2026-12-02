@@ -6,6 +6,12 @@ Routage terminé pour ces corrections : **52 empreintes**, dont R10/R11 au dos p
 
 Cette V5 KiCad est distincte du dossier `CST/V5_ADAPTATION_868` : celui-ci est une ancienne proposition de simulation L/C. Ses valeurs 4,3 nH / 3,9 pF ne sont pas appliquées ici.
 
+## Modèle 3D actualisé
+
+[STEP de la carte assemblée](exports_3D/SmartPot_V5_assemblee.step) · [Vue du dessous](exports_3D/V5_dessous.png).
+
+![V5 assemblée](exports_3D/V5_dessus.png)
+
 ## Calculateur TI et stockage à confirmer
 
 [Classeur Excel officiel TI SLUC484](../references/TI_BQ25570/) ajouté sans modification. La mesure annoncée de 3,8 V du panneau ne fixe pas la tension admissible du supercondensateur. Référence et caractéristiques du stockage restent à confirmer avant validation des seuils.
