@@ -20,15 +20,15 @@ Vue native CST recadrée uniquement pour la lecture, sans redessin. [Original ha
 
 [Étude CST et limites](../CST/ANTENNE_GEO010_REFERENCE/README.md) · [Projet CST retenu](../CST/ANTENNE_GEO010_REFERENCE/modeles/Antenne_GEO010_868_PROVISOIRE.cst) · [Empreinte intégrée à la V5](footprints/SmartPot_RF.pretty/CST_IFA_868MHz_GEO010_V5.kicad_mod) · [Livraison antenne seule pour KiCad](../ANTENNE_KICAD/GEO010_868/README.md) · [Audit d'intégration V5](docs/Antenne_GEO010_868_V5.json).
 
-Les rapports DRC/ERC, vues de routage, PDF et STEP V5 déjà présents précèdent cette révision d'A1. **Le DRC natif doit être relancé dans KiCad après cette modification** ; KiCad n'était pas disponible sur ce poste pour le refaire. Aucun calcul RF de la V5 assemblée n'est présenté.
+Contrôles natifs KiCad 10.0.6 réalisés après intégration GEO010 : **ERC/DRC à zéro**, aucune connexion manquante ni écart schéma/PCB après remplissage des plans. Vues de routage, PDF, netlist et STEP actualisés. Aucun calcul RF de la V5 assemblée n'est présenté.
 
 ## Modèle 3D actualisé
 
 [STEP de la carte assemblée](exports_3D/SmartPot_V5_assemblee.step) · [Vue du dessous](exports_3D/V5_dessous.png).
 
-![V5 assemblée avant révision GEO010](exports_3D/V5_dessus.png)
+![V5 assemblée avec GEO010](exports_3D/V5_dessus.png)
 
-Ce STEP et cette vue précèdent la nouvelle géométrie d’antenne A1.
+Ce STEP et les vues dessus/dessous incluent la nouvelle géométrie GEO010 et les résistances R10/R11 au dos.
 
 ## Calculateur TI et stockage à confirmer
 
@@ -80,7 +80,7 @@ La nouvelle liaison VBAT et la connexion de masse modifient localement le cuivre
 
 ## Contrôles et documents
 
-- [DRC historique du PCB](docs/DRC_V5.json) : 0 violation avant la révision GEO010. Ce rapport doit être renouvelé après la modification d’A1.
+- [DRC du PCB GEO010](docs/DRC_V5.json) : 0 violation, 0 connexion manquante et 0 écart schéma/PCB après intégration et remplissage des plans.
 - [ERC du schéma](docs/ERC_V5.json) : **0 erreur et 0 avertissement**. Les causes sont corrigées, sans modifier les niveaux de sévérité ni les exclusions du projet : VBAT_OK est relié à PA7 via le pont R10/R11, sans NC sur ces deux broches ; le marqueur flottant et sa branche inutilisée sont retirés ; le bus utilise uniquement SDA et SCL ; le symbole BQ25570 est publié dans `symbols/SmartPot_Power.kicad_sym`, identique au cache de schéma avec son brochage conservé. Les NC physiques 9 et 17 restent reliées au PowerPAD/GND conformément à TI.
 - [Audit des modifications](docs/Audit_modifications_V5.json).
 - [Schéma PDF V5](docs/Schema_V5_provisoire.pdf).

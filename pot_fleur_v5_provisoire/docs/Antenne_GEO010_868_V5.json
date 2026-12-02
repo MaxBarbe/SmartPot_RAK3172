@@ -2,8 +2,8 @@
   "date": "2026-12-02",
   "geometry_selected_for_V5": true,
   "RF_validated": false,
-  "native_KiCad_DRC_after_change": false,
-  "reason": "KiCad executable unavailable; historical DRC report predates antenna change",
+  "native_KiCad_DRC_after_change": true,
+  "reason": "Controle natif KiCad 10.0.6 execute sur Mac apres remplissage des plans",
   "footprint": "CST_IFA_868MHz_GEO010_V5",
   "parameters": {
     "feed_x_mm": 52.668427,
@@ -26,7 +26,11 @@
     "no_simulation_port_bridge_added": true,
     "library_PCB_copper_equal": true,
     "difference_with_isolated_CST_export_mm2": 4.973799150320701e-14,
-    "added_copper_overlap_existing_filled_zones_mm2": 0.0
+    "added_copper_overlap_existing_filled_zones_mm2": 0.0,
+    "native_DRC_violations": 0,
+    "native_DRC_unconnected_items": 0,
+    "native_DRC_schematic_parity": 0,
+    "copper_rectangles_match_delivered_union": true
   },
   "feed_contact": {
     "track_x_mm": 52.95,
@@ -39,6 +43,6 @@
     "offset_from_isolated_port_mm": 0.281573
   },
   "pcb_sha256_before": "ac4a3c0aa3a1606bedd3b5b7da85f2367a48c6f15f69e2963d4a2627f1c07db8",
-  "pcb_sha256_after": "f13f303bd08a2085853c6eac8dac9683513b137c7570a1c161ffced517054770",
-  "note": "Selected antenna geometry only; assembled V5 RF not simulated. Existing STEP/PDF/route images predate antenna revision."
+  "pcb_sha256_after": "ef6bda1ed75df6b18e85b305d576b81ba8abf6379c9a06260e387fe8beada281",
+  "note": "Controle physique des regles et geometrie realise ; STEP, vues, PDF et netlist regeneres. RF carte assemblee non simulee, convergence du -40.26 dB non demontree."
 }

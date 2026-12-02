@@ -2611,8 +2611,8 @@
 			(uuid "0bfa0009-b809-4e9e-8b5d-f359462e0e2b")
 		)
 		(pad "1" smd rect
-			(at 8.645830 -7.025)
-			(size 10.415370 1.05)
+			(at 8.64583 -7.025)
+			(size 10.41537 1.05)
 			(layers "F.Cu" "F.Mask")
 			(net "Net-(A1-VIN)")
 			(solder_mask_margin 0.05)

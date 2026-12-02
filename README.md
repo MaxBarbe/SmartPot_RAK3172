@@ -2,7 +2,7 @@
 
 Projet de **Maxime — [MaxBarbe](https://github.com/MaxBarbe)**, développé dans le cadre du Master M2 : carte RAK3172, gestion d’énergie BQ25570, capteur SHT40, antenne imprimée et pot modélisé en 3D.
 
-**Mise à jour du 2 décembre 2026.** La carte de travail est la **V5 — version provisoire**, avec 52 empreintes sur quatre couches, surveillance VBAT_OK et antenne GEO010 sélectionnée à 868 MHz. La RF, le stockage réel et l’autonomie restent à valider avant fabrication. Les rapports DRC/ERC publiés précèdent la dernière modification de l’antenne.
+**Mise à jour du 2 décembre 2026.** La carte de travail est la **V5 — version provisoire**, avec 52 empreintes sur quatre couches, surveillance VBAT_OK et antenne GEO010 sélectionnée à 868 MHz. La RF, le stockage réel et l’autonomie restent à valider avant fabrication. Les contrôles natifs ERC/DRC sont à zéro après intégration de GEO010 ; vues et STEP V5 sont actualisés.
 
 [Projet KiCad V5 provisoire](pot_fleur_v5_provisoire/pot_fleur.kicad_pro) · [PCB V5](pot_fleur_v5_provisoire/pot_fleur.kicad_pcb) · [Modifications et limites](pot_fleur_v5_provisoire/README.md) · [Schéma PDF](pot_fleur_v5_provisoire/docs/Schema_V5_provisoire.pdf) · [Routage](pot_fleur_v5_provisoire/docs/Routage_V5.svg)
 
@@ -24,26 +24,26 @@ Vue native CST recadrée uniquement pour la lecture, sans redessin. [Original ha
 
 [Étude CST et limites](CST/ANTENNE_GEO010_REFERENCE/README.md) · [Projet CST retenu](CST/ANTENNE_GEO010_REFERENCE/modeles/Antenne_GEO010_868_PROVISOIRE.cst) · [Empreinte intégrée à la V5](pot_fleur_v5_provisoire/footprints/SmartPot_RF.pretty/CST_IFA_868MHz_GEO010_V5.kicad_mod) · [Livraison antenne seule pour KiCad](ANTENNE_KICAD/GEO010_868/README.md) · [Audit d'intégration V5](pot_fleur_v5_provisoire/docs/Antenne_GEO010_868_V5.json).
 
-Les rapports DRC/ERC, vues de routage, PDF et STEP V5 déjà présents précèdent cette révision d'A1. **Le DRC natif doit être relancé dans KiCad après cette modification** ; KiCad n'était pas disponible sur ce poste pour le refaire. Aucun calcul RF de la V5 assemblée n'est présenté.
+L’intégration GEO010 est contrôlée dans KiCad : **0 violation DRC, 0 connexion manquante, 0 écart schéma/PCB et ERC à zéro**. Le PDF, les vues et le STEP V5 sont régénérés. Aucun calcul RF de la V5 assemblée n’est présenté.
 
 ## V5 KiCad - version provisoire routée
 
 ![Routage V5 provisoire, plans masqués pour la lecture](pot_fleur_v5_provisoire/docs/Routage_V5_sans_plans.png)
 
-Le PCB V5 conserve 52 empreintes, le contour 30 × 60 mm et les quatre couches. Le routage électronique reprend la V4, avec reprise locale d’EN et du stockage. La ligne RF est réalignée et raccourcie de 20,32 à 15,24 mm ; l’antenne A1 reprend maintenant la géométrie GEO010 décrite ci-dessus. Cette image de routage précède la révision GEO010 ; elle masque les plans pour la lisibilité, mais les plans restent présents dans le PCB.
+Le PCB V5 conserve 52 empreintes, le contour 30 × 60 mm et les quatre couches. Le routage électronique reprend la V4, avec reprise locale d’EN et du stockage. La ligne RF est réalignée et raccourcie de 20,32 à 15,24 mm ; l’antenne A1 reprend maintenant la géométrie GEO010 décrite ci-dessus. Cette image de routage inclut GEO010 ; elle masque les plans pour la lisibilité, mais les plans restent présents dans le PCB.
 
 [Rapport DRC V5](pot_fleur_v5_provisoire/docs/DRC_V5.json) · [Rapport ERC V5](pot_fleur_v5_provisoire/docs/ERC_V5.json) · [Audit](pot_fleur_v5_provisoire/docs/Audit_modifications_V5.json) · [Brochage des connecteurs](pot_fleur_v5_provisoire/docs/Brochage_connecteurs_V5.csv)
 
-## Référence V4 en 3D et intégration mécanique
+## V5 GEO010 en 3D et intégration mécanique
 
 <table>
 <tr>
-<td align="center" width="50%"><a href="pot_fleur_v4_nouvelle_antenne/README.md"><img src="pot_fleur_v4_nouvelle_antenne/docs/V4_3D.png" alt="Carte SmartPot V4, rendu natif KiCad en perspective" width="480"></a><br><strong>V4 — carte routée, nouvelle antenne</strong></td>
+<td align="center" width="50%"><a href="pot_fleur_v5_provisoire/README.md"><img src="pot_fleur_v5_provisoire/exports_3D/V5_dessus.png" alt="Carte SmartPot V5 GEO010, rendu natif KiCad en perspective" width="480"></a><br><strong>V5 — carte routée, antenne GEO010</strong></td>
 <td align="center" width="50%"><a href="Mecanique/README.md"><img src="Mecanique/Assemblage/SmartPot_assemblage_corrige_dessous.png" alt="Placement de la carte sous le pot, assemblage mécanique historique" width="480"></a><br><strong>Pot — étude d’intégration mécanique</strong><br>Cette capture d’assemblage précède la V4.</td>
 </tr>
 </table>
 
-[Carte V4 STEP](pot_fleur_v4_nouvelle_antenne/3D/SmartPot_V4_RF_provisoire.step) · [Carte V4 GLB](pot_fleur_v4_nouvelle_antenne/3D/SmartPot_V4_RF_provisoire.glb) · [Pot 3MF](Mecanique/Pot_fleur/Pot_fleur.3mf) · [Pot STL](Mecanique/Pot_fleur/Pot_fleur.stl)
+[Carte V5 STEP](pot_fleur_v5_provisoire/exports_3D/SmartPot_V5_assemblee.step) · [Vue V5 du dessous](pot_fleur_v5_provisoire/exports_3D/V5_dessous.png) · [Carte V4 STEP](pot_fleur_v4_nouvelle_antenne/3D/SmartPot_V4_RF_provisoire.step) · [Carte V4 GLB](pot_fleur_v4_nouvelle_antenne/3D/SmartPot_V4_RF_provisoire.glb) · [Pot 3MF](Mecanique/Pot_fleur/Pot_fleur.3mf) · [Pot STL](Mecanique/Pot_fleur/Pot_fleur.stl)
 
 La carte mesure **30 × 60 × 0,8 mm**, avec connecteurs latéraux, deux trous de fixation et emplacements RF en **0603**. Le cuivre d’antenne reste sans vernis. Les modèles mécaniques sont disponibles pour vérifier l’encombrement ; ils ne remplacent pas les modèles électromagnétiques CST.
 

@@ -4277,7 +4277,7 @@
 				)
 			)
 		)
-		(property "Description" "CST IFA radiator; intentional short to GND through net tie; physical feed added, resimulation required"
+		(property "Description" "GEO010 selected V5 geometry; isolated CST result not mesh converged; full-board RF not validated"
 			(at 207.01 71.12 0)
 			(hide yes)
 			(show_name no)

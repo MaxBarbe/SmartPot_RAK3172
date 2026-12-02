@@ -2,7 +2,7 @@
 <export version="E">
   <design>
     <source>/Users/maxime/Documents/Master_M2/Projet/EDU_RAK_2026/pot_fleur_v5_provisoire/pot_fleur.kicad_sch</source>
-    <date>2026-12-02T15:55:52</date>
+    <date>2026-12-02T17:30:40</date>
     <tool>Eeschema 10.0.6</tool>
     <sheet number="1" name="/" tstamps="/">
       <title_block>
@@ -79,14 +79,14 @@
   </design>
   <components>
     <comp ref="A1">
-      <value>IFA_868_3QUARTS_A_VALIDER</value>
-      <footprint>SmartPot_RF:CST_IFA_868MHz_3QUARTS_V5</footprint>
-      <datasheet>https://github.com/MaxBarbe/SmartPot_RAK3172/blob/main/CST/TP1_M2_Smart_2-3.cst</datasheet>
-      <description>CST IFA radiator; intentional short to GND through net tie; physical feed added, resimulation required</description>
+      <value>IFA_GEO010_868_V5</value>
+      <footprint>SmartPot_RF:CST_IFA_868MHz_GEO010_V5</footprint>
+      <datasheet>https://github.com/MaxBarbe/SmartPot_RAK3172/blob/main/CST/ANTENNE_GEO010_REFERENCE/README.md</datasheet>
+      <description>GEO010 selected V5 geometry; isolated CST result not mesh converged; full-board RF not validated</description>
       <fields>
-        <field name="Footprint">SmartPot_RF:CST_IFA_868MHz_3QUARTS_V5</field>
-        <field name="Datasheet">https://github.com/MaxBarbe/SmartPot_RAK3172/blob/main/CST/TP1_M2_Smart_2-3.cst</field>
-        <field name="Description">CST IFA radiator; intentional short to GND through net tie; physical feed added, resimulation required</field>
+        <field name="Footprint">SmartPot_RF:CST_IFA_868MHz_GEO010_V5</field>
+        <field name="Datasheet">https://github.com/MaxBarbe/SmartPot_RAK3172/blob/main/CST/ANTENNE_GEO010_REFERENCE/README.md</field>
+        <field name="Description">GEO010 selected V5 geometry; isolated CST result not mesh converged; full-board RF not validated</field>
       </fields>
       <libsource lib="antenne" part="Antenne_A1" description=""/>
       <property name="Sheetname" value="Microcontroleur"/>
