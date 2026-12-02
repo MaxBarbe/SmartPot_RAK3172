@@ -1,0 +1,181 @@
+2026-12-02 15:15:47   In order to get an optimal performance, hyperthreading is ignored for parallel
+                      computations.
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:15:47   The length ratio between the shortest and the longest model edges is 1:1414.
+                      Short model edges can be highlighted via Mesh:Mesh Control->Check Mesh->Check
+                      Model Edge Length.... (It may be advantageous to model the metallizations as
+                      infinitely thin sheets.) More...
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:15:49   The frequency sample at 0.868 GHz has been chosen as the mesh adaptation
+                      frequency sample.
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:15:49   Units settings: 
+
+                        Dimensions: mm
+                        Frequency:  GHz
+                        Time:       ns
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:15:49   Boundary conditions: 
+
+                        YZsymmetry: none
+                        XZsymmetry: none
+                        XYsymmetry: none
+
+                        Xmin: expanded open
+                        Xmax: expanded open
+
+                        Ymin: expanded open
+                        Ymax: expanded open
+
+                        Zmin: expanded open
+                        Zmax: expanded open
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:15:49   Order settings: 
+
+                        Solver order   : 2nd (constant)
+                        Curved elements: up to order 3 (automatic)
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:15:49     Mesh time                :	1 s
+
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:15:49   
+                      ================================================================================
+                      Frequency Domain Solver calculation cycle started
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:15:49   Solver started at: 2026-12-02 15:15:49 +0100
+
+                        Module:  Frequency Domain: S-Parameter (Win 64)
+                        Version: 2026.4 Release from 2026-04-14 (change 1669599)
+
+                        Free disk space at solver start is 558 GB.
+
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:15:49     Calculation 1 of 1 (Frequency: 0.868 GHz)
+
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:15:49   Running the PortModeSolver.
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:15:49   All discrete face ports are using a numerically calculated field, regardless of the port's shape.
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:15:49   Adaptive mesh refinement pass 1
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:15:49     Matrix setup time        :	0 s
+                        Degrees of freedom       :	29260
+                        Number of mesh cells     :	4351
+
+                        Stimulation port         :	1
+                        Accuracy                 :	7.19501e-12
+                        Iterations               :	1
+                        Solver time              :	0 s
+
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:15:49   46% of all mesh edges seem to be longer than expected. The adaptive mesh refinement's growth limitation will therefore 
+                      use 16394 instead of 4215 mesh cells as a reference.
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:15:50   Running the PortModeSolver.
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:15:50   Adaptive mesh refinement pass 2
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:15:50     Matrix setup time        :	0 s
+                        Degrees of freedom       :	39586
+                        Number of mesh cells     :	5892
+
+                        Stimulation port         :	1
+                        Accuracy                 :	1.0653e-11
+                        Iterations               :	1
+                        Solver time              :	0 s
+
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:15:50     Delta calculation        
+2026-12-02 15:15:50     All S-Parameters         :	0.398842
+2026-12-02 15:15:50   
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:15:50   Running the PortModeSolver.
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:15:50   Adaptive mesh refinement pass 3
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:15:51     Matrix setup time        :	0 s
+                        Degrees of freedom       :	55864
+                        Number of mesh cells     :	8344
+
+                        Stimulation port         :	1
+                        Accuracy                 :	7.34403e-12
+                        Iterations               :	1
+                        Solver time              :	0 s
+
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:15:51     Delta calculation        
+2026-12-02 15:15:51     All S-Parameters         :	0.324003
+2026-12-02 15:15:51   
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:15:51   *** Warning ***
+
+2026-12-02 15:15:51   Mesh adaptation terminated because the maximum number of passes is reached.
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:15:51     Total time               :	2 s
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:15:51   
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:15:51   Calculation finished successfully.
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:15:51     Number of mesh cells     :	8344
+                        Degrees of freedom       :	55864
+                        Total Solver Time        :	3 s
+                        Free disk space          :	558 GB
+                      ================================================================================
+
+
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:15:51     ----------------------------------------------------------------------------
+                                            Peak memory used (GB)         Free physical memory (GB) 
+                                                                          At begin     Minimum      
+                        ----------------------------------------------------------------------------
+                        Solver start        0.027                         15.414       15.413       
+                        Eq. system setup    0.186                         15.419       15.276       
+                        Eq. system solve    0.186                         15.357       15.276       
+                        Mesh refinement     0.161                         15.349       15.287       
+                        Field monitor calc. 0.161                         15.287       15.287       
+                        Solver run total    0.139                         15.414       15.311       
+
+                        Computer name       Maxime
+                        ----------------------------------------------------------------------------
+
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:15:51   Running post-processing.
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:15:53   Post-processing finished.
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:15:53   Creating parametric 1D results for Run ID 1
+
+                      ------------------------------------------------------------------------------

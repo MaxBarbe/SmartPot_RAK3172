@@ -1,0 +1,196 @@
+{
+  "status": "geometry_search_complete_mesh_validation_required",
+  "target_met_on_search_mesh": false,
+  "best_trial": {
+    "label": "geo_012_p5",
+    "feed_x_mm": 52.351151,
+    "tip_trim_mm": 4.753695,
+    "passes_max": 5,
+    "returncode": 0,
+    "S11_real": -0.038172361,
+    "S11_imag": 0.026579902,
+    "S11_dB": -26.64818945522565
+  },
+  "evaluations": [
+    {
+      "label": "geo_000_p5",
+      "feed_x_mm": 52.95,
+      "tip_trim_mm": 0,
+      "passes_max": 5,
+      "returncode": 0,
+      "S11_real": -0.62376254,
+      "S11_imag": 0.43925208,
+      "S11_dB": -2.350605273286601
+    },
+    {
+      "label": "geo_001_p5",
+      "feed_x_mm": 53.1,
+      "tip_trim_mm": 0,
+      "passes_max": 5,
+      "returncode": 0,
+      "S11_real": -0.62541234,
+      "S11_imag": 0.36223753,
+      "S11_dB": -2.820328943331578
+    },
+    {
+      "label": "geo_002_p5",
+      "feed_x_mm": 52.95,
+      "tip_trim_mm": 1,
+      "passes_max": 5,
+      "returncode": 0,
+      "S11_real": -0.61186405,
+      "S11_imag": 0.29677427,
+      "S11_dB": -3.3493279047091535
+    },
+    {
+      "label": "geo_003_p5",
+      "feed_x_mm": 52.45,
+      "tip_trim_mm": 1.94325,
+      "passes_max": 5,
+      "returncode": 0,
+      "S11_real": -0.62315402,
+      "S11_imag": 0.28046002,
+      "S11_dB": -3.3070287659901965
+    },
+    {
+      "label": "geo_004_p5",
+      "feed_x_mm": 52.6,
+      "tip_trim_mm": 1.94325,
+      "passes_max": 5,
+      "returncode": 0,
+      "S11_real": -0.55459493,
+      "S11_imag": 0.15212092,
+      "S11_dB": -4.805443854760983
+    },
+    {
+      "label": "geo_005_p5",
+      "feed_x_mm": 52.45,
+      "tip_trim_mm": 2.94325,
+      "passes_max": 5,
+      "returncode": 0,
+      "S11_real": -0.3513692,
+      "S11_imag": -0.004779333,
+      "S11_dB": -9.083922767117267
+    },
+    {
+      "label": "geo_006_p5",
+      "feed_x_mm": 52.2,
+      "tip_trim_mm": 3.937766,
+      "passes_max": 5,
+      "returncode": 0,
+      "S11_real": -0.25168395,
+      "S11_imag": 0.12708808,
+      "S11_dB": -10.996536810174465
+    },
+    {
+      "label": "geo_007_p5",
+      "feed_x_mm": 52.35,
+      "tip_trim_mm": 3.937766,
+      "passes_max": 5,
+      "returncode": 0,
+      "S11_real": -0.23747055,
+      "S11_imag": 0.016539761,
+      "S11_dB": -12.466787777222375
+    },
+    {
+      "label": "geo_008_p5",
+      "feed_x_mm": 52.2,
+      "tip_trim_mm": 4.937766,
+      "passes_max": 5,
+      "returncode": 0,
+      "S11_real": 0.015710442,
+      "S11_imag": 0.25696325,
+      "S11_dB": -11.78637617710826
+    },
+    {
+      "label": "geo_009_p5",
+      "feed_x_mm": 52.518427,
+      "tip_trim_mm": 4.766172,
+      "passes_max": 5,
+      "returncode": 0,
+      "S11_real": 0.13772015,
+      "S11_imag": -0.0063836134,
+      "S11_dB": -17.21072939079732
+    },
+    {
+      "label": "geo_010_p5",
+      "feed_x_mm": 52.668427,
+      "tip_trim_mm": 4.766172,
+      "passes_max": 5,
+      "returncode": 0,
+      "S11_real": 0.25887931,
+      "S11_imag": -0.014421803,
+      "S11_dB": -11.724595921079462
+    },
+    {
+      "label": "geo_011_p5",
+      "feed_x_mm": 52.518427,
+      "tip_trim_mm": 5.766172,
+      "passes_max": 5,
+      "returncode": 0,
+      "S11_real": 0.34660893,
+      "S11_imag": 0.20042377,
+      "S11_dB": -7.950463268039906
+    },
+    {
+      "label": "geo_012_p5",
+      "feed_x_mm": 52.351151,
+      "tip_trim_mm": 4.753695,
+      "passes_max": 5,
+      "returncode": 0,
+      "S11_real": -0.038172361,
+      "S11_imag": 0.026579902,
+      "S11_dB": -26.64818945522565
+    },
+    {
+      "label": "geo_013_p5",
+      "feed_x_mm": 52.501151,
+      "tip_trim_mm": 4.753695,
+      "passes_max": 5,
+      "returncode": 0,
+      "S11_real": 0.1588451,
+      "S11_imag": 0.022988913,
+      "S11_dB": -15.890498267978412
+    },
+    {
+      "label": "geo_014_p5",
+      "feed_x_mm": 52.351151,
+      "tip_trim_mm": 5.753695,
+      "passes_max": 5,
+      "returncode": 0,
+      "S11_real": 0.26775549,
+      "S11_imag": 0.36017211,
+      "S11_dB": -6.959039820285005
+    },
+    {
+      "label": "geo_015_p5",
+      "feed_x_mm": 52.397989,
+      "tip_trim_mm": 4.677378,
+      "passes_max": 5,
+      "returncode": 0,
+      "S11_real": 0.10718487,
+      "S11_imag": 0.069522132,
+      "S11_dB": -17.87228670113102
+    },
+    {
+      "label": "geo_016_p5",
+      "feed_x_mm": 52.37457,
+      "tip_trim_mm": 4.715537,
+      "passes_max": 5,
+      "returncode": 0,
+      "S11_real": 0.059055834,
+      "S11_imag": 0.05344408,
+      "S11_dB": -21.97646326569291
+    },
+    {
+      "label": "geo_017_p5",
+      "feed_x_mm": 52.362861,
+      "tip_trim_mm": 4.734616,
+      "passes_max": 5,
+      "returncode": 0,
+      "S11_real": 0.091832086,
+      "S11_imag": 0.079636479,
+      "S11_dB": -18.304695473595128
+    }
+  ]
+}

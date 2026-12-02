@@ -1,0 +1,12 @@
+{
+  "label": "controle_p4",
+  "feed_x_mm": 52.351151,
+  "tip_trim_mm": 4.753695,
+  "passes_max": 4,
+  "frequency_GHz": 0.868,
+  "solver_return": 1,
+  "status": "solve_complete_numerical_validation_pending",
+  "S11_real": -0.055193431,
+  "S11_imag": 0.03410592,
+  "S11_dB": -23.757665350156874
+}

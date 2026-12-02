@@ -1,0 +1,28 @@
+{
+    "messages": [
+        {
+            "message": "Prevented attempt to change the value for parameter feed_x to 52.95 inside history rebuild at step 1.This can break parametrization and should be avoided. Please use the Parameter List to change the value of a parameter. The function \"MakeSureParameterExists\" can be used to create a parameter inside the history.\n",
+            "severity": "warning"
+        },
+        {
+            "message": "Prevented attempt to change the value for parameter tip_trim to 0 inside history rebuild at step 1.This can break parametrization and should be avoided. Please use the Parameter List to change the value of a parameter. The function \"MakeSureParameterExists\" can be used to create a parameter inside the history.\n",
+            "severity": "warning"
+        },
+        {
+            "message": "The input reflection seems to be large at 0.868 GHz. A constant mesh adaptation sample will not be changed.  <a href=\"2120;2435.htm\">More...</a>",
+            "severity": "warning"
+        },
+        {
+            "message": "Mesh adaptation terminated because the maximum number of passes is reached.",
+            "severity": "warning"
+        },
+        {
+            "message": "2 warnings occurred.",
+            "severity": "warning"
+        }
+    ],
+    "version": {
+        "build": "2026.4 Release from 2026-04-14 (change 1669599)",
+        "project name": "C:\\Users\\maxim\\Desktop\\test\\SmartPot_RAK3172\\CST\\ANTENNE_SEULE_868_M30\\essais\\geo_012_p5\\geo_012_p5"
+    }
+}

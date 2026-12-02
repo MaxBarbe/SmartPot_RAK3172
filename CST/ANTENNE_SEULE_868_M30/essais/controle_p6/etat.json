@@ -1,0 +1,12 @@
+{
+  "label": "controle_p6",
+  "feed_x_mm": 52.351151,
+  "tip_trim_mm": 4.753695,
+  "passes_max": 6,
+  "frequency_GHz": 0.868,
+  "solver_return": 1,
+  "status": "solve_complete_numerical_validation_pending",
+  "S11_real": 0.091566693,
+  "S11_imag": 0.089082414,
+  "S11_dB": -17.872762331020546
+}

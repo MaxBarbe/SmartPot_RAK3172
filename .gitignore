@@ -31,3 +31,13 @@ pot_fleur/.history/
 
 # Local KiCad editor history repositories stay on this computer.
 .history/
+
+# Antenna-only study: keep deliverable models, logs and numerical exports.
+/CST/ANTENNE_SEULE_868_M30/**/__pycache__/
+/CST/ANTENNE_SEULE_868_M30/essais/*/*/
+/CST/ANTENNE_SEULE_868_M30/essais/*/*.cst
+/CST/ANTENNE_SEULE_868_M30/modeles/**/ModelCache/
+/CST/ANTENNE_SEULE_868_M30/modeles/**/Temp/
+/CST/ANTENNE_SEULE_868_M30/modeles/**/Result/Cache/
+/CST/ANTENNE_SEULE_868_M30/modeles/Antenne_seule_868_reference/Result/
+/CST/ANTENNE_SEULE_868_M30/modeles/*.bak*/

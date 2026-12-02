@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CSTAuxiliaryGeometry version="20170928">
+  <Objects>
+    <Object name="Ports\port1" id="0">
+      <PointSet points="52.3511505 -60.5 0.0350000001 52.3511505 -60.75 0.0350000001 52.3511505 -58.4000015 0.0350000001 52.3511505 -58.2999992 0.0350000001" material="$ConnectedMaterial$"/>
+    </Object>
+    <Object name="Components\Antenne:Masse_reference" id="1">
+      <PointSet points="52.3511505 -60.5 0.0350000001 52.3511505 -60.75 0.0350000001 52.3511505 -58.4000015 0.0350000001 52.3511505 -58.2999992 0.0350000001" material="$ConnectedMaterial$"/>
+    </Object>
+    <Object name="Components\Antenne:Support_FR4" id="2"/>
+  </Objects>
+  <Materials/>
+  <Groups>
+    <Group name="Group 0" ID="0">
+      <Item name="Ports\port1" id="0"/>
+      <Item name="Components\Antenne:Masse_reference" id="1"/>
+    </Group>
+    <Group name="Isolators" ID="1">
+      <Item name="Components\Antenne:Support_FR4" id="2"/>
+    </Group>
+  </Groups>
+</CSTAuxiliaryGeometry>

@@ -1,0 +1,15 @@
+{
+  "label": "controle_p7",
+  "feed_x_mm": 52.351151,
+  "tip_trim_mm": 4.753695,
+  "passes_max": 7,
+  "frequency_GHz": 0.868,
+  "port_type": "edge",
+  "planar_mesh": false,
+  "solver_return": 0,
+  "status": "failed",
+  "S11_real": null,
+  "S11_imag": null,
+  "S11_dB": null,
+  "error": "CST solve failed; inspect native Model.log"
+}

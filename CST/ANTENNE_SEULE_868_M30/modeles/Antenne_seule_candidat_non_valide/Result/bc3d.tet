@@ -1,0 +1,136 @@
+// Number 3D OBJECTS:
+// ^^^^^^^^^^^^^^^^^^
+4
+
+// Obj3D_ID, MediaCode (0=Iso3D,1=LossyIso3D,2=PEC,3=Aniso3D,4=LossyAniso3D,5=SurfaceImp)
+// ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+0 0
+>> Material name:
+Vacuum
+
+1 1
+>> Material name:
+FR4_PROVISOIRE
+
+2 0
+>> Material name:
+air_0
+
+3 5
+>> Material name:
+Cuivre
+
+// Number 2D OBJECTS:
+// ^^^^^^^^^^^^^^^^^^
+37
+
+// Obj2D_ID, BCCode (0=Reg,1=PEC,2=PMC,3=RHO,4=OHM,5=PORT,6=OPEN,7=EXPANDEDOPEN,8=PERIODIC,9=TANGENTIAL,10=NORMAL):
+// ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+0 0
+
+1 7
+
+2 7
+
+3 7
+
+4 7
+
+5 7
+
+6 7
+
+7 3
+Cuivre
+
+8 3
+Cuivre
+
+9 3
+Cuivre
+
+10 3
+Cuivre
+
+11 3
+Cuivre
+
+12 3
+Cuivre
+
+13 3
+Cuivre
+
+14 3
+Cuivre
+
+15 3
+Cuivre
+
+16 3
+Cuivre
+
+17 3
+Cuivre
+
+18 3
+Cuivre
+
+19 3
+Cuivre
+
+20 3
+Cuivre
+
+21 3
+Cuivre
+
+22 3
+Cuivre
+
+23 3
+Cuivre
+
+24 3
+Cuivre
+
+25 3
+Cuivre
+
+26 3
+Cuivre
+
+27 3
+Cuivre
+
+28 3
+Cuivre
+
+29 3
+Cuivre
+
+30 0
+
+31 3
+Cuivre
+
+32 0
+
+33 0
+
+34 0
+
+35 0
+
+36 0
+
+// Number 1D OBJECTS:
+// ^^^^^^^^^^^^^^^^^^
+2
+
+// Obj1D_ID, BCCode (0=Reg,1=PEC,2=PMC,3=PORT,4=Lumped):
+// ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+0 0
+1 3
+1
+

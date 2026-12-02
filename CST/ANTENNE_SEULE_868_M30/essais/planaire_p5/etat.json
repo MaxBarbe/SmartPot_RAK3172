@@ -1,0 +1,14 @@
+{
+  "label": "planaire_p5",
+  "feed_x_mm": 52.351151,
+  "tip_trim_mm": 4.753695,
+  "passes_max": 5,
+  "frequency_GHz": 0.868,
+  "port_type": "face_0.6mm",
+  "planar_mesh": true,
+  "solver_return": 1,
+  "status": "solve_complete_numerical_validation_pending",
+  "S11_real": 0.12814688,
+  "S11_imag": 0.10949322,
+  "S11_dB": -15.465228338686748
+}

@@ -1,6 +1,10 @@
 # Simulations CST SmartPot — 868 MHz
 
-## Modèles actuels — 28 octobre 2026
+## Antenne seule — 2 décembre 2026
+
+[Nouvelle étude de l’antenne seule](ANTENNE_SEULE_868_M30/README.md) : recherche vers −30 / −40 dB à 868 MHz. Meilleur essai −26,648 dB, non convergé ; contrôle plus fin −17,873 dB, puis limite de licence. Aucun objectif validé. Projet CST, courbe, exports et journaux inclus.
+
+## Modèles de carte — 28 octobre 2026
 
 - **[V4, excitation U1.12 vers GND](V4_U112_868/README.md)** : résultat temporel M2 −8,96572 dB à 868 MHz ; minimum −9,02577 dB à 868,9 MHz. Convergence du maillage non démontrée. Projets complets, exports S11/rayonnement et audits disponibles.
 - **[V5, proposition d’adaptation](V5_ADAPTATION_868/README.md)** : inductance série idéale 4,3 nH à l’emplacement R6, condensateur idéal 3,9 pF à C6. Aucun résultat de cette variante publié dans le commit 8875b36.

@@ -1,0 +1,12 @@
+{
+  "label": "geo_008_p5",
+  "feed_x_mm": 52.2,
+  "tip_trim_mm": 4.937766,
+  "passes_max": 5,
+  "frequency_GHz": 0.868,
+  "solver_return": 1,
+  "status": "solve_complete_numerical_validation_pending",
+  "S11_real": null,
+  "S11_imag": null,
+  "S11_dB": null
+}

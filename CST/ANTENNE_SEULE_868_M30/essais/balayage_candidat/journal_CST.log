@@ -1,0 +1,354 @@
+2026-12-02 15:17:09   In order to get an optimal performance, hyperthreading is ignored for parallel
+                      computations.
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:17:09   Please prefer discrete face ports over discrete edge ports. The Frequency
+                      Domain solver may benefit from face ports in terms of accuracy and run time.
+                      For convenience, a conversion macro exists in "Macros->Construct->Discrete
+                      Ports".
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:17:09   The length ratio between the shortest and the longest model edges is 1:1414.
+                      Short model edges can be highlighted via Mesh:Mesh Control->Check Mesh->Check
+                      Model Edge Length.... (It may be advantageous to model the metallizations as
+                      infinitely thin sheets.) More...
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:17:10   
+                      ------------------------------------------------------------------------------
+2026-12-02 15:17:10   Units settings: 
+
+                        Dimensions: mm
+                        Frequency:  GHz
+                        Time:       ns
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:17:10   Boundary conditions: 
+
+                        YZsymmetry: none
+                        XZsymmetry: none
+                        XYsymmetry: none
+
+                        Xmin: expanded open
+                        Xmax: expanded open
+
+                        Ymin: expanded open
+                        Ymax: expanded open
+
+                        Zmin: expanded open
+                        Zmax: expanded open
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:17:10   Order settings: 
+
+                        Solver order   : 2nd (constant)
+                        Curved elements: up to order 3 (automatic)
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:17:10   The solver is configured to provide results up 0.94 GHz rather than to the highest frequency of the simulation frequency
+                      range. Please consider changing the frequency sample definitions.
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:17:10     Mesh time                :	1 s
+
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:17:10   
+                      ================================================================================
+                      Frequency Domain Solver calculation cycle started
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:17:10   Solver started at: 2026-12-02 15:17:10 +0100
+
+                        Module:  Frequency Domain: S-Parameter (Win 64)
+                        Version: 2026.4 Release from 2026-04-14 (change 1669599)
+
+                        Free disk space at solver start is 558 GB.
+
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:17:10     Calculation 1 of 1 (Frequency: 0.868 GHz)
+
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:17:10   Adaptive mesh refinement pass 1
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:17:11     Matrix setup time        :	0 s
+                        Degrees of freedom       :	21634
+                        Number of mesh cells     :	3208
+
+                        Stimulation port         :	1
+                        Accuracy                 :	4.09969e-12
+                        Iterations               :	1
+                        Solver time              :	0 s
+
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:17:11   *** Warning ***
+
+2026-12-02 15:17:11   The input reflection seems to be large at 0.868 GHz. A constant mesh adaptation sample will not be changed.  More...
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:17:11   61% of all mesh edges seem to be longer than expected. The adaptive mesh refinement's growth limitation will therefore 
+                      use 14965 instead of 3208 mesh cells as a reference.
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:17:11   Adaptive mesh refinement pass 2
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:17:11     Matrix setup time        :	0 s
+                        Degrees of freedom       :	28788
+                        Number of mesh cells     :	4258
+
+                        Stimulation port         :	1
+                        Accuracy                 :	1.00577e-11
+                        Iterations               :	1
+                        Solver time              :	0 s
+
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:17:11     Delta calculation        
+2026-12-02 15:17:11     All S-Parameters         :	0.192427
+2026-12-02 15:17:11   
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:17:11   Adaptive mesh refinement pass 3
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:17:12     Matrix setup time        :	0 s
+                        Degrees of freedom       :	43302
+                        Number of mesh cells     :	6425
+
+                        Stimulation port         :	1
+                        Accuracy                 :	1.11128e-11
+                        Iterations               :	1
+                        Solver time              :	0 s
+
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:17:12     Delta calculation        
+2026-12-02 15:17:12     All S-Parameters         :	0.607883
+2026-12-02 15:17:12   
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:17:12   Adaptive mesh refinement pass 4
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:17:13     Matrix setup time        :	0 s
+                        Degrees of freedom       :	65902
+                        Number of mesh cells     :	9870
+
+                        Stimulation port         :	1
+                        Accuracy                 :	5.07884e-12
+                        Iterations               :	1
+                        Solver time              :	0 s
+
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:17:13     Delta calculation        
+2026-12-02 15:17:13     All S-Parameters         :	0.226091
+2026-12-02 15:17:13   
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:17:13   Adaptive mesh refinement pass 5
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:17:15     Matrix setup time        :	0 s
+                        Solver setup             :	1 s
+                        Degrees of freedom       :	94550
+                        Number of mesh cells     :	14161
+
+                        Stimulation port         :	1
+                        Accuracy                 :	4.44524e-12
+                        Iterations               :	1
+                        Solver time              :	0 s
+
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:17:15     Delta calculation        
+2026-12-02 15:17:15     All S-Parameters         :	0.0186107
+2026-12-02 15:17:15   
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:17:15   *** Warning ***
+
+2026-12-02 15:17:15   Mesh adaptation terminated because the maximum number of passes is reached.
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:17:15     Total time               :	4 s
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:17:15   
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:17:15     Calculation 2 (Frequency: 0.94 GHz)
+
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:17:15     Matrix setup time        :	0 s
+                        Degrees of freedom       :	94550
+                        Number of mesh cells     :	14161
+
+                        Stimulation port         :	1
+                        Accuracy                 :	1.20275e-12
+                        Iterations               :	1
+                        Solver time              :	0 s
+
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:17:16     Total time               :	0 s
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:17:16   
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:17:16     Calculation 3 (Frequency: 0.8 GHz)
+
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:17:16     Matrix setup time        :	0 s
+                        Degrees of freedom       :	94550
+                        Number of mesh cells     :	14161
+
+                        Stimulation port         :	1
+                        Accuracy                 :	1.67273e-12
+                        Iterations               :	1
+                        Solver time              :	0 s
+
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:17:16     Total time               :	0 s
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:17:16   
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:17:16     Calculation 4 (Frequency: 0.904 GHz)
+
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:17:17     Matrix setup time        :	0 s
+                        Degrees of freedom       :	94550
+                        Number of mesh cells     :	14161
+
+                        Stimulation port         :	1
+                        Accuracy                 :	1.72011e-12
+                        Iterations               :	1
+                        Solver time              :	0 s
+
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:17:17     Total time               :	0 s
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:17:17   
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:17:17     Calculation 5 (Frequency: 0.8598 GHz)
+
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:17:18     Matrix setup time        :	0 s
+                        Degrees of freedom       :	94550
+                        Number of mesh cells     :	14161
+
+                        Stimulation port         :	1
+                        Accuracy                 :	4.11869e-12
+                        Iterations               :	1
+                        Solver time              :	0 s
+
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:17:18     Total time               :	0 s
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:17:18   
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:17:18     Calculation 6 (Frequency: 0.8758 GHz)
+
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:17:18     Matrix setup time        :	0 s
+                        Degrees of freedom       :	94550
+                        Number of mesh cells     :	14161
+
+                        Stimulation port         :	1
+                        Accuracy                 :	4.09532e-12
+                        Iterations               :	1
+                        Solver time              :	0 s
+
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:17:18     Total time               :	0 s
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:17:18   
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:17:18     Calculation 7 (Frequency: 0.8292 GHz)
+
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:17:19     Matrix setup time        :	0 s
+                        Degrees of freedom       :	94550
+                        Number of mesh cells     :	14161
+
+                        Stimulation port         :	1
+                        Accuracy                 :	2.1506e-12
+                        Iterations               :	1
+                        Solver time              :	0 s
+
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:17:19     Total time               :	0 s
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:17:19   
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:17:19   Finished the general purpose interpolative broadband frequency sweep:
+                      All broadband sweep convergence criteria have been satisfied after
+                      calculating 7 frequency samples:
+
+                        Broadband sweep error threshold value :  0.0001 (All S-Parameters) 
+                        Number of error criterion checks      :  2 (All S-Parameters) 
+                        Minimum number of samples             :  3
+                        Number of data samples, linear        :  1401
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:17:19     Number of mesh cells     :	14161
+                        Degrees of freedom       :	94550
+                        Total Solver Time        :	9 s
+                        Free disk space          :	558 GB
+                      ================================================================================
+
+
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:17:19     ----------------------------------------------------------------------------
+                                            Peak memory used (GB)         Free physical memory (GB) 
+                                                                          At begin     Minimum      
+                        ----------------------------------------------------------------------------
+                        Solver start        0.027                         15.989       15.989       
+                        Eq. system setup    0.270                         15.965       15.803       
+                        Eq. system solve    0.612                         15.925       15.464       
+                        Mesh refinement     0.218                         15.939       15.839       
+                        Field monitor calc. 0.220                         15.839       15.837       
+                        Solver run total    0.612                         15.989       15.464       
+
+                        Computer name       Maxime
+                        ----------------------------------------------------------------------------
+
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:17:19   Running post-processing.
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:17:21   Post-processing finished.
+
+                      ------------------------------------------------------------------------------
+2026-12-02 15:17:21   Creating parametric 1D results for Run ID 1
+
+                      ------------------------------------------------------------------------------
