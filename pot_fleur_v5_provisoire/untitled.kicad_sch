@@ -2448,10 +2448,7 @@
 		(at 116.84 73.66)
 		(uuid "4738cbea-bf6e-4c25-8781-ba6b4dd51798")
 	)
-	(no_connect
-		(at 157.48 78.74)
-		(uuid "5125e62e-9e7e-4196-8c1f-ee7f76783228")
-	)
+
 	(no_connect
 		(at 157.48 86.36)
 		(uuid "5161ee59-0f2c-4a80-ac6e-0006c3823b14")
@@ -5537,4 +5534,256 @@
  (label "RF_MATCH" (at 191.77 64.77 0) (effects (font (size 1.0 1.0)) (justify left bottom)) (uuid "fa5a08b3-e7ab-4dc9-b20d-aa5acf065be4"))
 
 (label "RF_MATCH" (at 168.91 53.34 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "6ae7b111-38ce-49e2-a628-2ff6feb3c1e5"))
+
+(symbol
+		(lib_id "Device:R")
+		(at 190.500000 139.700000 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4f2ae974-2646-4874-8d30-d5baa390b85d")
+		(property "Reference" "R10"
+			(at 193.040000 138.429900 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "120k"
+			(at 193.040000 140.969900 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 188.722000 139.700000 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 190.500000 139.700000 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 190.500000 139.700000 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+
+		(pin "2"
+			(uuid "4f458adc-0d51-49f6-885e-f2713a5080cb")
+		)
+		(pin "1"
+			(uuid "2e12a142-2cde-4eda-89b5-a5b88656a0b2")
+		)
+		(instances
+			(project "pot_fleur"
+				(path "/523f6adf-746e-4f97-9f6d-33bb6d5a221f/b9354401-9acc-46da-89c3-050c4bff531e"
+					(reference "R10")
+					(unit 1)
+				)
+			)
+		)
+	)
+(symbol
+		(lib_id "Device:R")
+		(at 190.500000 154.940000 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ac61e572-bba4-4318-a840-3df265f6764c")
+		(property "Reference" "R11"
+			(at 193.040000 153.669900 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "470k"
+			(at 193.040000 156.209900 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 188.722000 154.940000 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 190.500000 154.940000 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 190.500000 154.940000 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+
+		(pin "2"
+			(uuid "4107e0c2-1166-452d-8aa1-a8d2e0c0df45")
+		)
+		(pin "1"
+			(uuid "cf2f91e0-2f8d-4afd-8d22-7d0410480a6f")
+		)
+		(instances
+			(project "pot_fleur"
+				(path "/523f6adf-746e-4f97-9f6d-33bb6d5a221f/b9354401-9acc-46da-89c3-050c4bff531e"
+					(reference "R11")
+					(unit 1)
+				)
+			)
+		)
+	)
+(symbol
+		(lib_id "power:GND")
+		(at 190.500000 158.750000 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "28d849b5-b53b-4a34-9a5e-5354c849f83b")
+		(property "Reference" "#PWR063"
+			(at 190.500000 165.100000 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 190.500000 163.830000 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 190.500000 158.750000 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 190.500000 158.750000 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 190.500000 158.750000 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "db2716ed-ba80-43b6-a32e-97679407d52d")
+		)
+		(instances
+			(project "pot_fleur"
+				(path "/523f6adf-746e-4f97-9f6d-33bb6d5a221f/b9354401-9acc-46da-89c3-050c4bff531e"
+					(reference "#PWR063")
+					(unit 1)
+				)
+			)
+		)
+	)
+(global_label "VBAT_OK_RAW" (shape input)(at 190.5 135.89 0)(effects(font(size 1.27 1.27))(justify left))(uuid "8b469931-a891-4f09-b436-75c24e4c0913"))
+(wire (pts (xy 190.5 143.51)(xy 190.5 147.32))(stroke(width 0)(type default))(uuid "b26d9132-2600-4783-8b22-1a9a66d42090"))
+(wire (pts (xy 190.5 147.32)(xy 190.5 151.13))(stroke(width 0)(type default))(uuid "5a4f9e91-7b7f-4db6-acf2-45d0aadc4428"))
+(global_label "BAT_OK_WAKE" (shape input)(at 190.5 147.32 0)(effects(font(size 1.27 1.27))(justify left))(uuid "a1cbd86f-d5d7-437b-b9dd-b6117288a124"))
+(global_label "BAT_OK_WAKE" (shape input)(at 157.48 78.74 0)(effects(font(size 1.27 1.27))(justify left))(uuid "f11b9702-8feb-4d17-bfe6-b6a8d1ef51e4"))
+(junction(at 190.5 147.32)(diameter 0)(color 0 0 0 0)(uuid "b75e20bf-9286-4c07-8bf1-7927bb6a8691"))
+(text "VEILLE / REVEIL - ENTREE PA7 (U1.13)\nR10=120k / R11=470k, 0603, 1%.\nVgpio=VBAT_OK_RAW*470/590 (environ 3.20 V a 4.014 V).\nAdaptation du signal stockage vers logique RAK 3.36 V.\nGPIO en entree, sans pull-up/pull-down.\nVBAT_OK=0 sous 3.52 V : arreter mesures/TX puis dormir.\nVBAT_OK=1 au-dessus de 3.82 V : reprendre.\nReveil sur front montant ; verifier le niveau avant de dormir.\nAu demarrage : attendre niveau haut avant mesures/TX.\nFirmware requis : aucune veille automatique par le schema seul." (at 30.48 142.24 0)(effects(font(size 1.27 1.27))(justify left top))(uuid "96780ab2-60d3-4a89-a32e-cafadf9f07cd"))
 )

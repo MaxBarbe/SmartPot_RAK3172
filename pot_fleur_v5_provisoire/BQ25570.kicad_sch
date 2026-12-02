@@ -6644,7 +6644,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "8.66M"
+		(property "Value" "6.81M"
 			(at 245.11 93.9799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6688,17 +6688,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C4087386"
-			(at 242.57 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
+
 		(pin "2"
 			(uuid "871ac261-0fed-4597-aa48-d46d166386ec")
 		)
@@ -6921,7 +6911,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "7.15M"
+		(property "Value" "5.62M"
 			(at 245.11 105.4099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6965,17 +6955,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C422907"
-			(at 242.57 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
+
 		(pin "2"
 			(uuid "53b5608e-f43e-4297-bfc3-f61405c7e7e0")
 		)
@@ -7176,5 +7156,8 @@
 		)
 		(uuid "7518714f-7b43-43ea-98e1-30e6f0b1dd94")
 	)
-	(no_connect (at 148.59 81.28) (uuid "52d8887e-d2ae-4d63-bfdc-d1bc8425a860"))
+
+
+(global_label "VBAT_OK_RAW" (shape input)(at 148.59 81.28 180)(effects(font(size 1.27 1.27))(justify right))(uuid "f9daa4f7-1524-48cc-8055-3b2fe60cdc08"))
+(text "HYSTERESIS DU STOCKAGE - BQ25570 (valeurs nominales)\nROK1=4.12M ; ROK2=7.87M ; ROK3=1.02M\nVbas=1.21*(1+ROK2/ROK1)=3.521 V\nVhaut=1.21*(1+(ROK2+ROK3)/ROK1)=3.821 V\nEcart=0.300 V ; entre les seuils, etat conserve.\nVBAT_OK_RAW vers R10/R11 puis PA7 du RAK.\nCe signal ne coupe pas VOUT : veille/reveil par logiciel.\nSeuils sur VSTOR/VBAT, pas sur le GPIO.\nROV1=5.62M / ROV2=6.81M : limite stockage 4.014 V ; ROUT1/2 : sortie 3.361 V.\nStockage a choisir et essais de charge/emission indispensables.\nPanneau annonce 3.8 V : ne definit pas la tension max du stockage.\nReference / tension admissible supercondensateur A CONFIRMER." (at 30.48 142.24 0)(effects(font(size 1.27 1.27))(justify left top))(uuid "d71d65e0-bf72-4644-8815-33fcb374bcf9"))
 )

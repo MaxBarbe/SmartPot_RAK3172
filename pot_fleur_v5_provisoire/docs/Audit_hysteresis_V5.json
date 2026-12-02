@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-02",
+  "status": "Hardware route, firmware non implemente ni teste",
+  "thresholds_nominal_V": {
+    "low": 3.52133495145631,
+    "high": 3.8208980582524275,
+    "hysteresis": 0.2995631067961173,
+    "storage_max": 4.0143149466192165,
+    "output": 3.3614008620689657
+  },
+  "resistors": {
+    "ROK1": "4.12M",
+    "ROK2": "7.87M",
+    "ROK3": "1.02M",
+    "ROV1": "5.62M",
+    "ROV2": "6.81M",
+    "R10": "120k",
+    "R11": "470k"
+  },
+  "wake_gpio": "U1.13 PA7",
+  "level_adaptation": "R10 serie VBAT_OK_RAW -> BAT_OK_WAKE ; R11 BAT_OK_WAKE -> GND ; 0603 B.Cu",
+  "conservative_corners_V": {
+    "low": [
+      3.40605462366625,
+      3.639389158576052
+    ],
+    "high": [
+      3.6938131644717873,
+      3.9511163430420715
+    ],
+    "storage_max": [
+      3.891348872485113,
+      4.139920462633452
+    ],
+    "output": [
+      3.252422887504268,
+      3.4729607758620693
+    ],
+    "gpio_high_min": 2.529185682579001,
+    "gpio_high_max": 3.325577809692969,
+    "VIH_required_max": 2.4310725431034483,
+    "VIL_limit_min": 0.9757268662512804,
+    "input_low_max": 0.09432213385118443
+  },
+  "assumptions": [
+    "Resistances 1%",
+    "Seuils/regulation BQ +/-2% appliques en plus du calcul aux coins resistifs (enveloppe conservatrice, pas une mesure)",
+    "VBAT_OK VOH >= VSTOR-0.2V et VOL <=0.1V a 10uA",
+    "Fuite entree TT +/-150nA ; pulls internes desactives",
+    "RAK3172 de base STM32WLE5 ; PA7 ne doit pas servir simultanement au SPI",
+    "Compatibilite et autonomie du stockage non validees"
+  ],
+  "references": [
+    "https://www.ti.com/lit/ds/symlink/bq25570.pdf",
+    "https://docs.rakwireless.com/product-categories/wisduo/rak3172-module/datasheet/",
+    "https://www.st.com/resource/en/datasheet/stm32wle5cb.pdf"
+  ]
+}
