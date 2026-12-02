@@ -1,0 +1,12 @@
+{
+  "status": "geometry_and_s_expression_checks_passed",
+  "native_KiCad_open_and_DRC_tested": false,
+  "copper_difference_vs_native_CST_geometry_with_reference_ground_mm2": 3.232969447708454e-14,
+  "intentional_net_tie_overlap_mm2": 0.20927840000000017,
+  "pads": 9,
+  "rule_areas": 8,
+  "no_copper_in_port_gap": true,
+  "RF_route_corridor_is_open": true,
+  "source_geometry_script_sha256": "306475c4d00c0b8f67db83675bffbd2aadaf9b26fa3d600fe03b7f65d2e24d90",
+  "footprint_sha256": "25345c2d994c2101b8a96064587281e27937cca702f316fd329e6e58ac7cddf4"
+}

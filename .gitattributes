@@ -37,3 +37,5 @@
 /CST/ANTENNE_SEULE_868_REPRISE/essais/*/*.log -text -whitespace
 /CST/ANTENNE_SEULE_868_REPRISE/*.zip binary
 /CST/ANTENNE_SEULE_868_REPRISE/LIVRAISON_KICAD/SmartPot_Antenne.pretty/*.kicad_mod -text whitespace=trailing-space,space-before-tab,cr-at-eol
+
+/ANTENNE_KICAD/SmartPot_Antenne.pretty/*.kicad_mod -text whitespace=trailing-space,space-before-tab,cr-at-eol
