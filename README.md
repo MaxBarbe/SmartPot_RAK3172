@@ -59,9 +59,9 @@ La mesure annoncée de **3,8 V du panneau** ne fixe pas la tension admissible du
 
 ## Pot et intégration mécanique
 
-![Pot debout avec terre, plante et sonde STEMMA](Mecanique/Presentation/Pot_V5_debout_plante_sonde.png)
+![Pot debout avec terre, plante et sonde STEMMA](Mecanique/Presentation/SmartPot_couleur.png)
 
-Vue redressée dans Shapr3D, avec terre, plante et sonde **Adafruit STEMMA #4026** issue du schéma. Les éléments ajoutés sont illustratifs ; [fichiers et limites mécaniques](Mecanique/Presentation/README.md).
+Rendu coloré des maillages du pot et du décor, avec terre, plante et sonde **Adafruit STEMMA #4026** issue du schéma. Les éléments ajoutés sont illustratifs ; [fichiers et limites mécaniques](Mecanique/Presentation/README.md).
 
 ![Pot et carte V5 dans Shapr3D](Mecanique/Assemblage_V5/Pot_V5_oblique.png)
 
