@@ -59,6 +59,10 @@ La mesure annoncée de **3,8 V du panneau** ne fixe pas la tension admissible du
 
 ## Pot et intégration mécanique
 
+![Pot debout avec terre, plante et sonde STEMMA](Mecanique/Presentation/Pot_V5_debout_plante_sonde.png)
+
+Vue redressée dans Shapr3D, avec terre, plante et sonde **Adafruit STEMMA #4026** issue du schéma. Les éléments ajoutés sont illustratifs ; [fichiers et limites mécaniques](Mecanique/Presentation/README.md).
+
 ![Pot et carte V5 dans Shapr3D](Mecanique/Assemblage_V5/Pot_V5_oblique.png)
 
 La copie native **Pot_fleur_V5_GEO010** a été créée dans Shapr3D le 6 décembre 2026 à partir du pot original, conservé. La V5 est centrée sous le pot, composants vers l’extérieur ; les anciennes cartes sont masquées. Ce placement est une proposition : fixations, hauteur du socle, dégagement des composants arrière et influence du pot sur l’antenne restent à valider.

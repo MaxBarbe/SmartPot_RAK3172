@@ -26,3 +26,7 @@ Le projet original `Pot_fleur` a été dupliqué en **Pot_fleur_V5_GEO010** dans
 ![Placement V5 sous le pot](Assemblage_V5/Pot_V5_oblique.png)
 
 Le fichier `.shapr` complet reste dans l’application : son export est bloqué par l’offre Free affichée. Les captures natives, le STEP de la carte positionnée et sa matrice de placement sont disponibles dans [Assemblage_V5](Assemblage_V5/README.md).
+
+## Présentation debout avec sonde
+
+[Vue et décor](Presentation/README.md) : caméra redressée, terre, plante et modèle d’encombrement de la sonde Adafruit STEMMA #4026 du schéma. Les fixations, le câble et la protection contre l’eau restent à concevoir.
