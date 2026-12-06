@@ -64,6 +64,14 @@ La commande externe d'EN est facultative. La datasheet TI recommande de relier E
 
 Vue du dos : [R10/R11 et routage](docs/Routage_V5_dos.png).
 
+## Calcul KiCad de la ligne RF à 50 Ω
+
+Le calcul enregistré dans l’outil « Lignes de transmission » de KiCad utilise une **ligne microstrip**, à **868 MHz**, avec FR4 **εr = 4,3**, tanδ = 0,02, cuivre **35 µm** et distance **F.Cu → plan de masse In1.Cu = 0,127 mm**. Pour **Z0 = 50 Ω**, la largeur synthétisée est **0,229278 mm**. La V5 conserve cette largeur et cet empilage provisoire.
+
+![Calcul de ligne microstrip à 50 Ω dans KiCad](docs/Calcul_RF_KiCad_50ohm.png)
+
+Capture historique du calcul, paramètres comparés au PCB V5 le 6 décembre 2026. **Le dimensionnement à 50 Ω a bien été effectué** ; il reste à faire confirmer ces matériaux et épaisseurs par le fabricant. Il décrit la portion uniforme au-dessus du plan de masse, pas l’impédance de tous les pads, composants et raccords de l’antenne. La capture indique L = 0 : ses pertes nulles ne représentent donc pas les pertes de la ligne réelle. Le port CST réglé à 50 Ω et le calcul d’impédance de la ligne sont deux éléments distincts.
+
 ## Partie RF et limites
 
 R4, J3, C6, R6 et L1 sont réalignés. Le trajet RF comporte maintenant **6 segments horizontaux / verticaux sur F.Cu**, sans via signal : **15,24 mm au lieu de 20,32 mm**, hors traversée des composants. La largeur provisoire reste 0,229278 mm. R4/R6 restent à 0 ohm ; C6/L1/J3 restent DNP et les passifs RF restent en 0603.

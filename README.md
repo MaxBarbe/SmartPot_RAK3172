@@ -31,6 +31,14 @@ Les plans restent présents sur le PCB ; cette vue les masque pour rendre les pi
 
 La ligne RF de largeur **0,229278 mm** repose sur un empilage provisoire. Son impédance et ses transitions restent à vérifier avec les données du fabricant. L’absence de violation DRC ne valide pas l’adaptation RF.
 
+## Calcul KiCad de la ligne RF à 50 Ω
+
+Le calcul enregistré dans l’outil « Lignes de transmission » de KiCad utilise une **ligne microstrip**, à **868 MHz**, avec FR4 **εr = 4,3**, tanδ = 0,02, cuivre **35 µm** et distance **F.Cu → plan de masse In1.Cu = 0,127 mm**. Pour **Z0 = 50 Ω**, la largeur synthétisée est **0,229278 mm**. La V5 conserve cette largeur et cet empilage provisoire.
+
+![Calcul de ligne microstrip à 50 Ω dans KiCad](pot_fleur_v5_provisoire/docs/Calcul_RF_KiCad_50ohm.png)
+
+Capture historique du calcul, paramètres comparés au PCB V5 le 6 décembre 2026. **Le dimensionnement à 50 Ω a bien été effectué** ; il reste à faire confirmer ces matériaux et épaisseurs par le fabricant. Il décrit la portion uniforme au-dessus du plan de masse, pas l’impédance de tous les pads, composants et raccords de l’antenne. La capture indique L = 0 : ses pertes nulles ne représentent donc pas les pertes de la ligne réelle. Le port CST réglé à 50 Ω et le calcul d’impédance de la ligne sont deux éléments distincts.
+
 ## Antenne GEO010 de la V5
 
 A1 utilise **SmartPot_RF:CST_IFA_868MHz_GEO010_V5**, correspondant à la géométrie GEO010 accordée numériquement à 868 MHz : alimentation X = 52,668427 mm, entrée de 7 mm, `tip_trim` = 3,636176 mm et extrémité ouverte de 10,415370 mm.
@@ -51,9 +59,11 @@ La mesure annoncée de **3,8 V du panneau** ne fixe pas la tension admissible du
 
 ## Pot et intégration mécanique
 
-![Pot conçu par Maxime](Mecanique/Pot_fleur/pot-fleur-vue.png)
+![Pot et carte V5 dans Shapr3D](Mecanique/Assemblage_V5/Pot_V5_oblique.png)
 
-[Pot 3MF](Mecanique/Pot_fleur/Pot_fleur.3mf) · [Pot STL](Mecanique/Pot_fleur/Pot_fleur.stl) · [Détails mécaniques](Mecanique/README.md). Le montage final de la V5 dans le pot et son influence sur l’antenne restent à vérifier.
+La copie native **Pot_fleur_V5_GEO010** a été créée dans Shapr3D le 6 décembre 2026 à partir du pot original, conservé. La V5 est centrée sous le pot, composants vers l’extérieur ; les anciennes cartes sont masquées. Ce placement est une proposition : fixations, hauteur du socle, dégagement des composants arrière et influence du pot sur l’antenne restent à valider.
+
+[Vue du dessous](Mecanique/Assemblage_V5/Pot_V5_dessous.png) · [STEP V5 positionné](Mecanique/Assemblage_V5/SmartPot_V5_position_sous_pot.step) · [Placement et limites](Mecanique/Assemblage_V5/README.md) · [Pot 3MF](Mecanique/Pot_fleur/Pot_fleur.3mf) · [Détails mécaniques](Mecanique/README.md).
 
 ## Reprendre la V5
 

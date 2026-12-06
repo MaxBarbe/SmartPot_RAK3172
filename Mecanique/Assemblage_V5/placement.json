@@ -1,0 +1,38 @@
+{
+  "status": "Proposition de placement, non validee pour fabrication",
+  "source": "pot_fleur_v5_provisoire/exports_3D/SmartPot_V5_assemblee.step",
+  "source_sha256": "489889beedac597ec4bf389873f28570f3c7bfaabecf5ffd1990fdaaf0cb4781",
+  "transform_mm": [
+    [
+      0,
+      0,
+      -1,
+      9.565766
+    ],
+    [
+      1,
+      0,
+      0,
+      -15
+    ],
+    [
+      0,
+      -1,
+      0,
+      32.881866
+    ],
+    [
+      0,
+      0,
+      0,
+      1
+    ]
+  ],
+  "reference_mount_face_x_mm": 14.770767,
+  "nominal_back_plane_gap_mm": 5.205001,
+  "notes": [
+    "Reprise du repere mecanique de la proposition historique, a controler dans le projet natif.",
+    "R10/R11 presents au dos : degagement a verifier.",
+    "Fixations, socle, etancheite et effets RF du pot non valides."
+  ]
+}
