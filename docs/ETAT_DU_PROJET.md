@@ -1,20 +1,21 @@
-# État du projet SmartPot — 29 novembre 2026
+# V5 — ce qu’il reste à valider
 
-**Dernière carte de travail : V5 KiCad - VERSION PROVISOIRE.** Les résultats CST ci-dessous concernent la V4 de référence et ne valident pas cette V5.
+État documentaire du 6 décembre 2026. La carte et l’antenne n’ont pas été modifiées pendant ce rangement. Les contrôles natifs KiCad du 2 décembre restent à zéro.
 
-| Élément | État actuel | Suite nécessaire |
+| Point | Déjà présent | À faire |
 |---|---|---|
-| KiCad | [V5 provisoire routée](../pot_fleur_v5_provisoire/README.md), quatre couches, 419 segments / 202 vias / 50 empreintes ; DRC 0 violation / 0 connexion manquante / 0 défaut de parité | Stockage externe réel, essais d’alimentation et empilage fabricant |
-| Corrections électriques V5 | EN reliée à GND ; J19.2 sur VBAT ; repère J2.4 corrigé en PA15 ; C22 reste DNP | Choisir le stockage et vérifier démarrage, tension PWR et courant en émission |
-| ERC V5 | 0 erreur et 0 avertissement après correction des NC, des noms I²C et de la bibliothèque locale BQ25570 | Règles et sévérités inchangées |
-| RF à la sortie U1.12 | Trajet réaligné de 15,24 mm, largeur 0,229278 mm et empilage provisoire | Vérifier la ligne réelle à 50 Ω et ses transitions |
-| Simulation V4 | [M2](../CST/V4_U112_868/README.md) : −8,96572 dB à 868 MHz, minimum −9,02577 dB à 868,9 MHz | Convergence M1/M2 non démontrée ; M3 sans résultat publié |
-| Rayonnement V4 M2 | Rendement rayonnement 43,69 %, total 38,14 %, gain réalisé max −2,400 dBi | Valeurs provisoires à confirmer par raffinement |
-| Étude V5 CST, distincte de la V5 KiCad | [Variante CST](../CST/V5_ADAPTATION_868/README.md) : R6 remplacée par 4,3 nH idéale, C6=3,9 pF idéale | Aucun résultat publié ; ces valeurs ne sont pas appliquées dans la V5 KiCad |
-| Mécanique | [Pot et intégration](../Mecanique/README.md), [STEP V4](../pot_fleur_v4_nouvelle_antenne/3D/SmartPot_V4_RF_provisoire.step) | Vérifier le montage et l’influence du pot sur la RF |
-| Versions antérieures | [old/](../old/README.md), sans suppression des sources et résultats | Historique uniquement |
-| Fabrication | **Non validée** | Confirmer empilage, convergence, avis enseignants, puis mesures sur prototype |
+| Schéma et PCB | V5 quatre couches, 52 empreintes, repères, DRC/ERC à zéro | Revue finale enseignants et contrôle après toute nouvelle modification |
+| Antenne | A1 GEO010, géométrie du calcul S11 −40,26 dB à 868 MHz | Démontrer la convergence du maillage ; valider sur la carte réelle avec la ligne RF, les plans et le pot |
+| Bande RF | Courbes de l’antenne isolée, résultat non convergé | Vérifier S11 ≤ −10 dB sur 868–868,6 MHz après convergence ; mesure VNA sur prototype |
+| Ligne RF | Largeur 0,229278 mm calculée pour un empilage provisoire | Confirmer l’empilage fabricant et recalculer la ligne à 50 Ω, transitions incluses |
+| Supercondensateur | Connecteur J19, limite de charge nominale 4,014 V ; C22 DNP | Confirmer référence, capacité, tension admissible avec tolérances, ESR et fuite |
+| Seuils et sortie | Bas/haut nominaux 3,521/3,821 V ; PWR ≈3,361 V | Confirmer leur adéquation au stockage et aux appels de courant réels ; les essais remplacent les seules valeurs calculées |
+| Veille RAK | VBAT_OK vers PA7 via R10/R11 0603 au dos | Programmer la veille au niveau bas, réveil sur front montant et attente au démarrage ; tester le mode firmware retenu |
+| Alimentation et autonomie | Récupérateur BQ25570 et panneau annoncé à 3,8 V | Mesures à vide/en charge du panneau, démarrage à stockage vide, alimentation pendant TX et bilan d’énergie |
+| LoRaWAN | Module et interfaces de programmation | Tester liaison, émission/réception et consommation réelle |
+| Mécanique | Pot 3MF/STL et STEP V5 avec R10/R11 | Vérifier jeux, fixation, dégagement des composants au dos et environnement RF |
+| Fabrication | Sources contrôlées et modèles disponibles | Après validation : exports Gerber/perçage, nomenclature avec DNP, contrôle du dossier fabricant |
 
-Le résultat X0 à −11,02 dB concerne un autre modèle à port lumped et cuivre PEC. Il ne remplace pas la simulation V4 avec raccord physique et excitation côté radio. Un arrêt temporel sur le critère d’énergie ne démontre pas la convergence spatiale.
+**Aucun fichier n’atteste aujourd’hui un S11 de −40 dB validé sur la V5 assemblée.** Le critère d’énergie temporel atteint dans CST ne suffit pas à démontrer la convergence spatiale.
 
-Les données ont été synchronisées depuis le commit 8875b36 ; le calcul V5 est décrit comme lancé dans cette publication, sans résultat joint. Aucun calcul CST n’a été exécuté sur ce Mac lors de la mise à jour documentaire.
+[Projet V5](../pot_fleur_v5_provisoire/README.md) · [Étude GEO010](../CST/ANTENNE_GEO010_REFERENCE/README.md) · [Archives](../old/README.md).

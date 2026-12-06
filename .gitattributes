@@ -48,3 +48,24 @@
 /CST/ANTENNE_GEO010_REFERENCE/accord868/essais/*/*.log -text -whitespace
 /CST/ANTENNE_GEO010_REFERENCE/*.zip binary
 /ANTENNE_KICAD/GEO010_868/**/*.kicad_mod -text whitespace=trailing-space,space-before-tab,cr-at-eol
+
+# Archives : conservation des octets des modeles et resultats deplaces.
+/old/CST/ANTENNE_868_3QUARTS/modeles/** binary
+/old/CST/ANTENNE_868_3QUARTS/resultats/*.txt -text -whitespace
+/old/CST/ANTENNE_868_3QUARTS/resultats/*.log -text -whitespace
+/old/CST/V4_U112_868/modeles/** binary
+/old/CST/V4_U112_868/resultats/*.txt -text -whitespace
+/old/CST/V4_U112_868/resultats/*.log -text -whitespace
+/old/CST/V4_U112_868/captures/*.svg -text -whitespace
+/old/CST/V5_ADAPTATION_868/modeles/** binary
+/old/CST/V5_ADAPTATION_868/audits/*.txt -text -whitespace
+/old/CST/V5_ADAPTATION_868/audits/*.log -text -whitespace
+/old/CST/ANTENNE_SEULE_868_M30/modeles/** binary
+/old/CST/ANTENNE_SEULE_868_M30/essais/*/*.txt -text -whitespace
+/old/CST/ANTENNE_SEULE_868_M30/essais/*/*.log -text -whitespace
+/old/CST/ANTENNE_SEULE_868_REPRISE/modeles/** binary
+/old/CST/ANTENNE_SEULE_868_REPRISE/essais/*/*.txt -text -whitespace
+/old/CST/ANTENNE_SEULE_868_REPRISE/essais/*/*.log -text -whitespace
+/old/CST/ANTENNE_SEULE_868_REPRISE/*.zip binary
+/old/CST/ANTENNE_SEULE_868_REPRISE/LIVRAISON_KICAD/SmartPot_Antenne.pretty/*.kicad_mod -text whitespace=trailing-space,space-before-tab,cr-at-eol
+/old/ANTENNE_KICAD/SmartPot_Antenne.pretty/*.kicad_mod -text whitespace=trailing-space,space-before-tab,cr-at-eol

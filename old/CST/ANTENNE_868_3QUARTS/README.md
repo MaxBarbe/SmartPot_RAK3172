@@ -42,7 +42,7 @@ Les quatre couches de cuivre, les vias et la carte sont conservés. La suppressi
 | Itérations | 104 |
 | Durée native | 16 min 03 s |
 
-Ce calcul de référence, déjà engagé avant la demande de passage au temporel, est un **point fréquentiel unique**. Les trois exports natifs, le calcul d'impédance et les journaux sont dans [`resultats/`](resultats/). Le fichier magnitude dB et la recomposition depuis les parties réelle et imaginaire donnent le même S11. Aucun minimum de résonance ni largeur de bande ne peut être annoncé à partir de ce point seul.
+Ce calcul de référence, déjà engagé avant la demande de passage au temporel, est un **point fréquentiel unique**. Les trois exports natifs, le calcul d'impédance et les journaux sont dans [`resultats/`](resultats). Le fichier magnitude dB et la recomposition depuis les parties réelle et imaginaire donnent le même S11. Aucun minimum de résonance ni largeur de bande ne peut être annoncé à partir de ce point seul.
 
 ## Essai temporel X +0,40 mm
 
@@ -64,7 +64,7 @@ Le calcul **HF Time Domain** s'est terminé avec succès le 27 octobre 2026, sur
 
 ![Courbe native CST du calcul temporel](captures/S11_TD_X_PLUS0400_CST.png)
 
-Le S11 à 868 MHz est calculé par interpolation linéaire des échantillons complexes natifs. Les exports, le journal de terminaison et l'analyse JSON sont dans [`resultats/`](resultats/). Les résultats 1D natifs sauvegardés accompagnent le modèle ; les caches et matrices de calcul régénérables ne sont pas inclus.
+Le S11 à 868 MHz est calculé par interpolation linéaire des échantillons complexes natifs. Les exports, le journal de terminaison et l'analyse JSON sont dans [`resultats/`](resultats). Les résultats 1D natifs sauvegardés accompagnent le modèle ; les caches et matrices de calcul régénérables ne sont pas inclus.
 
 Cet essai n'est pas une version optimisée. Son maillage est plus grossier que celui du point fréquentiel X0 et le temporel conserve le modèle de pertes du cuivre, alors que le calcul fréquentiel utilisait PEC. **L'écart de résultat ne peut donc pas être attribué au seul déplacement en X.** Une comparaison temporelle à paramètres identiques et une validation sur maillage plus fin restent nécessaires.
 

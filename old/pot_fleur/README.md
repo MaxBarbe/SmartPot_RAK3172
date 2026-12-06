@@ -21,4 +21,4 @@ Les rapports sans erreur ne valident pas la performance RF ou l'alimentation. Le
 
 ## Export mécanique et visualisation 3D
 
-[Carte assemblée STEP](../../Mecanique/PCB/SmartPot_assemble.step), [carte nue STEP](../../Mecanique/PCB/SmartPot_carte_nue.step), [vues 3D et références des modèles](../../Mecanique/PCB/README.md). Les modèles manquants de RAK3172, BQ25570, SHT40 et LBOOST1 ont été complétés sans modification du routage. Les modèles DNP sont exclus du STEP assemblé.
+[Carte assemblée STEP](../Mecanique/PCB/SmartPot_assemble.step), [carte nue STEP](../Mecanique/PCB/SmartPot_carte_nue.step), [vues 3D et références des modèles](../Mecanique/PCB/README.md). Les modèles manquants de RAK3172, BQ25570, SHT40 et LBOOST1 ont été complétés sans modification du routage. Les modèles DNP sont exclus du STEP assemblé.

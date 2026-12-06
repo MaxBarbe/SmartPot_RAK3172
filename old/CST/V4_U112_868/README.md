@@ -33,7 +33,7 @@ Le point **X0 −11,020993 dB à 868 MHz** est une référence V3 antérieure en
 
 Télécharger l'archive complète puis **tout extraire dans un dossier local**. Ouvrir le fichier `.cst` dans CST Studio Suite 2019 en conservant le dossier compagnon de même nom à côté. Ne pas ouvrir le projet directement dans le ZIP. Les archives contiennent la géométrie et les résultats natifs enregistrés, dont S11 et champ lointain ; les fichiers temporaires, caches, verrous et états de travail régénérables `Model.sam` sont exclus. Les sommes SHA-256 et exclusions figurent dans [le manifeste](modeles/manifest.json).
 
-Les [exports numériques](resultats/) comprennent S11 complexe, amplitude, Touchstone 50 Ω, champ lointain et journaux. Les [audits](audits/) documentent l'empilage, les connexions et le maillage. Les [macros de reproduction](reproduction/) conservent les réglages exécutés ; les chemins sont à adapter au dossier local.
+Les [exports numériques](resultats) comprennent S11 complexe, amplitude, Touchstone 50 Ω, champ lointain et journaux. Les [audits](audits) documentent l'empilage, les connexions et le maillage. Les [macros de reproduction](reproduction) conservent les réglages exécutés ; les chemins sont à adapter au dossier local.
 
 ## Carte et alimentation représentées
 

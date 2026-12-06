@@ -22,10 +22,10 @@ M2 donne −8,97 dB à 868 MHz ; la convergence n’est pas démontrée. [Résul
 
 ## Pot : conception et assemblage historique
 
-![Vue du pot](../Mecanique/Pot_fleur/pot-fleur-vue.png)
+![Vue du pot](../../Mecanique/Pot_fleur/pot-fleur-vue.png)
 
 ![Assemblage corrigé sous le pot, antérieur à la V4](../Mecanique/Assemblage/SmartPot_assemblage_corrige_dessous.png)
 
 La capture d’assemblage précède la V4. Utiliser son nouveau STEP pour actualiser le montage mécanique.
 
-[Proposition V5 CST sans résultat publié](../CST/V5_ADAPTATION_868/README.md) · [Archives des versions antérieures](../old/README.md)
+[Proposition V5 CST sans résultat publié](../CST/V5_ADAPTATION_868/README.md) · [Archives des versions antérieures](../README.md)

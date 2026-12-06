@@ -1,0 +1,9 @@
+{
+  "date": "2026-12-06",
+  "footprint": "CST_IFA_868MHz_GEO010_V5",
+  "pcb_sha256": "ef6bda1ed75df6b18e85b305d576b81ba8abf6379c9a06260e387fe8beada281",
+  "geometry_matches_GEO010": true,
+  "pcb_unchanged_since_native_DRC": true,
+  "step_source_hash_matches": true,
+  "rf_performance_validated": false
+}

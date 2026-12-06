@@ -13,6 +13,8 @@ Modèle fourni par Maxime, conçu dans Shapr3D. Les fichiers sont conservés dan
 
 Le fichier natif `.shapr` n'est pas fourni ; les formats 3MF et STL sont des maillages, pas l'historique de conception paramétrique. La géométrie est publiée comme conception mécanique du pot. L'impression, l'étanchéité, le logement de la carte et les effets du matériau sur l'antenne restent à vérifier avant fabrication.
 
-## PCB à importer dans le pot
+## V5 à importer dans le pot
 
-Le [STEP de la carte assemblée](PCB/SmartPot_assemble.step), la [carte nue](PCB/SmartPot_carte_nue.step) et les [vues 3D KiCad](PCB/README.md) sont disponibles. Importer le STEP assemblé dans le projet du pot pour vérifier les dégagements avant de préparer la visualisation de l’ensemble.
+Utiliser le [STEP assemblé V5 GEO010](../pot_fleur_v5_provisoire/exports_3D/SmartPot_V5_assemblee.step), avec [vue du dessous](../pot_fleur_v5_provisoire/exports_3D/V5_dessous.png). Vérifier le dégagement de R10/R11 au dos et les deux fixations. Ce montage final reste à réaliser et valider.
+
+Les anciens modèles de carte et assemblages sont conservés dans [old/Mecanique](../old/Mecanique/).

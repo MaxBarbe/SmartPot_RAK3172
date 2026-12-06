@@ -1,6 +1,12 @@
-# Anciennes versions SmartPot
+# Archives SmartPot — versions et études précédentes
 
-Versions antérieures à la V4, archivées le 28 octobre 2026. Elles sont conservées pour comparaison ; la carte KiCad actuelle est la [V4](../pot_fleur_v4_nouvelle_antenne/README.md). La [V5 CST](../CST/V5_ADAPTATION_868/README.md) est une proposition d’adaptation pour simulation.
+Rangement actualisé le **6 décembre 2026**. La seule carte active est la **[V5 GEO010](../pot_fleur_v5_provisoire/README.md)**. Les fichiers ci-dessous sont conservés pour historique ; leurs résultats et modèles ne valident pas la V5.
+
+- [V4 KiCad et exports](pot_fleur_v4_nouvelle_antenne/README.md).
+- [Étude CST V4](CST/V4_U112_868/README.md), [ancienne proposition d’adaptation appelée V5 CST](CST/V5_ADAPTATION_868/README.md), distincte de la V5 KiCad actuelle.
+- [Ancienne référence X0](CST/ANTENNE_868_3QUARTS/README.md), [étude antenne seule M30](CST/ANTENNE_SEULE_868_M30/README.md), [reprise antérieure GEO012](CST/ANTENNE_SEULE_868_REPRISE/README.md).
+- [Anciennes livraisons KiCad d’antenne](ANTENNE_KICAD/), [anciens modèles mécaniques](Mecanique/).
+- [Ancienne présentation et état du projet](docs/). Les sauvegardes locales de travail sont rangées dans `old/sauvegardes/` et restent exclues de Git.
 
 | Archive | Contenu |
 |---|---|

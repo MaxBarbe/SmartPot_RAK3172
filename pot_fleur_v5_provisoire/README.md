@@ -4,7 +4,7 @@ Copie de travail de la V4, créée le 29 novembre 2026. Ouvrir `pot_fleur.kicad_
 
 Routage terminé pour ces corrections : **52 empreintes**, dont R10/R11 au dos pour la surveillance du stockage, avec tous les réseaux raccordés. Les liaisons électroniques non modifiées reprennent le routage V4 ; EN et le stockage sont repris localement. La chaîne RF est ensuite réalignée et raccourcie, de 20,32 à 15,24 mm de pistes. Cette mention « routée » ne vaut pas validation RF ou autorisation de fabrication.
 
-Cette V5 KiCad est distincte du dossier `CST/V5_ADAPTATION_868` : celui-ci est une ancienne proposition de simulation L/C. Ses valeurs 4,3 nH / 3,9 pF ne sont pas appliquées ici.
+Cette V5 KiCad est distincte du dossier archivé `old/CST/V5_ADAPTATION_868` : celui-ci est une ancienne proposition de simulation L/C. Ses valeurs 4,3 nH / 3,9 pF ne sont pas appliquées ici.
 
 ## Antenne GEO010 retenue pour la V5 — 868 MHz
 
@@ -32,7 +32,7 @@ Ce STEP et les vues dessus/dessous incluent la nouvelle géométrie GEO010 et le
 
 ## Calculateur TI et stockage à confirmer
 
-[Classeur Excel officiel TI SLUC484](../references/TI_BQ25570/) ajouté sans modification. La mesure annoncée de 3,8 V du panneau ne fixe pas la tension admissible du supercondensateur. Référence et caractéristiques du stockage restent à confirmer avant validation des seuils.
+[Classeur Excel officiel TI SLUC484](../references/TI_BQ25570) ajouté sans modification. La mesure annoncée de 3,8 V du panneau ne fixe pas la tension admissible du supercondensateur. Référence et caractéristiques du stockage restent à confirmer avant validation des seuils.
 
 ## Veille par hystérésis — ajout du 2 décembre 2026
 

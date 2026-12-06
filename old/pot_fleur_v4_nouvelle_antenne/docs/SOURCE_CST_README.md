@@ -44,7 +44,7 @@ Les quatre couches de cuivre, les vias et la carte sont conservés. La suppressi
 | Itérations | 104 |
 | Durée native | 16 min 03 s |
 
-Ce calcul de référence, déjà engagé avant la demande de passage au temporel, est un **point fréquentiel unique**. Les trois exports natifs, le calcul d'impédance et les journaux sont dans [`resultats/`](../../CST/ANTENNE_868_3QUARTS/resultats/). Le fichier magnitude dB et la recomposition depuis les parties réelle et imaginaire donnent le même S11. Aucun minimum de résonance ni largeur de bande ne peut être annoncé à partir de ce point seul.
+Ce calcul de référence, déjà engagé avant la demande de passage au temporel, est un **point fréquentiel unique**. Les trois exports natifs, le calcul d'impédance et les journaux sont dans [`resultats/`](../../CST/ANTENNE_868_3QUARTS/resultats). Le fichier magnitude dB et la recomposition depuis les parties réelle et imaginaire donnent le même S11. Aucun minimum de résonance ni largeur de bande ne peut être annoncé à partir de ce point seul.
 
 ## Réglage suivant et limites
 

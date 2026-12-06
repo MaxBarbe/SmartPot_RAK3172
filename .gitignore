@@ -59,3 +59,24 @@ pot_fleur/.history/
 /CST/ANTENNE_GEO010_REFERENCE/modeles/**/Temp/
 /CST/ANTENNE_GEO010_REFERENCE/modeles/**/Result/Cache/
 /CST/ANTENNE_GEO010_REFERENCE/modeles/*.bak*/
+
+# Archives : mêmes exclusions de fichiers locaux et caches
+/old/sauvegardes/
+/old/CST/ANTENNE_868_3QUARTS/**/ModelCache/
+/old/CST/ANTENNE_868_3QUARTS/**/Temp/
+/old/CST/ANTENNE_868_3QUARTS/**/*.mo~
+/old/CST/ANTENNE_SEULE_868_M30/**/__pycache__/
+/old/CST/ANTENNE_SEULE_868_M30/essais/*/*/
+/old/CST/ANTENNE_SEULE_868_M30/essais/*/*.cst
+/old/CST/ANTENNE_SEULE_868_M30/modeles/**/ModelCache/
+/old/CST/ANTENNE_SEULE_868_M30/modeles/**/Temp/
+/old/CST/ANTENNE_SEULE_868_M30/modeles/**/Result/Cache/
+/old/CST/ANTENNE_SEULE_868_M30/modeles/Antenne_seule_868_reference/Result/
+/old/CST/ANTENNE_SEULE_868_M30/modeles/*.bak*/
+/old/CST/ANTENNE_SEULE_868_REPRISE/**/__pycache__/
+/old/CST/ANTENNE_SEULE_868_REPRISE/essais/*/*/
+/old/CST/ANTENNE_SEULE_868_REPRISE/essais/*/*.cst
+/old/CST/ANTENNE_SEULE_868_REPRISE/modeles/**/ModelCache/
+/old/CST/ANTENNE_SEULE_868_REPRISE/modeles/**/Temp/
+/old/CST/ANTENNE_SEULE_868_REPRISE/modeles/**/Result/Cache/
+/old/CST/ANTENNE_SEULE_868_REPRISE/modeles/*.bak*/
