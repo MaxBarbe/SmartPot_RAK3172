@@ -98,3 +98,13 @@ La nouvelle liaison VBAT et la connexion de masse modifient localement le cuivre
 - [Netlist exportée](docs/netlist_V5.xml).
 
 Références techniques : [datasheet TI BQ25570](https://www.ti.com/lit/ds/symlink/bq25570.pdf), fonctions des broches et section 8.1.3 sur le stockage ; [brochage RAK3172](https://docs.rakwireless.com/product-categories/wisduo/rak3172-module/datasheet/).
+
+### Sérigraphie — remarques de Dorian Diana du 9 décembre 2026
+
+Correction du 10 décembre : ajout de `SmartPot V5` et de `Maxime Barbe` sur les deux faces et des noms/numéros des broches au dos, près des connecteurs : UART2 (RX2/TX2), I2C (SDA/SCL), alimentation, GPIO, panneau et stockage VBAT. Les noms RX2/TX2 correspondent aux signaux du RAK, sans inversion. Les références des composants sont conservées et déplacées lorsque nécessaire pour dégager les inscriptions.
+
+Contrôle KiCad : 0 violation DRC, 0 connexion manquante, 0 écart de parité schéma/PCB. Les pistes, vias, positions des empreintes et réseaux des pads sont identiques avant/après cette correction. Ce contrôle porte sur la sérigraphie et ne remplace pas les validations RF et matérielles restantes.
+
+- [Vue du dos avec les inscriptions](docs/Serigraphie_V5_dos.png)
+- [Sérigraphie vectorielle du dos](docs/Serigraphie_V5_dos.svg)
+- [Rapport DRC](docs/DRC_V5_serigraphie_2026-12-10.json)
