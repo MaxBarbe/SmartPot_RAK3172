@@ -10027,6 +10027,28 @@
 			)
 		)
 	)
+	(gr_text "RESET"
+		(at 56.5 95.3 0)
+		(layer "F.SilkS")
+		(uuid "b73ebc52-9823-4fc7-937c-dfdda0c20542")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(gr_text "BOOT"
+		(at 65 98.865 0)
+		(layer "F.SilkS")
+		(uuid "70d6ea92-a32e-41ba-b14f-57b9df16f714")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
 	(gr_text "FR4 0.8 mm"
 		(at 71 64.7 0)
 		(layer "F.SilkS")

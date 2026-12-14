@@ -13,6 +13,7 @@ Cette V5 KiCad est distincte du dossier archivé `old/CST/V5_ADAPTATION_868` : c
 - Stockage externe : **CDA LIC0813Q3R8106**, **10 F / 3.8 V / 11 mWh**, plage **2.5-3.8 V**, corps D8 x 13 mm. Le LIC reste deporte sur J19 ; son pas radial 3.5 mm n'est pas le pas 2.54 mm de J19.
 - **Incompatibilite electrique restante** : limite de charge actuelle 4.014 V > 3.8 V ; protection UV interne d'environ 1.95 V < 2.5 V. Ne pas utiliser ce LIC avec ces reglages sans correction de la charge et de la protection basse. Les resistances de seuil n'ont pas ete modifiees dans cette revision.
 - Cartouches des quatre feuilles : titre, V5, 2026-12-14, Maxime Barbe ; cartouche PCB egalement complete.
+- Boutons identifies en serigraphie sur la face composants : **RESET (SW2)** et **BOOT (SW1)**.
 - Serigraphie : `FR4 0.8 mm`, GND/VCC+ sur J19 ; `VCC+` designe VBAT_STORAGE, pas PWR. Polarites et reference J10 descendues sous les pastilles.
 - ERC : 0 violation ; DRC : 0 violation, 0 connexion manquante, 0 ecart schema/PCB. Ces controles ne valident pas la compatibilite de charge du LIC.
 
