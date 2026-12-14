@@ -1798,16 +1798,7 @@
 		)
 		(uuid "4d08a4e9-f478-4371-a3e1-33ed440f61c2")
 	)
-	(text "Stockage externe sur J19 : VBAT / GND\nCapacite equivalente >= 100 uF ; tension admissible a verifier"
-		(exclude_from_sim no)
-		(at 96.52 94.996 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "d52a8a15-d895-481e-b35c-f3983598eded")
-	)
+	(text "CDA LIC0813Q3R8106 : 10 F / 3.8 V / 11 mWh\nStockage externe J19 : 1 = GND ; 2 = VCC+ (VBAT)\nPlage LIC : 2.5 a 3.8 V ; corps D8 x 13 mm.\nESR AC 600 mOhm ; DC 900 mOhm ; fuite 1 uA (72 h)." (at 30.48 107.95 0)(effects(font(size 1.27 1.27))(justify left top))(uuid "6dcb61d8-db62-4153-bdcd-a0e04cb04e19"))
 	(text "EN relie a GND : circuit actif"
 		(exclude_from_sim no)
 		(at 120.904 72.644 0)
@@ -6725,7 +6716,7 @@
 				)
 			)
 		)
-		(property "Value" "P-MFC"
+		(property "Value" "AK50X50"
 			(at 33.02 69.85 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7158,6 +7149,9 @@
 	)
 
 
-(global_label "VBAT_OK_RAW" (shape input)(at 148.59 81.28 180)(effects(font(size 1.27 1.27))(justify right))(uuid "f9daa4f7-1524-48cc-8055-3b2fe60cdc08"))
-(text "HYSTERESIS DU STOCKAGE - BQ25570 (valeurs nominales)\nROK1=4.12M ; ROK2=7.87M ; ROK3=1.02M\nVbas=1.21*(1+ROK2/ROK1)=3.521 V\nVhaut=1.21*(1+(ROK2+ROK3)/ROK1)=3.821 V\nEcart=0.300 V ; entre les seuils, etat conserve.\nVBAT_OK_RAW vers R10/R11 puis PA7 du RAK.\nCe signal ne coupe pas VOUT : veille/reveil par logiciel.\nSeuils sur VSTOR/VBAT, pas sur le GPIO.\nROV1=5.62M / ROV2=6.81M : limite stockage 4.014 V ; ROUT1/2 : sortie 3.361 V.\nStockage a choisir et essais de charge/emission indispensables.\nPanneau annonce 3.8 V : ne definit pas la tension max du stockage.\nReference / tension admissible supercondensateur A CONFIRMER." (at 30.48 142.24 0)(effects(font(size 1.27 1.27))(justify left top))(uuid "d71d65e0-bf72-4644-8815-33fcb374bcf9"))
+
+(text "REGLAGES BQ25570 - V5 PROVISOIRE\nROK1=4.12M ; ROK2=7.87M ; ROK3=1.02M\nSeuils nominaux : 3.521 / 3.821 V ; VBAT_OK non raccorde.\nROV1=5.62M / ROV2=6.81M : limite charge 4.014 V.\nATTENTION : limite > 3.8 V admissibles pour le LIC.\nAdapter la charge et la protection basse 2.5 V avant usage.\nROUT1=4.64M / ROUT2=8.25M : sortie nominale 3.361 V.\nEnergie fabricant : 11 mWh sur la plage utile 3.8-2.5 V.\nVBAT_UV interne BQ ~1.95 V : protection LIC insuffisante." (at 30.48 142.24 0)(effects(font(size 1.27 1.27))(justify left top))(uuid "cb501ec4-01fb-479d-b7bd-f58a0d8ec356"))
+
+(title_block(title "SmartPot - Alimentation et stockage")(date "2026-12-14")(rev "V5")(company "Maxime Barbe - Universite Cote d Azur")(comment 1 "SmartPot - Master M2 - version provisoire"))
+(no_connect(at 148.59 81.28)(uuid "86f297bb-dcbd-4703-ad03-a52b9cc3601c"))
 )

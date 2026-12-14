@@ -2,9 +2,21 @@
 
 Copie de travail de la V4, créée le 29 novembre 2026. Ouvrir `pot_fleur.kicad_pro`, puis le schéma ou le PCB. La V4 source est conservée.
 
-Routage terminé pour ces corrections : **52 empreintes**, dont R10/R11 au dos pour la surveillance du stockage, avec tous les réseaux raccordés. Les liaisons électroniques non modifiées reprennent le routage V4 ; EN et le stockage sont repris localement. La chaîne RF est ensuite réalignée et raccourcie, de 20,32 à 15,24 mm de pistes. Cette mention « routée » ne vaut pas validation RF ou autorisation de fabrication.
+Routage terminé pour ces corrections : **50 empreintes** apres retrait du pont R10/R11 le 14 decembre 2026, avec tous les réseaux raccordés. Les liaisons électroniques non modifiées reprennent le routage V4 ; EN et le stockage sont repris localement. La chaîne RF est ensuite réalignée et raccourcie, de 20,32 à 15,24 mm de pistes. Cette mention « routée » ne vaut pas validation RF ou autorisation de fabrication.
 
 Cette V5 KiCad est distincte du dossier archivé `old/CST/V5_ADAPTATION_868` : celui-ci est une ancienne proposition de simulation L/C. Ses valeurs 4,3 nH / 3,9 pF ne sont pas appliquées ici.
+
+## Etat actuel - revision du 14 decembre 2026
+
+- Pont R10/R11 et liaison PA7/VBAT_OK supprimes ; deux broches marquees NC. Aucun raccord direct n'est ajoute. Les paragraphes dates du 2 decembre ci-dessous decrivent l'historique et ne s'appliquent plus a cette liaison.
+- Panneau indique : **AK50X50**, sur J10. Caracteristiques electriques du panneau a confirmer par sa fiche fabricant.
+- Stockage externe : **CDA LIC0813Q3R8106**, **10 F / 3.8 V / 11 mWh**, plage **2.5-3.8 V**, corps D8 x 13 mm. Le LIC reste deporte sur J19 ; son pas radial 3.5 mm n'est pas le pas 2.54 mm de J19.
+- **Incompatibilite electrique restante** : limite de charge actuelle 4.014 V > 3.8 V ; protection UV interne d'environ 1.95 V < 2.5 V. Ne pas utiliser ce LIC avec ces reglages sans correction de la charge et de la protection basse. Les resistances de seuil n'ont pas ete modifiees dans cette revision.
+- Cartouches des quatre feuilles : titre, V5, 2026-12-14, Maxime Barbe ; cartouche PCB egalement complete.
+- Serigraphie : `FR4 0.8 mm`, GND/VCC+ sur J19 ; `VCC+` designe VBAT_STORAGE, pas PWR. Polarites et reference J10 descendues sous les pastilles.
+- ERC : 0 violation ; DRC : 0 violation, 0 connexion manquante, 0 ecart schema/PCB. Ces controles ne valident pas la compatibilite de charge du LIC.
+
+[Etat de l'hysteresis et stockage](docs/Hysteresis_V5.md) · [Fiche CDA](https://en.cda-cap.com/wp-content/uploads/2025/08/EN_Bus_Elx_DS_4018_LIC_Series.pdf).
 
 ## Antenne GEO010 retenue pour la V5 — 868 MHz
 
@@ -28,13 +40,13 @@ Contrôles natifs KiCad 10.0.6 réalisés après intégration GEO010 : **ERC/DRC
 
 ![V5 assemblée avec GEO010](exports_3D/V5_dessus.png)
 
-Ce STEP et les vues dessus/dessous incluent la nouvelle géométrie GEO010 et les résistances R10/R11 au dos.
+Les exports de carte sont actualises apres retrait de R10/R11 ; les anciens assemblages mecaniques peuvent encore contenir la revision precedente.
 
 ## Calculateur TI et stockage à confirmer
 
 [Classeur Excel officiel TI SLUC484](../references/TI_BQ25570) ajouté sans modification. La mesure annoncée de 3,8 V du panneau ne fixe pas la tension admissible du supercondensateur. Référence et caractéristiques du stockage restent à confirmer avant validation des seuils.
 
-## Veille par hystérésis — ajout du 2 décembre 2026
+## Historique : veille par hysteresis du 2 decembre 2026 (liaison retiree)
 
 VBAT_OK pilote maintenant l’entrée PA7 via R10=120 kΩ et R11=470 kΩ, en 0603 au dos. Seuils nominaux conservés : **3,521 / 3,821 V**. Le pont de charge ROV1/ROV2 passe à 5,62 / 6,81 MΩ (limite 4,014 V). **Le programme de veille/réveil reste à implémenter et tester.**
 

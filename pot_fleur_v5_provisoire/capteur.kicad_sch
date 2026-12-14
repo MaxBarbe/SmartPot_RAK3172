@@ -2022,4 +2022,6 @@
 			)
 		)
 	)
+
+(title_block(title "SmartPot - Capteurs I2C")(date "2026-12-14")(rev "V5")(company "Maxime Barbe - Universite Cote d Azur")(comment 1 "SmartPot - Master M2 - version provisoire"))
 )

@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-14",
+  "version": "V5",
+  "footprints": 50,
+  "removed": [
+    "R10",
+    "R11",
+    "VBAT_OK_RAW",
+    "BAT_OK_WAKE"
+  ],
+  "unused_pins": [
+    "U1.13 PA7",
+    "U3.13 VBAT_OK"
+  ],
+  "solar_panel": "AK50X50",
+  "external_storage": {
+    "manufacturer": "CDA",
+    "mpn": "LIC0813Q3R8106",
+    "farads": 10,
+    "voltage_range_V": [
+      2.5,
+      3.8
+    ],
+    "energy_mWh": 11,
+    "connector": "J19",
+    "pin1": "GND",
+    "pin2": "VCC+ / VBAT_STORAGE",
+    "datasheet": "https://en.cda-cap.com/wp-content/uploads/2025/08/EN_Bus_Elx_DS_4018_LIC_Series.pdf"
+  },
+  "antenna_footprint_unchanged": true,
+  "remaining_incompatibilities": [
+    "Existing charge limit 4.014V exceeds LIC 3.8V",
+    "Internal UV about 1.95V does not protect LIC 2.5V lower limit"
+  ],
+  "resistor_thresholds_changed": false,
+  "checks": {
+    "erc": 0,
+    "drc": 0,
+    "unconnected": 0,
+    "schematic_parity": 0
+  }
+}
