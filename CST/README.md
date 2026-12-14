@@ -1,6 +1,6 @@
 # Simulation active — antenne V5 GEO010
 
-La référence active est [GEO010 accordée à 868 MHz](ANTENNE_GEO010_REFERENCE/README.md), intégrée à A1 de la [V5 KiCad](../pot_fleur_v5_provisoire/README.md).
+La référence active est [GEO010 accordée à 868 MHz](ANTENNE_GEO010_REFERENCE/README.md), intégrée à A1 de la [V5 KiCad](../pot_fleur_v5_definitif/README.md).
 
 Le calcul de travail annonce S11 = −40,26 dB à 868 MHz sur 30 240 cellules. La convergence spatiale n’est pas démontrée ; les contrôles donnent −3,49 et −13,60 dB. La V5 assemblée n’a pas été simulée.
 

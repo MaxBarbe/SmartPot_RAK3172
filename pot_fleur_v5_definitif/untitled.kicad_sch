@@ -5546,6 +5546,6 @@
 
 (text "V5 : pont R10/R11 supprime.\nPA7 et VBAT_OK non raccordes.\nAucune veille/reprise commandee par le stockage." (at 30.48 142.24 0)(effects(font(size 1.27 1.27))(justify left top))(uuid "98f372c8-7cc0-4bac-8a51-50b81f7df2f4"))
 
-(title_block(title "SmartPot - RAK3172 et radio")(date "2026-12-14")(rev "V5")(company "Maxime Barbe - Universite Cote d Azur")(comment 1 "SmartPot - Master M2 - version provisoire"))
+(title_block(title "SmartPot - RAK3172 et radio")(date "2026-12-14")(rev "V5 definitif")(company "Maxime Barbe - Universite Cote d Azur")(comment 1 "SmartPot - Master M2 - V5 definitif (validations en cours)"))
 (no_connect(at 157.48 78.74)(uuid "ff4a9adc-a313-4206-9bf9-23e6345a3e19"))
 )

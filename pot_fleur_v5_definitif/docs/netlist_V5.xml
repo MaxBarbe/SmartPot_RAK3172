@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <export version="E">
   <design>
-    <source>/Users/maxime/Documents/Master_M2/Projet/EDU_RAK_2026/pot_fleur_v5_provisoire/pot_fleur.kicad_sch</source>
-    <date>2026-12-14T09:49:57</date>
+    <source>/Users/maxime/Documents/Master_M2/Projet/EDU_RAK_2026/pot_fleur_v5_definitif/pot_fleur.kicad_sch</source>
+    <date>2026-12-14T10:10:53</date>
     <tool>Eeschema 10.0.6</tool>
     <sheet number="1" name="/" tstamps="/">
       <title_block>
         <title>SmartPot - Vue generale</title>
         <company>Maxime Barbe - Universite Cote d Azur</company>
-        <rev>V5</rev>
+        <rev>V5 definitif</rev>
         <date>2026-12-14</date>
         <source>pot_fleur.kicad_sch</source>
-        <comment number="1" value="SmartPot - Master M2 - version provisoire"/>
+        <comment number="1" value="SmartPot - Master M2 - V5 definitif (validations en cours)"/>
         <comment number="2" value=""/>
         <comment number="3" value=""/>
         <comment number="4" value=""/>
@@ -26,10 +26,10 @@
       <title_block>
         <title>SmartPot - RAK3172 et radio</title>
         <company>Maxime Barbe - Universite Cote d Azur</company>
-        <rev>V5</rev>
+        <rev>V5 definitif</rev>
         <date>2026-12-14</date>
         <source>untitled.kicad_sch</source>
-        <comment number="1" value="SmartPot - Master M2 - version provisoire"/>
+        <comment number="1" value="SmartPot - Master M2 - V5 definitif (validations en cours)"/>
         <comment number="2" value=""/>
         <comment number="3" value=""/>
         <comment number="4" value=""/>
@@ -44,10 +44,10 @@
       <title_block>
         <title>SmartPot - Capteurs I2C</title>
         <company>Maxime Barbe - Universite Cote d Azur</company>
-        <rev>V5</rev>
+        <rev>V5 definitif</rev>
         <date>2026-12-14</date>
         <source>capteur.kicad_sch</source>
-        <comment number="1" value="SmartPot - Master M2 - version provisoire"/>
+        <comment number="1" value="SmartPot - Master M2 - V5 definitif (validations en cours)"/>
         <comment number="2" value=""/>
         <comment number="3" value=""/>
         <comment number="4" value=""/>
@@ -62,10 +62,10 @@
       <title_block>
         <title>SmartPot - Alimentation et stockage</title>
         <company>Maxime Barbe - Universite Cote d Azur</company>
-        <rev>V5</rev>
+        <rev>V5 definitif</rev>
         <date>2026-12-14</date>
         <source>BQ25570.kicad_sch</source>
-        <comment number="1" value="SmartPot - Master M2 - version provisoire"/>
+        <comment number="1" value="SmartPot - Master M2 - V5 definitif (validations en cours)"/>
         <comment number="2" value=""/>
         <comment number="3" value=""/>
         <comment number="4" value=""/>

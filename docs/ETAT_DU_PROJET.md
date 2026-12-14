@@ -1,21 +1,18 @@
-# V5 — ce qu’il reste à valider
+# V5 definitif - validations restantes
 
-État documentaire du 6 décembre 2026. La carte et l’antenne n’ont pas été modifiées pendant ce rangement. Les contrôles natifs KiCad du 2 décembre restent à zéro.
+Etat du 14 decembre 2026. La version active a ete renommee ; le mot definitif ne vaut pas validation pour fabrication.
 
-| Point | Déjà présent | À faire |
+| Point | Etat actuel | Travail restant |
 |---|---|---|
-| Schéma et PCB | V5 quatre couches, 52 empreintes, repères, DRC/ERC à zéro | Revue finale enseignants et contrôle après toute nouvelle modification |
-| Antenne | A1 GEO010, géométrie du calcul S11 −40,26 dB à 868 MHz | Démontrer la convergence du maillage ; valider sur la carte réelle avec la ligne RF, les plans et le pot |
-| Bande RF | Courbes de l’antenne isolée, résultat non convergé | Vérifier S11 ≤ −10 dB sur 868–868,6 MHz après convergence ; mesure VNA sur prototype |
-| Ligne RF | Largeur 0,229278 mm calculée pour un empilage provisoire | Confirmer l’empilage fabricant et recalculer la ligne à 50 Ω, transitions incluses |
-| Supercondensateur | Connecteur J19, limite de charge nominale 4,014 V ; C22 DNP | Confirmer référence, capacité, tension admissible avec tolérances, ESR et fuite |
-| Seuils et sortie | Bas/haut nominaux 3,521/3,821 V ; PWR ≈3,361 V | Confirmer leur adéquation au stockage et aux appels de courant réels ; les essais remplacent les seules valeurs calculées |
-| Veille RAK | VBAT_OK vers PA7 via R10/R11 0603 au dos | Programmer la veille au niveau bas, réveil sur front montant et attente au démarrage ; tester le mode firmware retenu |
-| Alimentation et autonomie | Récupérateur BQ25570 et panneau annoncé à 3,8 V | Mesures à vide/en charge du panneau, démarrage à stockage vide, alimentation pendant TX et bilan d’énergie |
-| LoRaWAN | Module et interfaces de programmation | Tester liaison, émission/réception et consommation réelle |
-| Mécanique | Pot 3MF/STL et STEP V5 avec R10/R11 | Vérifier jeux, fixation, dégagement des composants au dos et environnement RF |
-| Fabrication | Sources contrôlées et modèles disponibles | Après validation : exports Gerber/perçage, nomenclature avec DNP, contrôle du dossier fabricant |
+| KiCad | 4 couches, 50 empreintes, cartouches et serigraphie completes ; ERC/DRC/parite a zero | Revue finale enseignants |
+| Charge LIC | CDA LIC0813Q3R8106, 10 F, plage 2.5-3.8 V | **Corriger la limite actuelle 4.014 V et prendre en compte les tolerances** |
+| Decharge LIC | UV interne BQ environ 1.95 V ; VBAT_OK et PA7 deconnectes | **Garantir l'arret de decharge avant 2.5 V** |
+| Veille RAK | Pont R10/R11 supprime ; VOUT_EN sur VSTOR | Definir et tester la strategie de veille et la protection basse |
+| Panneau | AK50X50, branche sur J10 | Fiche electrique, mesures en charge et bilan d'energie |
+| RF | IFA GEO010 ; calcul isole -40.26 dB non converge | Convergence, bande 868-868.6 MHz a -10 dB, carte complete et mesure VNA |
+| Ligne 50 Ohm | Largeur 0.229278 mm sur empilage provisoire | Confirmation fabricant et transitions |
+| LoRaWAN | Module et interfaces presentes | Firmware et essais de communication/consommation |
+| Mecanique | Exports carte actualises, pot historique | Fixations, cables, eau, jeux et influence RF |
+| Fabrication | Sources disponibles | Apres corrections/validation : Gerber, percages, BOM et revue fabricant |
 
-**Aucun fichier n’atteste aujourd’hui un S11 de −40 dB validé sur la V5 assemblée.** Le critère d’énergie temporel atteint dans CST ne suffit pas à démontrer la convergence spatiale.
-
-[Projet V5](../pot_fleur_v5_provisoire/README.md) · [Étude GEO010](../CST/ANTENNE_GEO010_REFERENCE/README.md) · [Archives](../old/README.md).
+[Projet actif](../pot_fleur_v5_definitif/README.md) · [Etude antenne](../CST/ANTENNE_GEO010_REFERENCE/README.md).

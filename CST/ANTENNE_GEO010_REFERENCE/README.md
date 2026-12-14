@@ -57,4 +57,4 @@ Export direct CST : marqueur à 0,868 GHz / −40,26316 dB, sur 30 240 cellules.
 
 [Image géométrique native complète](captures/CST_antenne_geometrie_original.png) · [Recadrage sans modification des pixels](captures/recadrage.json).
 
-Cette géométrie est intégrée comme choix A1 dans la [V5 KiCad](../../pot_fleur_v5_provisoire/README.md). Le choix est fixé ; la validation RF de la carte reste à faire.
+Cette géométrie est intégrée comme choix A1 dans la [V5 KiCad](../../pot_fleur_v5_definitif/README.md). Le choix est fixé ; la validation RF de la carte reste à faire.

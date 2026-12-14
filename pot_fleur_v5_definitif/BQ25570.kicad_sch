@@ -7132,7 +7132,7 @@
 		(effects (font (size 1.27 1.27)) (justify left bottom))
 		(uuid "aebc47c9-6ff9-46e6-a43b-ad70c61b7664")
 	)
-	(text "V5 PROVISOIRE - EN a GND ; stockage J19 sur VBAT ; C22 reste DNP"
+	(text "V5 definitif - VALIDATIONS EN COURS - EN a GND ; stockage J19 sur VBAT ; C22 reste DNP"
 		(at 90 130 0)
 		(effects (font (size 1.27 1.27)) (justify left))
 		(uuid "a035f3f8-aebf-4646-a122-f8de453f1aa5")
@@ -7150,8 +7150,8 @@
 
 
 
-(text "REGLAGES BQ25570 - V5 PROVISOIRE\nROK1=4.12M ; ROK2=7.87M ; ROK3=1.02M\nSeuils nominaux : 3.521 / 3.821 V ; VBAT_OK non raccorde.\nROV1=5.62M / ROV2=6.81M : limite charge 4.014 V.\nATTENTION : limite > 3.8 V admissibles pour le LIC.\nAdapter la charge et la protection basse 2.5 V avant usage.\nROUT1=4.64M / ROUT2=8.25M : sortie nominale 3.361 V.\nEnergie fabricant : 11 mWh sur la plage utile 3.8-2.5 V.\nVBAT_UV interne BQ ~1.95 V : protection LIC insuffisante." (at 30.48 142.24 0)(effects(font(size 1.27 1.27))(justify left top))(uuid "cb501ec4-01fb-479d-b7bd-f58a0d8ec356"))
+(text "REGLAGES BQ25570 - V5 definitif - VALIDATIONS EN COURS\nROK1=4.12M ; ROK2=7.87M ; ROK3=1.02M\nSeuils nominaux : 3.521 / 3.821 V ; VBAT_OK non raccorde.\nROV1=5.62M / ROV2=6.81M : limite charge 4.014 V.\nATTENTION : limite > 3.8 V admissibles pour le LIC.\nAdapter la charge et la protection basse 2.5 V avant usage.\nROUT1=4.64M / ROUT2=8.25M : sortie nominale 3.361 V.\nEnergie fabricant : 11 mWh sur la plage utile 3.8-2.5 V.\nVBAT_UV interne BQ ~1.95 V : protection LIC insuffisante." (at 30.48 142.24 0)(effects(font(size 1.27 1.27))(justify left top))(uuid "cb501ec4-01fb-479d-b7bd-f58a0d8ec356"))
 
-(title_block(title "SmartPot - Alimentation et stockage")(date "2026-12-14")(rev "V5")(company "Maxime Barbe - Universite Cote d Azur")(comment 1 "SmartPot - Master M2 - version provisoire"))
+(title_block(title "SmartPot - Alimentation et stockage")(date "2026-12-14")(rev "V5 definitif")(company "Maxime Barbe - Universite Cote d Azur")(comment 1 "SmartPot - Master M2 - V5 definitif (validations en cours)"))
 (no_connect(at 148.59 81.28)(uuid "86f297bb-dcbd-4703-ad03-a52b9cc3601c"))
 )
