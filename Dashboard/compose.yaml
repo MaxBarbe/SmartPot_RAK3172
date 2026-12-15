@@ -1,0 +1,43 @@
+name: smartpot-dashboard
+services:
+  influxdb:
+    image: influxdb:2.7
+    ports: ["127.0.0.1:8086:8086"]
+    environment:
+      DOCKER_INFLUXDB_INIT_MODE: setup
+      DOCKER_INFLUXDB_INIT_USERNAME: maxime
+      DOCKER_INFLUXDB_INIT_PASSWORD: ${INFLUX_PASSWORD}
+      DOCKER_INFLUXDB_INIT_ORG: smartpot
+      DOCKER_INFLUXDB_INIT_BUCKET: smartpot
+      DOCKER_INFLUXDB_INIT_RETENTION: 365d
+      DOCKER_INFLUXDB_INIT_ADMIN_TOKEN: ${INFLUX_TOKEN}
+    volumes: ["influx-data:/var/lib/influxdb2", "influx-config:/etc/influxdb2"]
+    restart: unless-stopped
+  node-red:
+    image: nodered/node-red:4.1.18-22
+    ports: ["127.0.0.1:1880:1880"]
+    environment:
+      INFLUX_TOKEN: ${INFLUX_TOKEN}
+      NODE_RED_CREDENTIAL_SECRET: ${NODE_RED_CREDENTIAL_SECRET}
+    volumes: ["./runtime/node-red:/data"]
+    depends_on: [influxdb]
+    restart: unless-stopped
+  grafana:
+    image: grafana/grafana:12.3
+    ports: ["127.0.0.1:3000:3000"]
+    environment:
+      GF_SECURITY_ADMIN_USER: maxime
+      GF_SECURITY_ADMIN_PASSWORD: ${GRAFANA_PASSWORD}
+      GF_USERS_ALLOW_SIGN_UP: "false"
+      INFLUX_TOKEN: ${INFLUX_TOKEN}
+      GF_DASHBOARDS_DEFAULT_HOME_DASHBOARD_PATH: /var/lib/grafana/dashboards/smartpot.json
+    volumes:
+      - grafana-data:/var/lib/grafana
+      - ./grafana/provisioning:/etc/grafana/provisioning:ro
+      - ./grafana/dashboards:/var/lib/grafana/dashboards:ro
+    depends_on: [influxdb]
+    restart: unless-stopped
+volumes:
+  influx-data:
+  influx-config:
+  grafana-data:

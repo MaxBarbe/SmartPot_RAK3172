@@ -1,6 +1,6 @@
 # V5 definitif - validations restantes
 
-Etat du 14 decembre 2026. La version active a ete renommee ; le mot definitif ne vaut pas validation pour fabrication.
+État du 15 décembre 2026. La version active a ete renommee ; le mot definitif ne vaut pas validation pour fabrication.
 
 | Point | Etat actuel | Travail restant |
 |---|---|---|
@@ -11,8 +11,11 @@ Etat du 14 decembre 2026. La version active a ete renommee ; le mot definitif ne
 | Panneau | AK50X50, branche sur J10 | Fiche electrique, mesures en charge et bilan d'energie |
 | RF | IFA GEO010 ; calcul isole -40.26 dB non converge | Convergence, bande 868-868.6 MHz a -10 dB, carte complete et mesure VNA |
 | Ligne 50 Ohm | Largeur 0.229278 mm sur empilage provisoire | Confirmation fabricant et transitions |
-| LoRaWAN | Module et interfaces presentes | Firmware et essais de communication/consommation |
+| LoRaWAN | Commandes AT, envoi AS7341 toutes les 60 s et décodage TTN validés sur le montage de test RAK3172-E | Essais sur carte V5 et consommation |
+| Dashboard | Node-RED, InfluxDB, Grafana installés ; Grafana → InfluxDB vérifié | Connexion MQTT 8883 en expiration : tester un autre réseau et valider une mesure réelle de bout en bout |
 | Mecanique | Exports carte actualises, pot historique | Fixations, cables, eau, jeux et influence RF |
 | Fabrication | Sources disponibles | Apres corrections/validation : Gerber, percages, BOM et revue fabricant |
 
 [Projet actif](../pot_fleur_v5_definitif/README.md) · [Etude antenne](../CST/ANTENNE_GEO010_REFERENCE/README.md).
+
+[Code du test capteur](../Firmware/AS7341_TTN_Test/README.md) · [Installation du dashboard](../Dashboard/README.md).

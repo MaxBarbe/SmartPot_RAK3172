@@ -1,6 +1,6 @@
 # SmartPot V5 definitif — pot de fleur connecté LoRaWAN 868 MHz
 
-Projet de **Maxime [MaxBarbe](https://github.com/MaxBarbe)** — Master M2. Présentation actualisée le **14 décembre 2026**. La version active est nommee **V5 definitif**. Cette designation ne constitue pas une validation electrique ou RF : les points bloquants ci-dessous restent a corriger.
+Projet de **Maxime [MaxBarbe](https://github.com/MaxBarbe)** — Master M2. Présentation actualisée le **15 décembre 2026**. La version active est nommee **V5 definitif**. Cette designation ne constitue pas une validation electrique ou RF : les points bloquants ci-dessous restent a corriger.
 
 [Ouvrir le projet KiCad V5](pot_fleur_v5_definitif/pot_fleur.kicad_pro) · [PCB](pot_fleur_v5_definitif/pot_fleur.kicad_pcb) · [Schéma PDF](pot_fleur_v5_definitif/docs/Schema_V5_definitif.pdf) · [Détails V5](pot_fleur_v5_definitif/README.md) · [Travail restant](docs/ETAT_DU_PROJET.md)
 
@@ -74,6 +74,48 @@ Rendu coloré des maillages du pot et du décor, avec terre, plante et sonde **A
 La copie native **Pot_fleur_V5_GEO010** a été créée dans Shapr3D le 14 décembre 2026 à partir du pot original, conservé. La V5 est centrée sous le pot, composants vers l’extérieur ; les anciennes cartes sont masquées. Ce placement est une proposition : fixations, hauteur du socle, dégagement des composants arrière et influence du pot sur l’antenne restent à valider.
 
 [Vue du dessous](Mecanique/Assemblage_V5/Pot_V5_dessous.png) · [STEP V5 positionné](Mecanique/Assemblage_V5/SmartPot_V5_position_sous_pot.step) · [Placement et limites](Mecanique/Assemblage_V5/README.md) · [Pot 3MF](Mecanique/Pot_fleur/Pot_fleur.3mf) · [Détails mécaniques](Mecanique/README.md).
+
+## Communication LoRaWAN et mesures — 15 décembre 2026
+
+La chaîne **capteur AS7341 → RAK3172-E → LoRaWAN EU868 → TTN** fonctionne sur le montage de test. Les premiers messages ont été envoyés par commandes AT, puis par un sketch Arduino RUI3. Le capteur est lu en I²C ; une mesure Clear brute est transmise toutes les **60 secondes**, sur le **port 2**, en deux octets poids fort puis faible.
+
+```mermaid
+flowchart LR
+    A[AS7341 • I²C] --> B[RAK3172-E • Arduino RUI3]
+    B -->|LoRaWAN EU868| C[TTN • pot-fleur]
+    C --> D[Décodage lumiere_brute]
+    D -. MQTT TLS • connexion à valider .-> E[Node-RED]
+    E --> F[InfluxDB • historique]
+    F --> G[Grafana • courbes]
+```
+
+| Étape | État observé |
+|---|---|
+| Commandes AT et réception LoRaWAN dans TTN | **Validés sur le montage de test** |
+| AS7341 : lecture et envoi toutes les minutes | **Réception observée dans TTN** |
+| Variation avec l’éclairage / déplacement du capteur | **Vérifiée par l’utilisateur** |
+| Décodage automatique | **Validé : `00 3C` → `lumiere_brute: 60`** |
+| Node-RED, InfluxDB, Grafana | **Installés et démarrés sur le Mac** |
+| Grafana → InfluxDB | **Connexion vérifiée** |
+| TTN → Node-RED → historique Grafana | **Non validé : expiration de connexion MQTT sur le port 8883** |
+| Veille, consommation et autonomie solaire | **À mettre en œuvre et mesurer** |
+
+**La valeur décodée est un nombre de comptes du canal Clear, pas une mesure en lux.** La réception radio sur le montage de test ne valide pas les performances RF de la carte V5 ni sa portée.
+
+[Sketch Arduino et câblage](Firmware/AS7341_TTN_Test/README.md) · [Code du capteur](Firmware/AS7341_TTN_Test/AS7341_TTN_Test.ino) · [Décodeur TTN](Firmware/AS7341_TTN_Test/decoder_ttn.js).
+
+## Dashboard : lumière et qualité radio
+
+Le dossier **[Dashboard/](Dashboard/README.md)** contient une installation reproductible avec Docker : flux Node-RED, base InfluxDB et dashboard Grafana provisionné. Il prévoit la dernière mesure de lumière, son historique, le **RSSI** et le **SNR**. Aucun jeu de données artificiel n’a été ajouté aux courbes.
+
+```sh
+cd Dashboard
+python3 start.py
+```
+
+Docker Desktop doit être démarré. Ouvrir ensuite **[Grafana local](http://localhost:3000/d/smartpot-v5)** ; identifiant `maxime`, mot de passe généré dans le fichier local `Dashboard/.env`. Les liens localhost ne fonctionnent que sur la machine qui exécute les services. Le dossier contient les [instructions de connexion TTN](Dashboard/README.md#brancher-ttn).
+
+**Prochaine vérification :** essayer un autre accès Internet, attendre un envoi du capteur et confirmer l’état MQTT « Connecté », puis l’écriture et l’affichage d’une mesure réelle. La clé TTN de lecture et les secrets locaux sont exclus du dépôt ; chaque nouveau clone doit configurer son propre accès.
 
 ## Reprendre la V5
 
