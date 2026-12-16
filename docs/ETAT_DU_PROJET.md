@@ -7,7 +7,7 @@
 | KiCad | 4 couches, 50 empreintes, cartouches et serigraphie completes ; ERC/DRC/parite a zero | Revue finale enseignants |
 | Charge LIC | CDA LIC0813Q3R8106, 10 F, plage 2.5-3.8 V | **Corriger la limite actuelle 4.014 V et prendre en compte les tolerances** |
 | Decharge LIC | UV interne BQ environ 1.95 V ; VBAT_OK et PA7 deconnectes | **Garantir l'arret de decharge avant 2.5 V** |
-| Veille RAK | Pont R10/R11 supprime ; VOUT_EN sur VSTOR | Definir et tester la strategie de veille et la protection basse |
+| Veille RAK | Deuxième sketch avec timer 60 s et veille interne capteur compilé ; pont R10/R11 supprimé, VOUT_EN sur VSTOR | Téléverser la variante veille, vérifier les envois et mesurer le courant ; protection basse du LIC à traiter séparément |
 | Panneau | AK50X50, branche sur J10 | Fiche electrique, mesures en charge et bilan d'energie |
 | RF | IFA GEO010 ; calcul isole -40.26 dB non converge | Convergence, bande 868-868.6 MHz a -10 dB, carte complete et mesure VNA |
 | Ligne 50 Ohm | Largeur 0.229278 mm sur empilage provisoire | Confirmation fabricant et transitions |

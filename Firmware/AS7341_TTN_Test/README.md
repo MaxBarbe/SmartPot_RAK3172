@@ -37,8 +37,9 @@ Sources :
 
 ## Intervalle de test
 
-`INTERVALLE = 60000` fixe un essai d'envoi toutes les 60 secondes, avec premiere mesure immediate apres initialisation. Une erreur de lecture attend l'intervalle suivant et ne transmet pas de fausse mesure. L'acceptation radio et les restrictions de duty cycle peuvent empecher une emission ; une reception chaque minute n'est pas garantie. Intervalle destine a un essai court : pour un usage permanent sur TTN, ajuster la cadence au temps d'antenne et a la politique d'utilisation du reseau. Ce sketch de test ne constitue pas un firmware basse consommation.
+`INTERVALLE = 60000` fixe un essai d’envoi toutes les 60 secondes, avec première mesure immédiate après initialisation. Une erreur de lecture attend l'intervalle suivant et ne transmet pas de fausse mesure. L'acceptation radio et les restrictions de duty cycle peuvent empecher une emission ; une reception chaque minute n'est pas garantie. Intervalle destine a un essai court : pour un usage permanent sur TTN, ajuster la cadence au temps d'antenne et a la politique d'utilisation du reseau. Ce sketch simple n’active pas la veille. La variante avec veille est conservée séparément dans [AS7341_TTN_Veille](../AS7341_TTN_Veille/README.md).
 
 ## Suite : historique et visualisation
 
-Voir le [dashboard Node-RED → InfluxDB → Grafana](../../Dashboard/README.md). Son accès MQTT reste à valider sur un réseau autorisant la connexion TLS au port 8883.
+Voir le [dashboard Node-RED → InfluxDB → Grafana](../../Dashboard/README.md). La réception MQTT, le stockage et les graphiques ont été vérifiés le 16 décembre sur partage de connexion.
+

@@ -4,6 +4,16 @@ Projet de **Maxime [MaxBarbe](https://github.com/MaxBarbe)** — Master M2. Pré
 
 [Ouvrir le projet KiCad V5](pot_fleur_v5_definitif/pot_fleur.kicad_pro) · [PCB](pot_fleur_v5_definitif/pot_fleur.kicad_pcb) · [Schéma PDF](pot_fleur_v5_definitif/docs/Schema_V5_definitif.pdf) · [Détails V5](pot_fleur_v5_definitif/README.md) · [Travail restant](docs/ETAT_DU_PROJET.md)
 
+## Projet en cinq étapes
+
+1. [Carte électronique et antenne](Etapes/01_Carte_et_antenne/README.md)
+2. [Capteur et communication LoRaWAN](Etapes/02_Capteur_et_LoRaWAN/README.md)
+3. [Historique et graphiques](Etapes/03_Historique_et_graphiques/README.md)
+4. [Mode veille — deuxième sketch](Etapes/04_Mode_veille/README.md)
+5. [Énergie et intégration finale](Etapes/05_Energie_et_integration/README.md)
+
+[Ouvrir le classement et les fichiers de chaque étape](Etapes/README.md).
+
 ## Carte V5 en 3D
 
 ![Carte V5 assemblée avec antenne GEO010](pot_fleur_v5_definitif/exports_3D/V5_dessus.png)
@@ -100,11 +110,12 @@ flowchart LR
 | TTN → Node-RED → InfluxDB | **Validé sur partage de connexion : mesure réelle 161 enregistrée le 16/12 à 10:45:04** |
 | Courbes Grafana : lumière, RSSI, SNR | **Requêtes validées avec 7 mesures réelles par courbe** |
 | Graphique Node-RED | **Affiché avec les valeurs réelles et l’historique de 3 h** |
-| Veille, consommation et autonomie solaire | **À mettre en œuvre et mesurer** |
+| Veille logicielle | **Deuxième sketch compilé ; essai matériel à réaliser** |
+| Consommation et autonomie solaire | **À mesurer** |
 
 **La valeur décodée est un nombre de comptes du canal Clear, pas une mesure en lux.** La réception radio sur le montage de test ne valide pas les performances RF de la carte V5 ni sa portée.
 
-[Sketch Arduino et câblage](Firmware/AS7341_TTN_Test/README.md) · [Code du capteur](Firmware/AS7341_TTN_Test/AS7341_TTN_Test.ino) · [Décodeur TTN](Firmware/AS7341_TTN_Test/decoder_ttn.js).
+[Sketch Arduino et câblage](Firmware/AS7341_TTN_Test/README.md) · [Code du capteur](Firmware/AS7341_TTN_Test/AS7341_TTN_Test.ino) · [Variante avec veille](Firmware/AS7341_TTN_Veille/README.md) · [Décodeur TTN](Firmware/AS7341_TTN_Test/decoder_ttn.js).
 
 ## Dashboard : lumière et qualité radio
 
