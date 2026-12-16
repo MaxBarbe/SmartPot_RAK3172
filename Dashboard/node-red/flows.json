@@ -153,5 +153,275 @@
         "write-error"
       ]
     ]
+  },
+  {
+    "id": "smartpot-graph",
+    "type": "tab",
+    "label": "SmartPot — Graphique lumière",
+    "disabled": false,
+    "info": "Historique réel InfluxDB, actualisé toutes les 15 secondes."
+  },
+  {
+    "id": "sp-ui",
+    "type": "ui-base",
+    "name": "SmartPot",
+    "path": "/dashboard",
+    "appIcon": "mdi-sprout",
+    "includeClientData": true,
+    "acceptsClientConfig": [
+      "ui-control",
+      "ui-notification"
+    ],
+    "showPathInSidebar": false,
+    "headerContent": "page",
+    "navigationStyle": "default",
+    "titleBarStyle": "default",
+    "showReconnectNotification": true,
+    "showDisconnectNotification": true,
+    "notificationDisplayTime": 1,
+    "allowInstall": false
+  },
+  {
+    "id": "sp-theme",
+    "type": "ui-theme",
+    "name": "SmartPot vert",
+    "colors": {
+      "surface": "#ffffff",
+      "primary": "#16765b",
+      "bgPage": "#f1f5f3",
+      "groupBg": "#ffffff",
+      "groupOutline": "#d9e5df"
+    },
+    "sizes": {
+      "density": "default",
+      "pagePadding": "24px",
+      "groupGap": "16px",
+      "groupBorderRadius": "12px",
+      "widgetGap": "12px"
+    }
+  },
+  {
+    "id": "sp-page",
+    "type": "ui-page",
+    "name": "SmartPot • Lumière",
+    "ui": "sp-ui",
+    "path": "/lumiere",
+    "icon": "lightbulb-outline",
+    "layout": "grid",
+    "theme": "sp-theme",
+    "order": 1,
+    "className": "",
+    "visible": "true",
+    "disabled": "false",
+    "breakpoints": [
+      {
+        "name": "Mobile",
+        "px": 0,
+        "cols": 3
+      },
+      {
+        "name": "Tablet",
+        "px": 576,
+        "cols": 6
+      },
+      {
+        "name": "Desktop",
+        "px": 1024,
+        "cols": 12
+      }
+    ]
+  },
+  {
+    "id": "sp-group",
+    "type": "ui-group",
+    "name": "AS7341 • mesures reçues par LoRaWAN",
+    "page": "sp-page",
+    "width": 12,
+    "height": 1,
+    "order": 1,
+    "showTitle": true,
+    "visible": true,
+    "disabled": false,
+    "groupType": "default"
+  },
+  {
+    "id": "sp-timer",
+    "type": "inject",
+    "z": "smartpot-graph",
+    "name": "Actualiser toutes les 15 s",
+    "props": [
+      {
+        "p": "payload"
+      }
+    ],
+    "repeat": "15",
+    "once": true,
+    "onceDelay": 3,
+    "payload": "",
+    "payloadType": "date",
+    "x": 180,
+    "y": 120,
+    "wires": [
+      [
+        "sp-query"
+      ]
+    ]
+  },
+  {
+    "id": "sp-query",
+    "type": "function",
+    "z": "smartpot-graph",
+    "name": "Lire les 3 dernières heures",
+    "func": "msg.payload = 'from(bucket:\"smartpot\") |> range(start:-3h) |> filter(fn:(r)=>r._measurement==\"as7341\" and r.device==\"pot-fleur\" and r._field==\"lumiere_brute\") |> group() |> sort(columns:[\"_time\"])';\nmsg.headers = {Authorization: 'Token '+env.get('INFLUX_TOKEN'), 'Content-Type':'application/vnd.flux', Accept:'application/csv'};\nreturn msg;",
+    "outputs": 1,
+    "x": 480,
+    "y": 120,
+    "wires": [
+      [
+        "sp-read"
+      ]
+    ]
+  },
+  {
+    "id": "sp-read",
+    "type": "http request",
+    "z": "smartpot-graph",
+    "name": "Historique InfluxDB",
+    "method": "POST",
+    "ret": "txt",
+    "paytoqs": "ignore",
+    "url": "http://influxdb:8086/api/v2/query?org=smartpot",
+    "persist": false,
+    "headers": [],
+    "x": 740,
+    "y": 120,
+    "wires": [
+      [
+        "sp-points"
+      ]
+    ]
+  },
+  {
+    "id": "sp-points",
+    "type": "function",
+    "z": "smartpot-graph",
+    "name": "Valeurs et heures réelles",
+    "func": "if (msg.statusCode !== 200) { node.warn('Lecture historique : HTTP '+msg.statusCode); return null; }\nlet header, points=[];\nfor (const line of msg.payload.split(/\\r?\\n/)) {\n if (!line || line[0]==='#') continue;\n const cells=line.split(',');\n if(cells.includes('_time') && cells.includes('_value')) {header=cells; continue;}\n if (!header) continue;\n const x=Date.parse(cells[header.indexOf('_time')]);\n const y=Number(cells[header.indexOf('_value')]);\n if (Number.isFinite(x) && Number.isFinite(y)) points.push({x,y});\n}\npoints.sort((a,b)=>a.x-b.x);\nconst last=points[points.length-1];\nreturn [{payload:points,topic:'Lumière brute',action:'replace'},\n {payload:last?last.y:'Aucune mesure depuis 3 h'},\n {payload:last?new Date(last.x).toLocaleString('fr-FR',{timeZone:'Europe/Paris'})+' • '+points.length+' mesures sur 3 h':'En attente de mesures LoRaWAN'}];",
+    "outputs": 3,
+    "x": 1000,
+    "y": 120,
+    "wires": [
+      [
+        "sp-chart"
+      ],
+      [
+        "sp-value"
+      ],
+      [
+        "sp-time"
+      ]
+    ]
+  },
+  {
+    "id": "sp-chart",
+    "type": "ui-chart",
+    "z": "smartpot-graph",
+    "group": "sp-group",
+    "name": "Courbe lumière",
+    "label": "Lumière brute • 3 dernières heures",
+    "order": 3,
+    "chartType": "line",
+    "category": "topic",
+    "categoryType": "msg",
+    "xAxisLabel": "Heure",
+    "xAxisProperty": "x",
+    "xAxisPropertyType": "property",
+    "xAxisType": "time",
+    "xAxisFormat": "{HH}:{mm}",
+    "xAxisFormatType": "custom",
+    "yAxisLabel": "Comptes Clear AS7341",
+    "yAxisProperty": "y",
+    "yAxisPropertyType": "property",
+    "ymin": "0",
+    "ymax": "",
+    "action": "replace",
+    "stackSeries": false,
+    "pointShape": "circle",
+    "pointRadius": 3,
+    "showLegend": false,
+    "removeOlder": 3,
+    "removeOlderUnit": "3600",
+    "removeOlderPoints": "",
+    "colors": [
+      "#16765b"
+    ],
+    "textColorDefault": true,
+    "gridColorDefault": true,
+    "width": 12,
+    "height": 8,
+    "interpolation": "linear",
+    "x": 1300,
+    "y": 80,
+    "wires": [
+      []
+    ]
+  },
+  {
+    "id": "sp-value",
+    "type": "ui-text",
+    "z": "smartpot-graph",
+    "group": "sp-group",
+    "name": "Dernière valeur",
+    "label": "Dernière lumière reçue • comptes",
+    "order": 1,
+    "width": 6,
+    "height": 1,
+    "format": "{{msg.payload}}",
+    "layout": "row-spread",
+    "style": true,
+    "font": "Helvetica",
+    "fontSize": 28,
+    "color": "#16765b",
+    "value": "payload",
+    "valueType": "msg",
+    "x": 1300,
+    "y": 140,
+    "wires": []
+  },
+  {
+    "id": "sp-time",
+    "type": "ui-text",
+    "z": "smartpot-graph",
+    "group": "sp-group",
+    "name": "Dernière réception",
+    "label": "Réception (heure de Paris)",
+    "order": 2,
+    "width": 6,
+    "height": 1,
+    "format": "{{msg.payload}}",
+    "layout": "col-center",
+    "value": "payload",
+    "valueType": "msg",
+    "x": 1300,
+    "y": 200,
+    "wires": []
+  },
+  {
+    "id": "sp-note",
+    "type": "ui-text",
+    "z": "smartpot-graph",
+    "group": "sp-group",
+    "name": "Unité",
+    "label": "Mesure Clear brute du capteur AS7341. Un point par réception ; cette valeur n’est pas calibrée en lux.",
+    "order": 4,
+    "width": 12,
+    "height": 1,
+    "format": "",
+    "layout": "row-left",
+    "value": "",
+    "valueType": "str",
+    "x": 1300,
+    "y": 260,
+    "wires": []
   }
 ]

@@ -8,7 +8,8 @@ if not (p / ".env").exists():
     (p / ".env").chmod(0o600)
 runtime = p / "runtime/node-red"
 runtime.mkdir(parents=True, exist_ok=True)
-for name in ["flows.json", "settings.js"]:
+for name in ["flows.json", "settings.js", "package.json", "package-lock.json"]:
     if not (runtime / name).exists(): shutil.copyfile(p / "node-red" / name, runtime / name)
+subprocess.run(["docker", "compose", "run", "--rm", "--no-deps", "node-red", "npm", "ci", "--prefix", "/data", "--omit=dev"], cwd=p, check=True)
 subprocess.run(["docker", "compose", "up", "-d"], cwd=p, check=True)
 print("Dashboard : http://localhost:3000/d/smartpot-v5 — identifiant maxime ; mot de passe dans .env")

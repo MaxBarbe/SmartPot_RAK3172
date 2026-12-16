@@ -19,7 +19,8 @@ Chaîne : TTN MQTT TLS → Node-RED 4.1.18 → InfluxDB 2.7 → Grafana 12.3.
 ## Démarrer
 
 Depuis ce dossier : `python3 start.py` (Docker Desktop doit fonctionner).
-- Node-RED : http://localhost:1880
+- Éditeur Node-RED : http://localhost:1880
+- **Graphique Node-RED : http://localhost:1880/dashboard/lumiere**
 - InfluxDB : http://localhost:8086
 - Grafana : http://localhost:3000/d/smartpot-v5
 
@@ -39,12 +40,16 @@ Flux et dashboard provisionnés automatiquement au premier démarrage. Les modif
 
 Sources : [TTN Node-RED](https://www.thethingsindustries.com/docs/integrations/other-integrations/node-red/receive/), [InfluxDB Docker Compose](https://docs.influxdata.com/influxdb/v2/install/use-docker-compose/), [Grafana provisioning](https://grafana.com/docs/grafana/latest/administration/provisioning/).
 
-## État vérifié le 15/12/2026
+## État vérifié le 16/12/2026
 
-- Node-RED, InfluxDB et Grafana démarrés ; les trois services HTTP répondent 200.
-- Dashboard provisionné ; connexion Grafana → InfluxDB vérifiée par le contrôle de santé.
-- Clé MQTT en lecture seule enregistrée dans `runtime/node-red/flows_cred.json`, chiffrée par Node-RED et exclue de Git.
-- Connexion TCP/TLS à `eu1.cloud.thethings.network:8883` en expiration de délai depuis le Mac et depuis Docker. La cause exacte (réseau, filtrage, routage ou serveur) n’est pas établie.
-- Aucune réception MQTT ni écriture de mesure réelle dans cette installation encore validée. Pas de données artificielles ajoutées pour remplir les graphiques.
+- MQTT TLS connecté à TTN sur le partage de connexion, après expiration sur le réseau précédent.
+- Mesure réelle `lumiere_brute = 161` enregistrée dans InfluxDB à 10:45:04 (Paris).
+- Graphique Node-RED affiché avec les mesures réelles et leur horodatage.
+- Les requêtes des trois courbes Grafana (lumière, RSSI, SNR) retournent des mesures réelles.
+- Clé de lecture TTN chiffrée dans Node-RED et exclue de Git ; aucun droit d’écriture/downlink accordé.
 
-Essayer un autre accès Internet (partage de connexion), garder Docker démarré puis attendre un nouvel envoi. Le nœud MQTT doit passer à « Connecté » ; la courbe apparaît après réception. Ne pas modifier le port en 1883 non chiffré.
+[Rapport de validation et limites](VALIDATION_2026-12-16.md). Si MQTT ne se connecte plus, vérifier Docker, l’état du réseau et l’accès à `eu1.cloud.thethings.network:8883`. Le partage de connexion a résolu le blocage observé ; la cause précise sur l’ancien réseau n’a pas été établie.
+
+## Graphique dans Node-RED
+
+FlowFuse Dashboard 1.40.1 affiche la dernière lumière reçue, son horodatage et les points des trois dernières heures. Le flux « SmartPot — Graphique lumière » relit InfluxDB toutes les 15 secondes. L’historique est conservé après réouverture ; aucune valeur artificielle ajoutée. Les dépendances npm sont verrouillées et installées par `start.py`.

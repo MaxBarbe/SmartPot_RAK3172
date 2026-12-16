@@ -1,6 +1,6 @@
 # V5 definitif - validations restantes
 
-État du 15 décembre 2026. La version active a ete renommee ; le mot definitif ne vaut pas validation pour fabrication.
+État du 16 décembre 2026. La version active a ete renommee ; le mot definitif ne vaut pas validation pour fabrication.
 
 | Point | Etat actuel | Travail restant |
 |---|---|---|
@@ -12,7 +12,7 @@
 | RF | IFA GEO010 ; calcul isole -40.26 dB non converge | Convergence, bande 868-868.6 MHz a -10 dB, carte complete et mesure VNA |
 | Ligne 50 Ohm | Largeur 0.229278 mm sur empilage provisoire | Confirmation fabricant et transitions |
 | LoRaWAN | Commandes AT, envoi AS7341 toutes les 60 s et décodage TTN validés sur le montage de test RAK3172-E | Essais sur carte V5 et consommation |
-| Dashboard | Node-RED, InfluxDB, Grafana installés ; Grafana → InfluxDB vérifié | Connexion MQTT 8883 en expiration : tester un autre réseau et valider une mesure réelle de bout en bout |
+| Dashboard | TTN MQTT connecté sur partage de connexion ; mesures réelles stockées ; graphique Node-RED affiché et trois courbes Grafana interrogées avec succès | Vérifier le fonctionnement prolongé et conserver un accès réseau autorisant MQTT TLS |
 | Mecanique | Exports carte actualises, pot historique | Fixations, cables, eau, jeux et influence RF |
 | Fabrication | Sources disponibles | Apres corrections/validation : Gerber, percages, BOM et revue fabricant |
 
