@@ -4,6 +4,10 @@ Projet de **Maxime [MaxBarbe](https://github.com/MaxBarbe)** — Master M2. Pré
 
 [Ouvrir le projet KiCad V5](pot_fleur_v5_definitif/pot_fleur.kicad_pro) · [PCB](pot_fleur_v5_definitif/pot_fleur.kicad_pcb) · [Schéma PDF](pot_fleur_v5_definitif/docs/Schema_V5_definitif.pdf) · [Détails V5](pot_fleur_v5_definitif/README.md) · [Travail restant](docs/ETAT_DU_PROJET.md)
 
+## Guide détaillé du projet
+
+[Lire le guide PDF : Arduino et étapes du projet](docs/SmartPot_Guide_Arduino_et_etapes_detaillees.pdf) — **24 pages**, édition du **18 décembre 2026**. Les deux sketches Arduino, le capteur, la veille, TTN, Node-RED, InfluxDB et Grafana sont expliqués, avec les résultats observés et les validations restantes.
+
 ## Projet en cinq étapes
 
 1. [Carte électronique et antenne](Etapes/01_Carte_et_antenne/README.md)
